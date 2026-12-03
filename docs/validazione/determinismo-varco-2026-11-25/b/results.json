@@ -1,0 +1,956 @@
+[
+ {
+  "case": "u4-last_boundary_accept",
+  "expected": 4,
+  "code": 4,
+  "body_sha256": "c0563360a1a26f850f5c5aefa6ef6a1b1b0e28f50e9034073a1626807dcb2f89",
+  "bytes": 49336,
+  "seconds": 0.2,
+  "headers": {
+   "x-tempo-ms": "199.7",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-last_boundary_reject",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "bbe71de38e382e927903a57c098fe1f1694e4d9cca7c5592abdfc82e22a015eb",
+  "bytes": 49336,
+  "seconds": 0.199,
+  "headers": {
+   "x-tempo-ms": "198.4",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-first_tie",
+  "expected": 2,
+  "code": 2,
+  "body_sha256": "e985741ee585ca8f225e3d2178da3d3d1665a2e9c8810a9f12da4d093b768904",
+  "bytes": 49336,
+  "seconds": 0.2,
+  "headers": {
+   "x-tempo-ms": "199.6",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-below_boundary",
+  "expected": 4,
+  "code": 4,
+  "body_sha256": "96af9ad38956c36a31c2a2958a460b89c1d1d9f350d82893e4a867895fb8272e",
+  "bytes": 49336,
+  "seconds": 0.2,
+  "headers": {
+   "x-tempo-ms": "199.3",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-high_carry255",
+  "expected": 4,
+  "code": 4,
+  "body_sha256": "c267fd4710fcc537182016864ea1ae879e0602885c42175e5909612283afd930",
+  "bytes": 49336,
+  "seconds": 0.198,
+  "headers": {
+   "x-tempo-ms": "198.1",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-high_carry256",
+  "expected": 4,
+  "code": 4,
+  "body_sha256": "09ad4184122ed4c236320d6a30555376d71198c99ee251a13af14141bd56e56f",
+  "bytes": 49336,
+  "seconds": 0.201,
+  "headers": {
+   "x-tempo-ms": "200.1",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-low_carry271",
+  "expected": 4,
+  "code": 4,
+  "body_sha256": "2ee9cf1cf143747c0a040bea6ff21a77160e025dd7e95f9f624a1f1fc6265c32",
+  "bytes": 49336,
+  "seconds": 0.199,
+  "headers": {
+   "x-tempo-ms": "198.3",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u4-low_carry272",
+  "expected": 4,
+  "code": 4,
+  "body_sha256": "70621a3d9c694a8ceab7ef60429f7a05b50841625c0f624ad667c68ddfe7dfa5",
+  "bytes": 49336,
+  "seconds": 0.2,
+  "headers": {
+   "x-tempo-ms": "199.1",
+   "x-pbs": "36",
+   "x-pfks": "14",
+   "x-ks": "36",
+   "x-marginals": "54",
+   "x-initial-samples": "4",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-last_boundary_accept",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "81e04661e8129a5d08bb41f836ff3d56f7eaae9b89787c495b61003e10610499",
+  "bytes": 49336,
+  "seconds": 0.371,
+  "headers": {
+   "x-tempo-ms": "370.6",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-last_boundary_reject",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "b8edc6532d5c3a30110058edcae64e9eda259191ac6083cc41ebe55d139571a4",
+  "bytes": 49336,
+  "seconds": 0.353,
+  "headers": {
+   "x-tempo-ms": "352.7",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-first_tie",
+  "expected": 2,
+  "code": 2,
+  "body_sha256": "59d6f96d864ba8e5e3590d978c516f2e0d706ccee94598b2435589873a8b993e",
+  "bytes": 49336,
+  "seconds": 0.357,
+  "headers": {
+   "x-tempo-ms": "356.4",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-below_boundary",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "62f96853304aeeb672f2ff309092bd6473c7e953fb6307e7b2c356053f37c5c6",
+  "bytes": 49336,
+  "seconds": 0.357,
+  "headers": {
+   "x-tempo-ms": "356.8",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-high_carry255",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "3a2e747471637c21dff62b0aff737aacfd5d43a92c0022e46aa99a49d1e46367",
+  "bytes": 49336,
+  "seconds": 0.373,
+  "headers": {
+   "x-tempo-ms": "372.3",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-high_carry256",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "3bc9836676506300830775240679a770a24a8d2ff8e6b7d0ad6329376975fdeb",
+  "bytes": 49336,
+  "seconds": 0.362,
+  "headers": {
+   "x-tempo-ms": "361.0",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-low_carry271",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "6f09c96a2b663bb12f99a58467dab27b72a4780d9d752cc9f28adc8500af42ac",
+  "bytes": 49336,
+  "seconds": 0.355,
+  "headers": {
+   "x-tempo-ms": "354.7",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-low_carry272",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "67c0c262ce32c3b3b21732fc624a574863ea26aae3e4adbf51ea959f61183977",
+  "bytes": 49336,
+  "seconds": 0.352,
+  "headers": {
+   "x-tempo-ms": "351.2",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-id14",
+  "expected": 14,
+  "code": 14,
+  "body_sha256": "26598def482e22a8f88718dbbf953f30fe4cb68500af5c67bac4d792ffcc2f63",
+  "bytes": 49336,
+  "seconds": 0.371,
+  "headers": {
+   "x-tempo-ms": "370.9",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-id15",
+  "expected": 15,
+  "code": 15,
+  "body_sha256": "86b2c82f8c28a8a799e5ca4f2df34033c0486e1ebf00a78f90d86bd185022202",
+  "bytes": 49336,
+  "seconds": 0.36,
+  "headers": {
+   "x-tempo-ms": "359.3",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u16-id16",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "81e04661e8129a5d08bb41f836ff3d56f7eaae9b89787c495b61003e10610499",
+  "bytes": 49336,
+  "seconds": 0.361,
+  "headers": {
+   "x-tempo-ms": "360.2",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-last_boundary_accept",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "9bbd28d1a11e0c924ee5feb67ba0284b4973071cb56a6f1907dca63d53889a49",
+  "bytes": 49336,
+  "seconds": 1.772,
+  "headers": {
+   "x-tempo-ms": "1771.8",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-last_boundary_reject",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "f65456b150f26d3aee7e2d9be326fc99a996a69e1080f8221c2eb59251190cd5",
+  "bytes": 49336,
+  "seconds": 1.792,
+  "headers": {
+   "x-tempo-ms": "1791.6",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-first_tie",
+  "expected": 2,
+  "code": 2,
+  "body_sha256": "6b8d4df954be334a018bbc5d43f1adea7986c64c4e0f0ccf4c35103fe2036615",
+  "bytes": 49336,
+  "seconds": 1.809,
+  "headers": {
+   "x-tempo-ms": "1808.3",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-below_boundary",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "2d04de3bc5939ac52d5f8aa57f84fc6d2ac153a2812cf4ee5f060c98e41fe8a6",
+  "bytes": 49336,
+  "seconds": 1.804,
+  "headers": {
+   "x-tempo-ms": "1803.2",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-high_carry255",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "60e2fec0b3253999a2102d38071dc4c9b0150b86dc774eddc7026ad34f0604ff",
+  "bytes": 49336,
+  "seconds": 1.773,
+  "headers": {
+   "x-tempo-ms": "1772.2",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-high_carry256",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "c81405c69a55d9ae0a951f58d64a9e8a9fcadcb98bd83a54f7d6fff19851e848",
+  "bytes": 49336,
+  "seconds": 1.82,
+  "headers": {
+   "x-tempo-ms": "1819.7",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-low_carry271",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "585f0cc21f150af9f509cc700fa7c6d1ec84ac5fd09679a0c13cfe9a52073920",
+  "bytes": 49336,
+  "seconds": 1.925,
+  "headers": {
+   "x-tempo-ms": "1924.7",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-low_carry272",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "f672f4791e5b464df3113fd676986a7e3d4f9c8897e5ac45e4b3bb7e1a2632e3",
+  "bytes": 49336,
+  "seconds": 1.771,
+  "headers": {
+   "x-tempo-ms": "1768.3",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-id14",
+  "expected": 14,
+  "code": 14,
+  "body_sha256": "6c59f194a9ad392a02561817312da1112f7f8db9434f63980329d44c694758df",
+  "bytes": 49336,
+  "seconds": 1.836,
+  "headers": {
+   "x-tempo-ms": "1835.7",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-id15",
+  "expected": 15,
+  "code": 15,
+  "body_sha256": "24982e6d97d4fddde20a553f1706410c9feae8bffe74bfa666158d0694060772",
+  "bytes": 49336,
+  "seconds": 1.769,
+  "headers": {
+   "x-tempo-ms": "1768.5",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u127-id16",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "7537b841b94f38d14a8564744bac8859acbb9b04c831cc3faeab667a1cd6da8d",
+  "bytes": 49336,
+  "seconds": 1.795,
+  "headers": {
+   "x-tempo-ms": "1795.0",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-last_boundary_accept",
+  "expected": 128,
+  "code": 128,
+  "body_sha256": "4ecae3ea367a54d5505e0727b7149e3ca2e77ffc50b7d04322468db1d9483865",
+  "bytes": 49336,
+  "seconds": 1.803,
+  "headers": {
+   "x-tempo-ms": "1802.2",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-last_boundary_reject",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "b0ad8bec2233da8f505807a50274d7d2a1ccb564c3bdc587367276a13a611745",
+  "bytes": 49336,
+  "seconds": 1.8,
+  "headers": {
+   "x-tempo-ms": "1800.0",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-first_tie",
+  "expected": 2,
+  "code": 2,
+  "body_sha256": "9250390551771f736762b8e32ea2b9f58314dae77b26ae1fa818e16a39a9ea1d",
+  "bytes": 49336,
+  "seconds": 1.781,
+  "headers": {
+   "x-tempo-ms": "1781.0",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-below_boundary",
+  "expected": 128,
+  "code": 128,
+  "body_sha256": "65e0243fbc589270d08930f0134ee1af3f21b66bf5f0072e009e0a29c468cf77",
+  "bytes": 49336,
+  "seconds": 1.766,
+  "headers": {
+   "x-tempo-ms": "1765.4",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-high_carry255",
+  "expected": 128,
+  "code": 128,
+  "body_sha256": "dc612c30ff8fe99bdc1b3e6478fb0aae1bcbfe21f39d59c4c2024043401ed024",
+  "bytes": 49336,
+  "seconds": 1.793,
+  "headers": {
+   "x-tempo-ms": "1792.9",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-high_carry256",
+  "expected": 128,
+  "code": 128,
+  "body_sha256": "6da5c38c8fc63b417d101cbbf3aa3b8cc6bc1b316c2814e3559e54385f8ac0f3",
+  "bytes": 49336,
+  "seconds": 1.816,
+  "headers": {
+   "x-tempo-ms": "1815.9",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-low_carry271",
+  "expected": 128,
+  "code": 128,
+  "body_sha256": "e624f6dbbbad92048a2ffa83632242da74c0338897357cd26effc5de0cbfc7cd",
+  "bytes": 49336,
+  "seconds": 1.8,
+  "headers": {
+   "x-tempo-ms": "1799.9",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-low_carry272",
+  "expected": 128,
+  "code": 128,
+  "body_sha256": "30a4d44a9d0d4c330cdb2ba189b0cc6118443e89c3fbf3dee21a04c83e8e3ce8",
+  "bytes": 49336,
+  "seconds": 1.798,
+  "headers": {
+   "x-tempo-ms": "1798.0",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-id14",
+  "expected": 14,
+  "code": 14,
+  "body_sha256": "5cb4dfb1901cd82ffc947676735ef200c35e5731db5536f670e11380e10715e0",
+  "bytes": 49336,
+  "seconds": 1.874,
+  "headers": {
+   "x-tempo-ms": "1873.8",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-id15",
+  "expected": 15,
+  "code": 15,
+  "body_sha256": "68c9eeafee7cde1b3d784879ac4e1ccccfc658822cd5dff88103f858a94c129d",
+  "bytes": 49336,
+  "seconds": 1.768,
+  "headers": {
+   "x-tempo-ms": "1767.7",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "u128-id16",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "4d79cd59e84bf92402a12e259bf3fe0214177ca59cd03612b94308351ec5faa7",
+  "bytes": 49336,
+  "seconds": 1.816,
+  "headers": {
+   "x-tempo-ms": "1815.9",
+   "x-pbs": "1184",
+   "x-pfks": "542",
+   "x-ks": "1152",
+   "x-marginals": "1822",
+   "x-initial-samples": "128",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m16-last_boundary_accept",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "f76f56411214cf578206a9d45261d08421e74b87c2f0dc77859add885b2c0525",
+  "bytes": 49336,
+  "seconds": 0.389,
+  "headers": {
+   "x-tempo-ms": "388.3",
+   "x-pbs": "159",
+   "x-pfks": "80",
+   "x-ks": "144",
+   "x-marginals": "240",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m16-last_boundary_reject",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "ca3a74aff27cd72659e1b86c7d07dd108696375873f09ef34aa6aa32661349da",
+  "bytes": 49336,
+  "seconds": 0.372,
+  "headers": {
+   "x-tempo-ms": "372.0",
+   "x-pbs": "159",
+   "x-pfks": "80",
+   "x-ks": "144",
+   "x-marginals": "240",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m16-first_tie",
+  "expected": 2,
+  "code": 2,
+  "body_sha256": "a0fa99490c9592b56f68b28372333d06b7ea208f074f405845fdb37733e1b147",
+  "bytes": 49336,
+  "seconds": 0.386,
+  "headers": {
+   "x-tempo-ms": "385.3",
+   "x-pbs": "159",
+   "x-pfks": "80",
+   "x-ks": "144",
+   "x-marginals": "240",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m16-below_boundary",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "a5f3c6cbb3110eb22889548fc31d77f1eea523002493dfa3f96be89dc14bec7a",
+  "bytes": 49336,
+  "seconds": 0.394,
+  "headers": {
+   "x-tempo-ms": "393.3",
+   "x-pbs": "159",
+   "x-pfks": "80",
+   "x-ks": "144",
+   "x-marginals": "240",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m16-high_carry255",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "6f43e1ec1f6d8a72c912fcabab0e7153ae62acd76caf9edb5b89b7e17263afc2",
+  "bytes": 49336,
+  "seconds": 0.358,
+  "headers": {
+   "x-tempo-ms": "357.2",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m16-high_carry256",
+  "expected": 16,
+  "code": 16,
+  "body_sha256": "6f43e1ec1f6d8a72c912fcabab0e7153ae62acd76caf9edb5b89b7e17263afc2",
+  "bytes": 49336,
+  "seconds": 0.352,
+  "headers": {
+   "x-tempo-ms": "351.2",
+   "x-pbs": "147",
+   "x-pfks": "65",
+   "x-ks": "144",
+   "x-marginals": "225",
+   "x-initial-samples": "16",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m127-last_boundary_accept",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "10049b3a4c11a04560d2f983e935f7069ac6ccb861bf4c3578fc909ebc426632",
+  "bytes": 49336,
+  "seconds": 1.915,
+  "headers": {
+   "x-tempo-ms": "1914.6",
+   "x-pbs": "1269",
+   "x-pfks": "664",
+   "x-ks": "1143",
+   "x-marginals": "1934",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m127-last_boundary_reject",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "48cb857563402744b6bc7341b2e88ca75cf48a2b540567fa62feb79a33bfeb2d",
+  "bytes": 49336,
+  "seconds": 1.921,
+  "headers": {
+   "x-tempo-ms": "1921.0",
+   "x-pbs": "1269",
+   "x-pfks": "664",
+   "x-ks": "1143",
+   "x-marginals": "1934",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m127-first_tie",
+  "expected": 2,
+  "code": 2,
+  "body_sha256": "c5120488603dca073cb9249940bcc2bcda5f4fcb4580827b481a5bfef70306f3",
+  "bytes": 49336,
+  "seconds": 1.895,
+  "headers": {
+   "x-tempo-ms": "1894.3",
+   "x-pbs": "1269",
+   "x-pfks": "664",
+   "x-ks": "1143",
+   "x-marginals": "1934",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m127-below_boundary",
+  "expected": 0,
+  "code": 0,
+  "body_sha256": "cf6d0e27c7e8bfe644837d85832157568520336652646d28e6dc1af14a72b734",
+  "bytes": 49336,
+  "seconds": 1.885,
+  "headers": {
+   "x-tempo-ms": "1884.5",
+   "x-pbs": "1269",
+   "x-pfks": "664",
+   "x-ks": "1143",
+   "x-marginals": "1934",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m127-high_carry255",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "abf41bf0bf1e15c0da4c8fd17269d1db8d47617cf4d416c4476a01578452ad51",
+  "bytes": 49336,
+  "seconds": 1.808,
+  "headers": {
+   "x-tempo-ms": "1807.9",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ },
+ {
+  "case": "m127-high_carry256",
+  "expected": 127,
+  "code": 127,
+  "body_sha256": "abf41bf0bf1e15c0da4c8fd17269d1db8d47617cf4d416c4476a01578452ad51",
+  "bytes": 49336,
+  "seconds": 1.783,
+  "headers": {
+   "x-tempo-ms": "1782.3",
+   "x-pbs": "1175",
+   "x-pfks": "538",
+   "x-ks": "1143",
+   "x-marginals": "1808",
+   "x-initial-samples": "127",
+   "x-varco-circuit-sha256": "e0764f91445bbfa99e6e91f169355c46884a4432866a709dc228927ab17d1e0a",
+   "x-varco-query-profile": "full51"
+  }
+ }
+]

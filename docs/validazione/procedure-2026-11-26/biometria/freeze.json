@@ -1,0 +1,58 @@
+{
+  "manifest_sha256": "f5efe06743519fa6876f1455004bdeccdeb138edafe179508fae7c05016c8357",
+  "cohort": "Originals, 120 enrolled, 130 unknown, original order and threshold 273.",
+  "rule": "Failed enrollment only: use the first successful full independent triplet from the next three frozen triplets. Select nine distinct, unused files in alphabetical filename order; exclude all 1360 preselected hashes. Do not replace any query or retain partial enrollment. Report first attempts and conditional denominators. If all retries fail, report the unavailable gallery.",
+  "retries": [
+    {
+      "id": "n005425:retry1",
+      "files": [
+        {
+          "name": "0001_03.jpg",
+          "sha256": "0e92b4f06f55b5dbe61a8a6e61e368f686ab4d0d916a4805f8d8350b91343b68"
+        },
+        {
+          "name": "0002_02.jpg",
+          "sha256": "d62856d803b70ffb807474b6aa46bd98eb18fc762a32467070b9b4e3d9d22b4d"
+        },
+        {
+          "name": "0003_01.jpg",
+          "sha256": "6613387c6068f73db0dbceb98abeba05e8f41a31df91808ac3274e6feccfeb2c"
+        }
+      ]
+    },
+    {
+      "id": "n005425:retry2",
+      "files": [
+        {
+          "name": "0005_01.jpg",
+          "sha256": "fedc9048b72d6f2eab94497325c92498d1a186b4f4971d07054d2a5d7ca3d08b"
+        },
+        {
+          "name": "0006_01.jpg",
+          "sha256": "33b4596c904e527d1471d69165d771685b8af1b9d6d02c20a6f400ba380cdb0b"
+        },
+        {
+          "name": "0007_02.jpg",
+          "sha256": "61e1c6ba1d37a2f5a4ac945edd9a345a3c7c684681aac236aca6bfc0e76aa9cb"
+        }
+      ]
+    },
+    {
+      "id": "n005425:retry3",
+      "files": [
+        {
+          "name": "0008_01.jpg",
+          "sha256": "1d1ec7e59c355da3269c9de23326e7614fd3a752d70d72ad27f7afe277a59111"
+        },
+        {
+          "name": "0010_01.jpg",
+          "sha256": "296cf38534e7fe8e69f0b5ad2e66b3d672756b05e1ea0ff8055d3d660adc1114"
+        },
+        {
+          "name": "0011_01.jpg",
+          "sha256": "29b9b2fc0f1bc6045dfe2daad9343eaf1e5b4a8385d74ed687ee4261550a1091"
+        }
+      ]
+    }
+  ]
+}

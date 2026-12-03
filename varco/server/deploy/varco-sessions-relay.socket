@@ -1,0 +1,11 @@
+[Unit]
+Description=Varco sessions private Docker bridge relay
+After=docker.service
+Requires=docker.service
+
+[Socket]
+ListenStream=172.21.0.1:19040
+NoDelay=true
+
+[Install]
+WantedBy=sockets.target

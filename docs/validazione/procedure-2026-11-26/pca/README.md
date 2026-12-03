@@ -1,0 +1,54 @@
+# Riduzione della dimensione e controllo della separazione fra persone
+
+I due esperimenti rispondono a domande diverse. Il primo isola la proiezione in virgola mobile in una galleria da 1.000 iscritti. Il secondo verifica i vettori interi e la regola di decisione utilizzata dal prototipo con gallerie da 128 iscritti.
+
+## Confronto storico e controllo in virgola mobile
+
+Il benchmark storico `benchmark/scaling_dimensione.py` determinava la PCA su tutte le 12.000 immagini delle 2.000 persone selezionate prima di suddividerle in iscritti e sconosciuti. La riproduzione ha restituito esattamente le tre DIR ResNet50 pubblicate (95,80%, 94,43%, 86,77% a 512, 128 e 64 dimensioni). La PCA a rango pieno centra comunque i dati. Nel controllo erano quindi distinti il vettore originale e la trasformata a rango pieno.
+
+Per il controllo il fit PCA usa soltanto le 3.000 foto d’iscrizione della medesima suddivisione (tre per ciascun iscritto). Le 3.000 foto di query genuine e le 6.000 foto delle 1.000 persone sconosciute di prova restano escluse dal fit. Il confronto mantiene una condizione esplorativa con soglia all’1% sugli stessi sconosciuti e aggiunge una soglia calcolata su altre 1.000 persone, 6.000 immagini distinte. Con ResNet100 e soglia separata i codici corretti sono 2.895, 2.887 e 2.797 su 3.000 dopo PCA a 512, 128 e 64 coordinate; le false accettazioni sono rispettivamente 63, 62 e 69 su 6.000. Il vettore originale senza alcuna PCA dà 2.895 e 62. Le foto di una stessa persona sono correlate. Per dati, script e tutte le condizioni vedere `verifica.py` e `risultati.json`.
+
+## Protocollo intero
+
+Il secondo esperimento usa ResNet100, due foto distinte per il riferimento, tre ulteriori foto per la query genuina e le prime tre foto per ogni persona sconosciuta. Per seed 0–6 ripete esattamente le assegnazioni di `demo/calibra.py`: 128 iscritti, 500 persone sconosciute per fissare la soglia, 500 per misurare i falsi accessi. Gli stessi ordinamenti sono riutilizzati in tutti i bracci. Dentro ciascuna suddivisione i tre gruppi sono disgiunti. Fra suddivisioni i ruoli possono ricorrere: le 3.500 ricerche su sconosciuti di prova riguardano 2.952 persone distinte e 1.037 ricerche riguardano persone presenti nella calibrazione di un’altra suddivisione. Le 896 query genuine contano 128 ricerche in ciascuna delle sette gallerie. Le sette soglie sono calcolate dai dati di calibrazione con il codice originale, e il confronto principale applica la loro mediana a tutte le gallerie.
+
+Le 3.235 persone assenti da tutti i ruoli delle sette suddivisioni sono state ordinate con una permutazione a seed 0. Le prime 1.500 (9.000 foto) determinano sia la proiezione sia la scala del quantizzatore; le altre 1.735 forniscono una sola query a testa, tutte valutate sulla prima galleria. Queste ultime persone non intervengono nel fit, nella scelta delle scale, nelle soglie o nell’iscrizione di nessuno dei tre bracci confrontati. Il braccio addizionale «published» conserva la scala storica sull’intera cache e serve a riprodurre i risultati della tesi.
+
+A 128 e 64 dimensioni si proietta l’embedding di ogni foto con PCA ortogonale, senza whitening. Dopo la normalizzazione si applicano la stessa fusione e la stessa regola di quantizzazione dei vettori originali. Per ciascun braccio la scala è il 99,5° percentile del valore assoluto delle coordinate del gruppo di fit diviso per tre, e i valori interi vengono limitati a [−3,3].
+
+| Procedura | Mediana delle 7 soglie | ID corretti su 896 | Falsi accessi su 3.500 | Falsi accessi su 1.735 persone distinte nella prima galleria |
+|---|---:|---:|---:|---:|
+| 512 originale, scala storica | 273 | 890 | 37 | 11 |
+| 512 originale, scala del gruppo di fit | 273 | 890 | 37 | 11 |
+| 128 PCA, scala del gruppo di fit | 41 | 887 | 30 | 20 |
+| 64 PCA, scala del gruppo di fit | 3 | 860 | 38 | 16 |
+
+Il valore 273 del controllo è l’esito del calcolo. Con la scala storica le sette soglie sono 258, 245, 288, 244, 273, 296, 273; con scala determinata solo dai 1.500 soggetti sono 258, 249, 288, 247, 273, 285, 274. Le dimensioni ridotte richiedono le proprie soglie.
+
+Sui 3.500 confronti appaiati, con 512 e 128 coordinate sono false accettazioni in entrambi i casi 5 ricerche, solo a 512 sono 32 e solo a 128 sono 25. Le altre 3.438 sono respinte da entrambi. Dei 2.952 sconosciuti, alcuni ricorrono in gallerie diverse: questi numeri contano ricerche e non persone. Il totale delle false accettazioni è inferiore con 128 coordinate in due gallerie, identico in tre e superiore in due. Fra le 896 query genuine, 887 sono corrette in entrambi i casi, tre soltanto a 512 e sei in nessuno dei due; il totale è identico in cinque gallerie e inferiore a 128 in due. Nella prova completamente separata su 1.735 persone, si osserva una falsa accettazione comune, 10 soltanto a 512, 19 soltanto a 128 e 1.705 persone respinte da entrambi. La direzione del cambiamento della FPIR aggregata dipende quindi dalla coorte. Le due scale della rappresentazione a 512 hanno restituito gli stessi indicatori di corretta identificazione e falsa accettazione per ogni ricerca in queste prove. Lo script ricalcola ogni soglia; i conteggi precedenti all’estensione agli incroci sono stati riprodotti integralmente.
+
+## Circuito cifrato e portata
+
+Il nucleo attuale richiede 512 coordinate; per una rappresentazione ridotta si completano i vettori con zeri, senza cambiare score o confronto. Con il medesimo limite pubblico di norma quadratica della query (1.024), le massime ampiezze di dominio nelle sette gallerie sono 3.381, 1.649 e 1.237 valori, rispettivamente 12, 11 e 11 bit. Tutti richiedono ancora tre cifre in base 16. Il registro per 128 iscritti con soglia comune interna al dominio prevede sempre 1.184 rotazioni cieche, 1.152 cambi di chiave, 542 PFKS e 128 estrazioni iniziali (`varco/core/src/counts.rs`). Il numero di coefficienti non nulli cambia il calcolo degli score, e la PCA introduce sul client un’operazione ulteriore. L’uguaglianza dei conteggi non è una misura di latenza.
+
+Per ciascuna delle tre rappresentazioni con scala del gruppo di fit si è verificato il circuito su due query predefinite della prima suddivisione (prima query genuina e prima query sconosciuta), una famiglia di chiavi nuova per braccio. I sei codici decifrati sono corretti (1 e 0 nei tre bracci) e per ogni query sono stati controllati tutti i 128 score. Tutte le tracce hanno 384 cifre estratte, 542 dati selezionati e 128 controlli. I log `fhe-*.log` sono ricevute di correttezza; le durate del test includono la strumentazione e non misurano la latenza del servizio. La prova verifica il nucleo cifrato su vettori completati con zeri; una nuova applicazione richiederebbe distribuzione coerente dei pesi PCA, aggiornamento di tutti i riferimenti e ricalibrazione della soglia.
+
+Per riprodurre i confronti dalla radice del progetto eseguire `.venv/bin/python docs/validazione/procedure-2026-11-26/pca/verifica.py` e `.venv/bin/python docs/validazione/procedure-2026-11-26/pca/interi.py`. I risultati aggregati sono in `risultati.json` e `interi.json`. Il test locale su vettori sintetizzati dalle foto è riproducibile impostando `VARCO_PCA_FIXTURE_DIR` a una directory privata vuota nel secondo script, poi impostando `VARCO_NOISE_FAMILIES=1` e `VARCO_NOISE_DATA` a ciascuna fixture nel test di Varco `noise_of_every_traced_value_stays_within_its_margin`. Immagini, embedding e input individuali non vengono pubblicati.
+
+Il binario dei sei controlli è quello strumentato per gli indirizzi a partire dalla revisione Varco 8b1e6f4. Il SHA-256 osservato è `fc116bb6b5be76a64bbdcc129aea5a99c810ac4018b453b81aca49f0e9d322c6`; la patch e il procedimento di compilazione sono in `../rumore/`. Le righe ADDRESS nei tre log provengono da quel test e attestano l’esecuzione della strumentazione. Le impronte del binario, della patch, delle tre ricevute e delle fixture protette sono in `prove-cifrate.json`. Il precedente replay delle 26 prove usava un diverso binario diagnostico.
+
+## Tempo del nucleo ordinario
+
+Il 26 novembre si è misurato sullo stesso Mac il tempo della sola chiamata pubblica `EvaluationKeys::evaluate`. Il runner usa il normale archivio release di Varco e l’encoder `varco_wire::encode_probe_coefficients`. Il binario è distinto dai test con tracce dei valori intermedi. Al di fuori del timer si generano le chiavi, si calcolano i piani pubblici, si preparano e cifrano le query, si decifrano i risultati e si controllano i conteggi. Non entrano nel tempo il calcolo del riconoscitore, la proiezione PCA, l’HTTP e l’elaborazione del telefono.
+
+I bracci usano le stesse identità, gli stessi ritratti d’iscrizione e le stesse due acquisizioni (prima genuina e prima sconosciuta della prima galleria, 128 iscritti). Ogni braccio usa i riferimenti, la soglia e i vettori della propria rappresentazione. A 128 e 64 coordinate si aggiungono zeri fino alle 512 previste dal contratto. Si usano due famiglie fresche. Ogni famiglia valuta tutti i bracci, con una richiesta di riscaldamento per braccio e sei blocchi cronometrati. Ogni blocco usa un’unica query per i tre bracci. Tutte le sei permutazioni dell’ordine dei bracci sono rappresentate una volta per famiglia e una volta per tipo di query; ogni braccio compare quindi lo stesso numero di volte in prima, seconda e terza posizione. Le ripetizioni riusano all’interno della stessa famiglia il cifrato della singola query del braccio; questi tempi descrivono l’elaborazione a regime. In tutti i 42 esiti (36 cronometrati, sei riscaldamenti) il confronto con l’oracolo e tutti i conteggi sono corretti. Si usa il piano FFT Dif4/base1024 e un pool di 16 thread. Le altre campagne di calcolo degli agenti erano sospese; erano attive le normali applicazioni dell’utente. Il campionamento del carico è riportato in `carico-tempi.txt`.
+
+| Coordinate utili | Secondi, mediana (min–max), 12 misure | Risparmio mediano rispetto a 512 nelle coppie | Blocchi più veloci di 512 |
+|---:|---|---:|---:|
+| 512 | 1,866 (1,786–2,006) | — | — |
+| 128 | 1,862 (1,789–1,942) | 9,96 ms; 0,54% | 6/12 |
+| 64 | 1,844 (1,813–1,954) | 13,90 ms; 0,74% | 9/12 |
+
+Le mediane dei guadagni percentuali appaiati per le due famiglie sono +1,80% e −0,68% a 128 coordinate, +0,22% e +1,29% a 64. La mediana delle differenze nelle coppie è un estimatore diverso dalla differenza fra le mediane dei bracci. A 128 coordinate il vantaggio cambia segno fra le due famiglie, e a 64 lo scarto mediano appaiato resta sotto l’1%. Questa prova non misura un circuito con meno cifre, un nuovo impacchettamento o parametri crittografici diversi.
+
+`tempi.csv` conserva tutte le righe; `analizza_tempi.py` verifica ordine, oracolo e contatori, producendo `sintesi-tempi.json`. Sorgente e istruzioni per ripetere il calcolo sono in `tempo.rs` e `ripeti_tempi.sh`; le impronte degli archivi ordinari e dell’eseguibile sono in `timing-pins.json`.

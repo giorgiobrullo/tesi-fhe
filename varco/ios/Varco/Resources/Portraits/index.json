@@ -1,0 +1,2217 @@
+{
+  "schema": "varco-portrait-bundle",
+  "version": 1,
+  "source_catalogue_sha256": "385361dfc37385d809dad89f920d64466e122640f2ba174cbb6d26b11470cc39",
+  "preset_sha256": "7efe8f7518ef3dcdea62a084e2b11be59d0d0c12b3d6d9843d447c4864f71523",
+  "notice": "Original public-domain or CC BY-SA 3.0 photographs, with individual credits below. The bundle preserves the source JPEG bytes; the interface displays cropped thumbnails. No affiliation or endorsement by the subjects or NASA is implied. Copyright licenses do not clear personality/publicity rights or all commercial uses. Model weights are separate non-commercial research inputs and are not in this bundle.",
+  "entries": [
+    {
+      "identity_id": "ae63c8fe-3bd8-53f6-b628-cb9b9d08d1c6",
+      "name": "Albert Einstein",
+      "position": 1,
+      "filename": "ae63c8fe-3bd8-53f6-b628-cb9b9d08d1c6.jpg",
+      "photo_sha256": "bb688551ba543a965e3aa2d85c617f25667e19a5ede7b57ec3955089a7bccae3",
+      "width": 500,
+      "height": 662,
+      "credits": {
+        "titolo": "Albert Einstein 1921 by F Schmutzer (3x4 close cropped).jpg",
+        "autore": "Ferdinand Schmutzer",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_1921_by_F_Schmutzer_(3x4_close_cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_1921_by_F_Schmutzer_(3x4_close_cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1066839013"
+      }
+    },
+    {
+      "identity_id": "29e3b483-f623-542f-b0f7-b1908c9de0a6",
+      "name": "Marie Curie",
+      "position": 2,
+      "filename": "29e3b483-f623-542f-b0f7-b1908c9de0a6.jpg",
+      "photo_sha256": "6c150322cc1067558915d1a0d50a419aef2104b86aa66739b555baff191b341e",
+      "width": 500,
+      "height": 707,
+      "credits": {
+        "titolo": "Marie Curie c1920 (cropped).jpg",
+        "autore": "Henri Manuel",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1177374343"
+      }
+    },
+    {
+      "identity_id": "2837cbac-e7cc-53eb-b89d-b9dcfb04ae87",
+      "name": "Alan Turing",
+      "position": 3,
+      "filename": "2837cbac-e7cc-53eb-b89d-b9dcfb04ae87.jpg",
+      "photo_sha256": "c1e54d06afde2476bedd2618508bb613f024c2890458cb60b51d7f85b133e02c",
+      "width": 500,
+      "height": 681,
+      "credits": {
+        "titolo": "Alan Turing Aged 16.jpg",
+        "autore": "Forse Arthur Reginald Chaffin (1893–1954)",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Alan_Turing_Aged_16.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Alan_Turing_Aged_16.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1119008388"
+      }
+    },
+    {
+      "identity_id": "8d29635f-d4b3-58ec-9af4-c5d153d11bb5",
+      "name": "Grace Hopper",
+      "position": 4,
+      "filename": "8d29635f-d4b3-58ec-9af4-c5d153d11bb5.jpg",
+      "photo_sha256": "4a54e31725a7bde53e88172e888400046e462cd2dda84f3cb4afe009e1e41f04",
+      "width": 500,
+      "height": 586,
+      "credits": {
+        "titolo": "Grace Hopper.jpg",
+        "autore": "James S. Davis",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1091445258"
+      }
+    },
+    {
+      "identity_id": "137b33f2-11ed-593e-a1f1-cfe5f910fc20",
+      "name": "Katherine Johnson",
+      "position": 5,
+      "filename": "137b33f2-11ed-593e-a1f1-cfe5f910fc20.jpg",
+      "photo_sha256": "1cd5db2f234a8795dafd3ca1f21a3df804d207a624d34c2feb2ebaabc19d918e",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Katherine Johnson 1983 (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910926507"
+      }
+    },
+    {
+      "identity_id": "0b677c77-5382-5222-b776-114030c9e963",
+      "name": "Richard Feynman",
+      "position": 6,
+      "filename": "0b677c77-5382-5222-b776-114030c9e963.jpg",
+      "photo_sha256": "d4515de44f9f3405b12dec1abc4b923ad90e06cf08614fab72aa33736af7f02d",
+      "width": 476,
+      "height": 599,
+      "credits": {
+        "titolo": "Richard Feynman Los Alamos ID badge (cropped).jpg",
+        "autore": "United States Army",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_Los_Alamos_ID_badge_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_Los_Alamos_ID_badge_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1122036272"
+      }
+    },
+    {
+      "identity_id": "dd3fa361-875f-5391-8092-a77afad11a9c",
+      "name": "Mark Hamill",
+      "position": 7,
+      "filename": "dd3fa361-875f-5391-8092-a77afad11a9c.jpg",
+      "photo_sha256": "83925b17bd022a157b7a6a1e0a99f3cc18c0abc2750bb3c36ecd9602f4bdc837",
+      "width": 500,
+      "height": 801,
+      "credits": {
+        "titolo": "Mark Hamill by Gage Skidmore.jpg",
+        "autore": "Gage Skidmore",
+        "licenza": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Mark_Hamill_by_Gage_Skidmore.jpg",
+        "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1243410017"
+      }
+    },
+    {
+      "identity_id": "bff8623a-3dc5-5ed5-bfe0-df0898afb232",
+      "name": "Carrie Fisher",
+      "position": 8,
+      "filename": "bff8623a-3dc5-5ed5-bfe0-df0898afb232.jpg",
+      "photo_sha256": "303c2a7b9ea7979292b88152b088be08388d1696ef98dfeb9bde18cbb49f92fe",
+      "width": 500,
+      "height": 786,
+      "credits": {
+        "titolo": "Carrie Fisher 2013.jpg",
+        "autore": "Riccardo Ghilardi photographer",
+        "licenza": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Carrie_Fisher_2013.jpg",
+        "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1005962355"
+      }
+    },
+    {
+      "identity_id": "4ef3b510-c033-57f3-a029-5eedcc841927",
+      "name": "Harrison Ford",
+      "position": 9,
+      "filename": "4ef3b510-c033-57f3-a029-5eedcc841927.jpg",
+      "photo_sha256": "b4b1e0b2a81f4b7095d48b62388041907a0169469ee416037b47940455fadc34",
+      "width": 500,
+      "height": 751,
+      "credits": {
+        "titolo": "Harrison Ford by Gage Skidmore.jpg",
+        "autore": "Gage Skidmore",
+        "licenza": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_by_Gage_Skidmore.jpg",
+        "licenza_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1108739866"
+      }
+    },
+    {
+      "identity_id": "9c17248a-04a3-598e-8f66-4a047505c9ba",
+      "name": "Neil Armstrong",
+      "position": 10,
+      "filename": "9c17248a-04a3-598e-8f66-4a047505c9ba.jpg",
+      "photo_sha256": "b318af12f2cb7c705754cf030769ad6c8b055c0cc20f145e8319c636c99ea5ed",
+      "width": 500,
+      "height": 623,
+      "credits": {
+        "titolo": "Portrait of Neil Armstrong.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Neil_Armstrong.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Neil_Armstrong.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1031914744"
+      }
+    },
+    {
+      "identity_id": "03c220a4-0054-53db-8744-24cd0c80c57e",
+      "name": "Sally Ride",
+      "position": 11,
+      "filename": "03c220a4-0054-53db-8744-24cd0c80c57e.jpg",
+      "photo_sha256": "9226b628f91279203c1568029535c6a84f3988b1ebc5af3606ebe001adade53d",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Sally Ride (1984).jpg",
+        "autore": "NASA; retouched by Coffeeandcrumbs",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Sally_Ride_(1984).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Sally_Ride_(1984).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1182700854"
+      }
+    },
+    {
+      "identity_id": "1ac18a31-e9e9-521c-be5f-fd9ddbc8aacb",
+      "name": "John Glenn",
+      "position": 12,
+      "filename": "1ac18a31-e9e9-521c-be5f-fd9ddbc8aacb.jpg",
+      "photo_sha256": "68572174f157aae9b568322dee7e57186f2d800313bda3acce22f3e56963bfd2",
+      "width": 500,
+      "height": 635,
+      "credits": {
+        "titolo": "John Glenn Portrait (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:John_Glenn_Portrait_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:John_Glenn_Portrait_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910392107"
+      }
+    },
+    {
+      "identity_id": "bcccab6f-3273-5b13-8c36-56fa333223cb",
+      "name": "Sunita Williams",
+      "position": 13,
+      "filename": "bcccab6f-3273-5b13-8c36-56fa333223cb.jpg",
+      "photo_sha256": "d094dcdbd27a444f0c79e0b8f5b4df6cf65b5f2bce6ad7f0adadb5d51e958a6c",
+      "width": 500,
+      "height": 711,
+      "credits": {
+        "titolo": "Sunita Williams in 2018 (cropped).jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Sunita_Williams_in_2018_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Sunita_Williams_in_2018_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1087657535"
+      }
+    },
+    {
+      "identity_id": "51c5adee-2130-5fab-819e-fd8eafe0ac25",
+      "name": "Peggy Whitson",
+      "position": 14,
+      "filename": "51c5adee-2130-5fab-819e-fd8eafe0ac25.jpg",
+      "photo_sha256": "2d9e8e8591939f6921b8e083001d5e2897bb7123ba030feab3007d8bd966bda6",
+      "width": 327,
+      "height": 446,
+      "credits": {
+        "titolo": "Peggy Whitson cropped.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Peggy_Whitson_cropped.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Peggy_Whitson_cropped.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=911074969"
+      }
+    },
+    {
+      "identity_id": "ca593e21-2e4a-5bb2-820d-16fd15611c6e",
+      "name": "Mae Jemison",
+      "position": 15,
+      "filename": "ca593e21-2e4a-5bb2-820d-16fd15611c6e.jpg",
+      "photo_sha256": "b333f74565911a97f3b2b405c6b6341a51a25c9046e99acafbd37bb2c81e58c0",
+      "width": 500,
+      "height": 630,
+      "credits": {
+        "titolo": "Mae Carol Jemison (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=994666845"
+      }
+    },
+    {
+      "identity_id": "591be2a0-89bf-578e-9621-24fe3c878050",
+      "name": "Kathryn D. Sullivan",
+      "position": 16,
+      "filename": "591be2a0-89bf-578e-9621-24fe3c878050.jpg",
+      "photo_sha256": "b323a7eb29389d433a00d03bea66af5d870e1d7d1d09a10fe53fb6affd17e9fb",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Kathryn D. Sullivan.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Kathryn_D._Sullivan.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Kathryn_D._Sullivan.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910742186"
+      }
+    },
+    {
+      "identity_id": "d28aed3f-bad1-5e15-ad0f-a77c8fa0004a",
+      "name": "Jessica Meir",
+      "position": 17,
+      "filename": "d28aed3f-bad1-5e15-ad0f-a77c8fa0004a.jpg",
+      "photo_sha256": "e2b3768620dbb097968f4ec6679f3c7f6cc298e3e95d1597656a34c22f52020a",
+      "width": 500,
+      "height": 667,
+      "credits": {
+        "titolo": "Jessica Meir (portrait crop).jpg",
+        "autore": "Bill Ingalls",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_(portrait_crop).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Jessica_Meir_(portrait_crop).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1249876526"
+      }
+    },
+    {
+      "identity_id": "bae6d4ad-eace-5770-a407-0917d143bda6",
+      "name": "Christina Koch",
+      "position": 18,
+      "filename": "bae6d4ad-eace-5770-a407-0917d143bda6.jpg",
+      "photo_sha256": "433a10dfd35a85033b8ea30673042f51809f2398eeee895d734c53f88a84d9c7",
+      "width": 500,
+      "height": 667,
+      "credits": {
+        "titolo": "Christina M. Hammock portrait.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Christina_M._Hammock_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Christina_M._Hammock_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1190520671"
+      }
+    },
+    {
+      "identity_id": "74cc62e0-b2f7-5ffa-97ef-62e5b69387d7",
+      "name": "Aaron Cohen",
+      "position": 19,
+      "filename": "74cc62e0-b2f7-5ffa-97ef-62e5b69387d7.jpg",
+      "photo_sha256": "801eac3053b65020ca10514eea7225d10c3e46eaae07fa8293cfb4a8d9cb2498",
+      "width": 500,
+      "height": 617,
+      "credits": {
+        "titolo": "Aaron Cohen - GPN-2002-000100.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Aaron_Cohen_-_GPN-2002-000100.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Aaron_Cohen_-_GPN-2002-000100.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=836212849"
+      }
+    },
+    {
+      "identity_id": "733c0ca1-8960-5907-b777-adea2700d47a",
+      "name": "Akihiko Hoshide",
+      "position": 20,
+      "filename": "733c0ca1-8960-5907-b777-adea2700d47a.jpg",
+      "photo_sha256": "241f757ba8d2852f1464dff5f6d3925fa0fb2086f8b5eb93bf33e2639db5a3fe",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Akihiko Hoshide, official portrait (2020).jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Akihiko_Hoshide,_official_portrait_(2020).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Akihiko_Hoshide,_official_portrait_(2020).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1210803490"
+      }
+    },
+    {
+      "identity_id": "25a7de1d-038b-50d2-9369-b17cf73fe624",
+      "name": "Alan G. Poindexter",
+      "position": 21,
+      "filename": "25a7de1d-038b-50d2-9369-b17cf73fe624.jpg",
+      "photo_sha256": "67b4fc02250ba83f50177bea46bfc0d069f4a640f6f326549d504e164ec35aeb",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Alan G. Poindexter.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Alan_G._Poindexter.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Alan_G._Poindexter.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1013421113"
+      }
+    },
+    {
+      "identity_id": "16315d29-e4d7-5c43-a451-f2dc75c2b8de",
+      "name": "Alan Shepard",
+      "position": 22,
+      "filename": "16315d29-e4d7-5c43-a451-f2dc75c2b8de.jpg",
+      "photo_sha256": "39ae3aed1d90331ab8bb21ca0063ba2561857abaecbe43d65b68e9fccac3059c",
+      "width": 500,
+      "height": 573,
+      "credits": {
+        "titolo": "Alan B. Shepard 1970 cropped.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Alan_B._Shepard_1970_cropped.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Alan_B._Shepard_1970_cropped.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=907726431"
+      }
+    },
+    {
+      "identity_id": "b26cdeb9-6b6e-5b77-bb56-cad80e8e54b7",
+      "name": "Aleksandr Kaleri",
+      "position": 23,
+      "filename": "b26cdeb9-6b6e-5b77-bb56-cad80e8e54b7.jpg",
+      "photo_sha256": "922c424b3ba3cd94f7bd0e17ab1b593500f336c9e5cf1435f845f020a1426b21",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Alexander Kaleri NASA portrait.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Alexander_Kaleri_NASA_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Alexander_Kaleri_NASA_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=788580975"
+      }
+    },
+    {
+      "identity_id": "b0843b11-0279-59a8-aaf5-fc110be3d7c7",
+      "name": "Alfred J. Eggers",
+      "position": 24,
+      "filename": "b0843b11-0279-59a8-aaf5-fc110be3d7c7.jpg",
+      "photo_sha256": "be343e6277ca8344c7e39aed6f4bab3fe9ec1ab0adae4d5d8401907054963406",
+      "width": 500,
+      "height": 624,
+      "credits": {
+        "titolo": "Alfred J. Eggers, Jr. - A-28665.jpg",
+        "autore": "NASA / Gaeton Faraone",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Alfred_J._Eggers,_Jr._-_A-28665.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Alfred_J._Eggers,_Jr._-_A-28665.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1045783253"
+      }
+    },
+    {
+      "identity_id": "6668d127-f124-5483-85b3-111f5010bd70",
+      "name": "Alfred Worden",
+      "position": 25,
+      "filename": "6668d127-f124-5483-85b3-111f5010bd70.jpg",
+      "photo_sha256": "0080642663f37109544e7984c03d5f55d92a9fc2046f6f16fe9a6b4e577854c9",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Al Worden Apollo 15 CMP.jpg",
+        "autore": "NASA, scanned by Kipp Teague",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Al_Worden_Apollo_15_CMP.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Al_Worden_Apollo_15_CMP.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1216634638"
+      }
+    },
+    {
+      "identity_id": "5b4c8272-b88d-5de2-9ce3-875d305be672",
+      "name": "Alvin Drew",
+      "position": 26,
+      "filename": "5b4c8272-b88d-5de2-9ce3-875d305be672.jpg",
+      "photo_sha256": "4d33ef4adf51cfd08c04545579aebe3da36c537618b1d548bcde5f660fd918b7",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Alvin drew-2007.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Alvin_drew-2007.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Alvin_drew-2007.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=904761694"
+      }
+    },
+    {
+      "identity_id": "8f089e72-810d-5878-a0b0-b253d41933de",
+      "name": "Andrew J. Feustel",
+      "position": 27,
+      "filename": "8f089e72-810d-5878-a0b0-b253d41933de.jpg",
+      "photo_sha256": "dee714a4de6a72aaaaea62c940700c233c2e69250f544d736e06126e1fd5e67e",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Andrew Feustel.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Andrew_Feustel.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Andrew_Feustel.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=903400808"
+      }
+    },
+    {
+      "identity_id": "2c549b54-0c8d-5349-a7da-2496001f4da1",
+      "name": "Andrew M. Allen",
+      "position": 28,
+      "filename": "2c549b54-0c8d-5349-a7da-2496001f4da1.jpg",
+      "photo_sha256": "ec31a6a80af5477d3fea46abd27772ff9e4e4f5b074bb2d04bec7277c23c528b",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Andrew allen.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Andrew_allen.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Andrew_allen.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=903512606"
+      }
+    },
+    {
+      "identity_id": "d31e0651-791c-5236-9811-75b3b3f08643",
+      "name": "Andrew R. Morgan",
+      "position": 29,
+      "filename": "d31e0651-791c-5236-9811-75b3b3f08643.jpg",
+      "photo_sha256": "c5dcdd8d6b3d8500630a6f1eea74db83dca6f288712e8501e4594e30b5d55004",
+      "width": 500,
+      "height": 667,
+      "credits": {
+        "titolo": "Andrew R. Morgan official portrait.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Andrew_R._Morgan_official_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Andrew_R._Morgan_official_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1181427170"
+      }
+    },
+    {
+      "identity_id": "19ad45e6-cf90-5640-bf37-fa1b2550e7ee",
+      "name": "Andrew Schally",
+      "position": 30,
+      "filename": "19ad45e6-cf90-5640-bf37-fa1b2550e7ee.jpg",
+      "photo_sha256": "f0663afdb281b9fa392326a7d7061357a5d4d2db52feeb70de55937af5b4198a",
+      "width": 400,
+      "height": 523,
+      "credits": {
+        "titolo": "Andrew Schally portrait.jpg",
+        "autore": "US gov",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Andrew_Schally_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Andrew_Schally_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910327379"
+      }
+    },
+    {
+      "identity_id": "6511a9f0-4b3e-5019-a780-02a1ae67c86d",
+      "name": "André Kuipers",
+      "position": 31,
+      "filename": "6511a9f0-4b3e-5019-a780-02a1ae67c86d.jpg",
+      "photo_sha256": "375c16eaeaefc674738594f38787e0b793a3a7ab9b606722b485b2fcee5e5d94",
+      "width": 500,
+      "height": 498,
+      "credits": {
+        "titolo": "Kuiper highres.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Kuiper_highres.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Kuiper_highres.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=563944600"
+      }
+    },
+    {
+      "identity_id": "d888362c-6137-52f8-a048-83d9f082310d",
+      "name": "Anil Menon",
+      "position": 32,
+      "filename": "d888362c-6137-52f8-a048-83d9f082310d.jpg",
+      "photo_sha256": "6e8cef24456a11dc85bd4caa453fd29fa44577382c53258fd336d891fd1b6d22",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Anil Menon portrait.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Anil_Menon_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Anil_Menon_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1211326919"
+      }
+    },
+    {
+      "identity_id": "a739ab5b-b549-5bf8-842f-6d5cfad52b0a",
+      "name": "Anna Lee Fisher",
+      "position": 33,
+      "filename": "a739ab5b-b549-5bf8-842f-6d5cfad52b0a.jpg",
+      "photo_sha256": "5b8db4b39bdb9b1b610a4ff9239b9ddac10f0303bd1c3ea9e0d02a374d074b88",
+      "width": 500,
+      "height": 642,
+      "credits": {
+        "titolo": "Anna Fisher - 1979 (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Anna_Fisher_-_1979_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Anna_Fisher_-_1979_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1020503827"
+      }
+    },
+    {
+      "identity_id": "6630a24e-0073-5219-b6ea-ad8779cd86f6",
+      "name": "Anne McClain",
+      "position": 34,
+      "filename": "6630a24e-0073-5219-b6ea-ad8779cd86f6.jpg",
+      "photo_sha256": "7290eaa6293b5de7526f8b52f0c2d83740266b8f31bd49797d23971f1f94bb9a",
+      "width": 500,
+      "height": 667,
+      "credits": {
+        "titolo": "Anne C. McClain portrait.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Anne_C._McClain_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Anne_C._McClain_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1180026837"
+      }
+    },
+    {
+      "identity_id": "481b6b04-9515-510a-8643-607d7fc2b569",
+      "name": "Anthony Llewellyn",
+      "position": 35,
+      "filename": "481b6b04-9515-510a-8643-607d7fc2b569.jpg",
+      "photo_sha256": "8c8b2808d52f5a29e14ddcf2bf7a34af752060dbb5b510d59213d59903a6313d",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Anthony Llewellyn.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Anthony_Llewellyn.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Anthony_Llewellyn.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=953349376"
+      }
+    },
+    {
+      "identity_id": "331e42ac-4b29-513f-8fc1-841e9ae93565",
+      "name": "Anthony W. England",
+      "position": 36,
+      "filename": "331e42ac-4b29-513f-8fc1-841e9ae93565.jpg",
+      "photo_sha256": "ece24d27d48eba1561807219f895a4083e5fbc350dd4e14cfe8c1e3085098cb3",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "AnthonyWEngland.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:AnthonyWEngland.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:AnthonyWEngland.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=799007040"
+      }
+    },
+    {
+      "identity_id": "5cb7b578-8f4b-5c63-b68e-923aae3cfcc8",
+      "name": "Barbara Morgan",
+      "position": 37,
+      "filename": "5cb7b578-8f4b-5c63-b68e-923aae3cfcc8.jpg",
+      "photo_sha256": "ec26415080bd1598da3beee9632f7cd60d3a1189d58d2235b6c717f44f40ec99",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Barbara morgan.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Barbara_morgan.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Barbara_morgan.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1013372391"
+      }
+    },
+    {
+      "identity_id": "a06542db-4d66-5318-978b-b85fdf9c63d1",
+      "name": "Barry E. Wilmore",
+      "position": 38,
+      "filename": "a06542db-4d66-5318-978b-b85fdf9c63d1.jpg",
+      "photo_sha256": "59b52695b57b405dd47eed2b090b86ab4b4988296fcb170455182cdc031445c5",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Barry Wilmore.jpg",
+        "autore": "Bill Stafford",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Barry_Wilmore.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Barry_Wilmore.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1255110687"
+      }
+    },
+    {
+      "identity_id": "a41a12c4-532c-5515-8c9f-7ff48750a529",
+      "name": "Bill Anders",
+      "position": 39,
+      "filename": "a41a12c4-532c-5515-8c9f-7ff48750a529.jpg",
+      "photo_sha256": "ca90edf4d97f5566966a8b6a1e04c1a4e2b71d763cd92f238b34a77be967f7ae",
+      "width": 500,
+      "height": 667,
+      "credits": {
+        "titolo": "William Anders 1964 (3x4 cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:William_Anders_1964_(3x4_cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:William_Anders_1964_(3x4_cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1048994749"
+      }
+    },
+    {
+      "identity_id": "bfc7ccd7-1638-5873-a50c-de3d6d760851",
+      "name": "Bjarni Tryggvason",
+      "position": 40,
+      "filename": "bfc7ccd7-1638-5873-a50c-de3d6d760851.jpg",
+      "photo_sha256": "c5ce13c992f2915282c4dc735517001f64a953c01680a835610aec39ec59aa30",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Bjarni Tryggvason, Portrait 1997 - S97-06278 orig.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Bjarni_Tryggvason,_Portrait_1997_-_S97-06278_orig.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Bjarni_Tryggvason,_Portrait_1997_-_S97-06278_orig.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910788378"
+      }
+    },
+    {
+      "identity_id": "ea29771b-d381-562e-9dd3-2faa97dab9b1",
+      "name": "Brent W. Jett",
+      "position": 41,
+      "filename": "ea29771b-d381-562e-9dd3-2faa97dab9b1.jpg",
+      "photo_sha256": "6d4fa4a943213e5cd77573e81b26058a2fed48e5245fab5bb280eead05fb7f07",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Brent W. Jett - Official Astronaut Portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Brent_W._Jett_-_Official_Astronaut_Portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Brent_W._Jett_-_Official_Astronaut_Portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910844896"
+      }
+    },
+    {
+      "identity_id": "77ddba1b-0232-5ec6-8849-73259058ec74",
+      "name": "Brewster H. Shaw",
+      "position": 42,
+      "filename": "77ddba1b-0232-5ec6-8849-73259058ec74.jpg",
+      "photo_sha256": "69f15d5004b069c49a687758702321df353151cce883e07b33e3aed6916d0345",
+      "width": 500,
+      "height": 656,
+      "credits": {
+        "titolo": "Portrait - Astronaut Brewster Shaw.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_-_Astronaut_Brewster_Shaw.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Portrait_-_Astronaut_Brewster_Shaw.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=911301254"
+      }
+    },
+    {
+      "identity_id": "7063342a-a200-516b-aad2-e594b62007da",
+      "name": "Brian Duffy",
+      "position": 43,
+      "filename": "7063342a-a200-516b-aad2-e594b62007da.jpg",
+      "photo_sha256": "74155e7d18682ab7650718507325ddb3aa503f31ef3c25d4d0f7115812e60523",
+      "width": 500,
+      "height": 721,
+      "credits": {
+        "titolo": "Brian Duffy (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Brian_Duffy_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Brian_Duffy_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1038254424"
+      }
+    },
+    {
+      "identity_id": "a68d810b-aa2b-5872-96c6-05e9a8001be5",
+      "name": "Brian O'Leary",
+      "position": 44,
+      "filename": "a68d810b-aa2b-5872-96c6-05e9a8001be5.jpg",
+      "photo_sha256": "ce30da3e594eeae463ddccfdee08e7eed3a940a9df59cfe094182eade47e138c",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Brian O'Leary.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Brian_O%27Leary.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Brian_O%27Leary.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=953348579"
+      }
+    },
+    {
+      "identity_id": "6330343b-5941-5791-8312-cf3f9520f714",
+      "name": "Bruce E. Melnick",
+      "position": 45,
+      "filename": "6330343b-5941-5791-8312-cf3f9520f714.jpg",
+      "photo_sha256": "d5a4178f34f65c79072baed2d68073c22197fa3ab83b711b5d3286e2a1ffd0c1",
+      "width": 475,
+      "height": 600,
+      "credits": {
+        "titolo": "Bruce E. Melnick.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Bruce_E._Melnick.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Bruce_E._Melnick.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1219512608"
+      }
+    },
+    {
+      "identity_id": "7253d2f3-2b70-5877-987d-ecb5a490e6f2",
+      "name": "Bryan D. O'Connor",
+      "position": 46,
+      "filename": "7253d2f3-2b70-5877-987d-ecb5a490e6f2.jpg",
+      "photo_sha256": "1bb6e7a2cd6013dae199f1390ed3c7d8a3255f40a7eb1893e3f1b54598a30e11",
+      "width": 500,
+      "height": 627,
+      "credits": {
+        "titolo": "Bryan D. O'Connor.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Bryan_D._O%27Connor.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Bryan_D._O%27Connor.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=835867257"
+      }
+    },
+    {
+      "identity_id": "767f5176-049b-5571-856a-6be98e945cf5",
+      "name": "Carl E. Walz",
+      "position": 47,
+      "filename": "767f5176-049b-5571-856a-6be98e945cf5.jpg",
+      "photo_sha256": "4f151c61900c6c99de31c40821a66dd34d01c95229a56b1bee9a4ce75eed86bf",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Carl E. Walz.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Carl_E._Walz.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Carl_E._Walz.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=946254542"
+      }
+    },
+    {
+      "identity_id": "b6354d02-2490-52e9-aafa-83009dabaf59",
+      "name": "Carson Garrett",
+      "position": 48,
+      "filename": "b6354d02-2490-52e9-aafa-83009dabaf59.jpg",
+      "photo_sha256": "dd38f4487105ba7bb9c5f1023f53074617179ef08001cddd41b3d1f819d2f1d9",
+      "width": 500,
+      "height": 500,
+      "credits": {
+        "titolo": "Carson Garrett.jpg",
+        "autore": "NASA/JSC",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Carson_Garrett.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Carson_Garrett.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1016119279"
+      }
+    },
+    {
+      "identity_id": "f76cf0c6-472a-5300-afb9-dd569060d6de",
+      "name": "Catherine Coleman",
+      "position": 49,
+      "filename": "f76cf0c6-472a-5300-afb9-dd569060d6de.jpg",
+      "photo_sha256": "766c2ce6fcdbb29dcca7be71f7cbdf219c03835dd856c7bfb56319c27bd114d6",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Catherine Coleman.jpg",
+        "autore": "NASA/Johnson Space Center",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Catherine_Coleman.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Catherine_Coleman.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1013370878"
+      }
+    },
+    {
+      "identity_id": "3a5b110f-a88b-5996-90c3-3ff43f47ca76",
+      "name": "Charles Bolden",
+      "position": 50,
+      "filename": "3a5b110f-a88b-5996-90c3-3ff43f47ca76.jpg",
+      "photo_sha256": "a1e579a5726b2a081c72166173a48069b72948ca945b1eff2aa2d169d7f1ece8",
+      "width": 500,
+      "height": 645,
+      "credits": {
+        "titolo": "CharlesBolden.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:CharlesBolden.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:CharlesBolden.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=904675369"
+      }
+    },
+    {
+      "identity_id": "6a88f8fd-8e77-5ac9-a0e2-49589b1888d8",
+      "name": "Charles Camarda",
+      "position": 51,
+      "filename": "6a88f8fd-8e77-5ac9-a0e2-49589b1888d8.jpg",
+      "photo_sha256": "044ef63e7f762dc71caabc408bff2ff25cebaa12135ccb6e2dd6738d81c23871",
+      "width": 500,
+      "height": 626,
+      "credits": {
+        "titolo": "Charles J. Camarda.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_J._Camarda.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charles_J._Camarda.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=905895542"
+      }
+    },
+    {
+      "identity_id": "6b7e5d22-e0c9-5049-8425-b6020b226811",
+      "name": "Charles D. Walker",
+      "position": 52,
+      "filename": "6b7e5d22-e0c9-5049-8425-b6020b226811.jpg",
+      "photo_sha256": "7105ec8cf750629c5609b16e553f801eacf8fb7c8c6d3a96191ceba12c6965ae",
+      "width": 500,
+      "height": 623,
+      "credits": {
+        "titolo": "Charles D. Walker, Payload Specialist 1984.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_D._Walker,_Payload_Specialist_1984.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charles_D._Walker,_Payload_Specialist_1984.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=911348435"
+      }
+    },
+    {
+      "identity_id": "659fe483-68b7-592d-a3d3-a4537eeeae8f",
+      "name": "Charles J. Precourt",
+      "position": 53,
+      "filename": "659fe483-68b7-592d-a3d3-a4537eeeae8f.jpg",
+      "photo_sha256": "58ad4ccc3fd08bef98e1fe764ce667e62b3d55a795fab1f30cfb765f6db26ad9",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Charles Precourt - Official portrait of astronaut.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_Precourt_-_Official_portrait_of_astronaut.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charles_Precourt_-_Official_portrait_of_astronaut.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910946843"
+      }
+    },
+    {
+      "identity_id": "e01e2f6a-c6ab-52a0-8700-793f6d0fd4d2",
+      "name": "Charles L. Veach",
+      "position": 54,
+      "filename": "e01e2f6a-c6ab-52a0-8700-793f6d0fd4d2.jpg",
+      "photo_sha256": "59e50507505492133fa3fdabba9ff51a508460265fe7d4db720f9c209871251e",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Charles Veach.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_Veach.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charles_Veach.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=856422049"
+      }
+    },
+    {
+      "identity_id": "97bbe7e0-9a1e-59ba-96dc-2d775d6acca7",
+      "name": "Charles O. Hobaugh",
+      "position": 55,
+      "filename": "97bbe7e0-9a1e-59ba-96dc-2d775d6acca7.jpg",
+      "photo_sha256": "7a94648daca5c21d59a773319a29f5148ac4565ecfc9bd31aa62e54713d45d90",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Charles hobaugh-2006.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_hobaugh-2006.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charles_hobaugh-2006.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910448616"
+      }
+    },
+    {
+      "identity_id": "23d8fd77-ddd6-597f-9a94-abe5c8ee60ee",
+      "name": "Charles Simonyi",
+      "position": 56,
+      "filename": "23d8fd77-ddd6-597f-9a94-abe5c8ee60ee.jpg",
+      "photo_sha256": "2a1925ec00c0ae414abea821bb9ccf01450bfa9cd7885cb006c5ed236c0481be",
+      "width": 500,
+      "height": 671,
+      "credits": {
+        "titolo": "Charles simonyi2.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charles_simonyi2.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charles_simonyi2.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=914746888"
+      }
+    },
+    {
+      "identity_id": "36b6fa4e-354d-542e-b350-3b9d928e12e0",
+      "name": "Charlie Blackwell-Thompson",
+      "position": 57,
+      "filename": "36b6fa4e-354d-542e-b350-3b9d928e12e0.jpg",
+      "photo_sha256": "35e373b2696b36c5e367b0f8cab68062f4376a1dd8d181625dec5b5827c5e3cd",
+      "width": 500,
+      "height": 808,
+      "credits": {
+        "titolo": "Charlie Blackwell-Thompson NASA Portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Charlie_Blackwell-Thompson_NASA_Portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Charlie_Blackwell-Thompson_NASA_Portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910814191"
+      }
+    },
+    {
+      "identity_id": "71ae63fa-3953-5b6d-a11b-87ee3a25f83f",
+      "name": "Christa McAuliffe",
+      "position": 58,
+      "filename": "71ae63fa-3953-5b6d-a11b-87ee3a25f83f.jpg",
+      "photo_sha256": "9c301bc0a44b3ec65eb653c9a1766b7861ab9307ad1e1bc2c7ff2cecf85213ad",
+      "width": 500,
+      "height": 652,
+      "credits": {
+        "titolo": "ChristaMcAuliffe (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:ChristaMcAuliffe_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:ChristaMcAuliffe_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1027094707"
+      }
+    },
+    {
+      "identity_id": "b7653662-546f-5a77-9df8-f5ccbacbde57",
+      "name": "Christina Birch",
+      "position": 59,
+      "filename": "b7653662-546f-5a77-9df8-f5ccbacbde57.jpg",
+      "photo_sha256": "6afdd817deb164fb6f8d6103ddd6c0dcda9859db510bf4a504b356bf5753bc78",
+      "width": 500,
+      "height": 800,
+      "credits": {
+        "titolo": "Christina Birch portrait (cropped).jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Christina_Birch_portrait_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Christina_Birch_portrait_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1124284235"
+      }
+    },
+    {
+      "identity_id": "2179a173-1bb1-57c4-8c6e-3ffcb2a764ab",
+      "name": "Christopher Cassidy",
+      "position": 60,
+      "filename": "2179a173-1bb1-57c4-8c6e-3ffcb2a764ab.jpg",
+      "photo_sha256": "638513791de2ff01ea067077488fd96f85ef051fc340676eb1e57abf529a09f2",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Christopher John Cassidy.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Christopher_John_Cassidy.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Christopher_John_Cassidy.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1231263800"
+      }
+    },
+    {
+      "identity_id": "f536d75f-1d78-5b33-a716-5ed1adf6a143",
+      "name": "Christopher Ferguson",
+      "position": 61,
+      "filename": "f536d75f-1d78-5b33-a716-5ed1adf6a143.jpg",
+      "photo_sha256": "622e75fbd3f05a16ad1db4e1820f6f5a34dd278baceaa625be9cf3ded87207e5",
+      "width": 500,
+      "height": 610,
+      "credits": {
+        "titolo": "Christopher Ferguson in 2018 (cropped).jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Christopher_Ferguson_in_2018_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Christopher_Ferguson_in_2018_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910290963"
+      }
+    },
+    {
+      "identity_id": "d871accb-7db9-558b-9f73-0afb9418e0e9",
+      "name": "Claude Nicollier",
+      "position": 62,
+      "filename": "d871accb-7db9-558b-9f73-0afb9418e0e9.jpg",
+      "photo_sha256": "ebd7d388ebe40d7ce23beed6f0ba33f9d6ce771a8f1acb6747b2aac16cb3990d",
+      "width": 500,
+      "height": 707,
+      "credits": {
+        "titolo": "Claude Nicollier (1993, cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Claude_Nicollier_(1993,_cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Claude_Nicollier_(1993,_cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=911555673"
+      }
+    },
+    {
+      "identity_id": "2d5770ee-345c-5795-9468-95c0c523b8d5",
+      "name": "Clifton Williams",
+      "position": 63,
+      "filename": "2d5770ee-345c-5795-9468-95c0c523b8d5.jpg",
+      "photo_sha256": "b740e338cb77cf49dfc6f0c0830bb4152ff0d4a24e539ef3616408b6fcb6a162",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Williams-c.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Williams-c.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Williams-c.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=990478231"
+      }
+    },
+    {
+      "identity_id": "2a23ddb5-ed3c-50a7-b588-1419f20c177d",
+      "name": "Curtis Brown",
+      "position": 64,
+      "filename": "2a23ddb5-ed3c-50a7-b588-1419f20c177d.jpg",
+      "photo_sha256": "26d56e9ccbacb0430649a8499b295fd20c7221eb9d4772b8d499d2f516886be2",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Curtis L. Brown - Official portrait of 1987 astronaut candidate.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Curtis_L._Brown_-_Official_portrait_of_1987_astronaut_candidate.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Curtis_L._Brown_-_Official_portrait_of_1987_astronaut_candidate.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910978650"
+      }
+    },
+    {
+      "identity_id": "a5138fb9-baa7-5711-9efb-816a378724fc",
+      "name": "Daisuke Enomoto",
+      "position": 65,
+      "filename": "a5138fb9-baa7-5711-9efb-816a378724fc.jpg",
+      "photo_sha256": "275dc644feb19c3df86f16aab9eac1435b4fcbbec59b69c4368b061d810dc6d0",
+      "width": 500,
+      "height": 753,
+      "credits": {
+        "titolo": "Daisuke Enomoto.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Daisuke_Enomoto.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Daisuke_Enomoto.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=909781705"
+      }
+    },
+    {
+      "identity_id": "cf05cb39-a196-5239-baf7-e5545a57c51c",
+      "name": "Daniel T. Barry",
+      "position": 66,
+      "filename": "cf05cb39-a196-5239-baf7-e5545a57c51c.jpg",
+      "photo_sha256": "18e4607f3cfd17b8468707fe4ac630f014b04ede67c6cf39054af1c0b9faaffd",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Daniel Thomas Barry.jpg",
+        "autore": "Bill Stafford",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Daniel_Thomas_Barry.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Daniel_Thomas_Barry.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=884787465"
+      }
+    },
+    {
+      "identity_id": "3f8b8fb4-817e-5f5c-8912-6f922790121d",
+      "name": "David A. King",
+      "position": 67,
+      "filename": "3f8b8fb4-817e-5f5c-8912-6f922790121d.jpg",
+      "photo_sha256": "be755b047e48490358cc1ff622030734aaefb519068fccccf1e8517282f73afd",
+      "width": 500,
+      "height": 767,
+      "credits": {
+        "titolo": "DavidAKing.jpg",
+        "autore": "uploaded by User:Dravecky, from NASA photo.",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:DavidAKing.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:DavidAKing.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1003367365"
+      }
+    },
+    {
+      "identity_id": "3da51056-28a0-5cc0-8ebe-107237cd2256",
+      "name": "David M. Brown",
+      "position": 68,
+      "filename": "3da51056-28a0-5cc0-8ebe-107237cd2256.jpg",
+      "photo_sha256": "971499788e7e7dc794495f6340bfe62281445d2ddfd7f220048b1bc919685d86",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "David M. Brown, NASA photo portrait in orange suit.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:David_M._Brown,_NASA_photo_portrait_in_orange_suit.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:David_M._Brown,_NASA_photo_portrait_in_orange_suit.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=911560490"
+      }
+    },
+    {
+      "identity_id": "adc958d1-0292-5a62-aba5-0649b273d114",
+      "name": "David M. Walker",
+      "position": 69,
+      "filename": "adc958d1-0292-5a62-aba5-0649b273d114.jpg",
+      "photo_sha256": "ee3209c0a65f68000790e02e75487449df5591696d888a9b6dd1a12ccc6f9267",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Walker-dm.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Walker-dm.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Walker-dm.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1258372328"
+      }
+    },
+    {
+      "identity_id": "61e40fa8-4a57-511b-a1c8-1b16848aaa20",
+      "name": "David Saint-Jacques",
+      "position": 70,
+      "filename": "61e40fa8-4a57-511b-a1c8-1b16848aaa20.jpg",
+      "photo_sha256": "c47fa9e013676854ac49eb6d29b4e4b34febef3350e1396963718951f7fa0701",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "David Saint-Jacques official portrait.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:David_Saint-Jacques_official_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:David_Saint-Jacques_official_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1181428522"
+      }
+    },
+    {
+      "identity_id": "0da01c57-90c4-5df3-a37c-12714a2438d0",
+      "name": "Deke Slayton",
+      "position": 71,
+      "filename": "0da01c57-90c4-5df3-a37c-12714a2438d0.jpg",
+      "photo_sha256": "170ba5f3a114397f0d0e849a1dfc311b93afff665327d0a03b2d7002c985df9b",
+      "width": 500,
+      "height": 646,
+      "credits": {
+        "titolo": "Deke Slayton 1962 portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Deke_Slayton_1962_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Deke_Slayton_1962_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1199584993"
+      }
+    },
+    {
+      "identity_id": "e7c5d302-5f17-56f1-98c3-d667171e9e89",
+      "name": "Dick Scobee",
+      "position": 72,
+      "filename": "e7c5d302-5f17-56f1-98c3-d667171e9e89.jpg",
+      "photo_sha256": "a1851d2629f4f5e4935e5c2e6780ef28b721d01eeb376ad178f80e2e6d034e44",
+      "width": 500,
+      "height": 641,
+      "credits": {
+        "titolo": "Francis Richard Scobee.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Francis_Richard_Scobee.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Francis_Richard_Scobee.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1082129331"
+      }
+    },
+    {
+      "identity_id": "3c839d3a-78d7-53e8-91ae-f1b0dfe47adf",
+      "name": "Dominic L. Pudwill Gorie",
+      "position": 73,
+      "filename": "3c839d3a-78d7-53e8-91ae-f1b0dfe47adf.jpg",
+      "photo_sha256": "dca88dcfc67174d5f4d9f472aed363755f99cf44dae7314fe170a368a29445c1",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Dominic Gorie, portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Dominic_Gorie,_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Dominic_Gorie,_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1208797436"
+      }
+    },
+    {
+      "identity_id": "c66658f2-6c34-5ef5-aec4-81db6d1fbf25",
+      "name": "Donald A. Thomas",
+      "position": 74,
+      "filename": "c66658f2-6c34-5ef5-aec4-81db6d1fbf25.jpg",
+      "photo_sha256": "aabc374d8ee556cbb7dc5fd2ca4e9275baf6839558338f60c79083bd8aec0a22",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Donald A. Thomas - Portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Donald_A._Thomas_-_Portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Donald_A._Thomas_-_Portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1197780736"
+      }
+    },
+    {
+      "identity_id": "4e73e010-2dfd-5c7e-83bc-08044b0698e3",
+      "name": "Donald E. Williams",
+      "position": 75,
+      "filename": "4e73e010-2dfd-5c7e-83bc-08044b0698e3.jpg",
+      "photo_sha256": "f2bce158eac8345eee603d7a9b1f3876e1ed011f2eae40326cdae9d8645f17f1",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Portrait - Astronaut Donald E. Williams.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Portrait_-_Astronaut_Donald_E._Williams.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Portrait_-_Astronaut_Donald_E._Williams.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910745950"
+      }
+    },
+    {
+      "identity_id": "5f8f7dcc-d5b7-5bbc-91b7-584fbf91810d",
+      "name": "Donald H. Peterson",
+      "position": 76,
+      "filename": "5f8f7dcc-d5b7-5bbc-91b7-584fbf91810d.jpg",
+      "photo_sha256": "bbfcd33915c9d7664691841985b04ffd53c0612982927ced0b2277a8bfc0a47a",
+      "width": 500,
+      "height": 632,
+      "credits": {
+        "titolo": "Donald Peterson-NASA-file-photo.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Donald_Peterson-NASA-file-photo.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Donald_Peterson-NASA-file-photo.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1209091968"
+      }
+    },
+    {
+      "identity_id": "8c8153d7-5b01-56de-b5b6-a8c204197f6b",
+      "name": "Donald Pettit",
+      "position": 77,
+      "filename": "8c8153d7-5b01-56de-b5b6-a8c204197f6b.jpg",
+      "photo_sha256": "854a92ee02924cdac909a034cb8999302efd620404cecf65bea4ba861eb92dee",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Donald R. Pettit.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Donald_R._Pettit.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Donald_R._Pettit.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1209092294"
+      }
+    },
+    {
+      "identity_id": "70388022-b050-50c1-882a-8978bf45e202",
+      "name": "Donald R. McMonagle",
+      "position": 78,
+      "filename": "70388022-b050-50c1-882a-8978bf45e202.jpg",
+      "photo_sha256": "674553d3730f6163cf146bd558cd1c9dff52b924e07e221f68c0b93662e4d67b",
+      "width": 475,
+      "height": 600,
+      "credits": {
+        "titolo": "Donald McMonagle.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Donald_McMonagle.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Donald_McMonagle.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1209090946"
+      }
+    },
+    {
+      "identity_id": "88940fdb-d7d9-5eae-a19e-55202995bfb9",
+      "name": "Dorothy M. Metcalf-Lindenburger",
+      "position": 79,
+      "filename": "88940fdb-d7d9-5eae-a19e-55202995bfb9.jpg",
+      "photo_sha256": "95d5bb74335b803c19ec6e0a9ce0e7cd330e883df0546f9a8b41cb40d4d78f9d",
+      "width": 500,
+      "height": 653,
+      "credits": {
+        "titolo": "Dorothy M Metcalf-Lindenburger.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Dorothy_M_Metcalf-Lindenburger.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Dorothy_M_Metcalf-Lindenburger.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1231264945"
+      }
+    },
+    {
+      "identity_id": "03d9b03b-bf5f-5d49-a886-d9de36abbc42",
+      "name": "Douglas G. Hurley",
+      "position": 80,
+      "filename": "03d9b03b-bf5f-5d49-a886-d9de36abbc42.jpg",
+      "photo_sha256": "e37eda5ced2f81b7bca61fa049e56658e67773c2a336234274d9b63b6831f4fa",
+      "width": 500,
+      "height": 814,
+      "credits": {
+        "titolo": "Douglas Hurley in 2018 (cropped).jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Douglas_Hurley_in_2018_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Douglas_Hurley_in_2018_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1127226710"
+      }
+    },
+    {
+      "identity_id": "362616b5-adfd-5106-9400-d5d349ff182f",
+      "name": "Duane G. Carey",
+      "position": 81,
+      "filename": "362616b5-adfd-5106-9400-d5d349ff182f.jpg",
+      "photo_sha256": "d7751da7ad0e64be5430fd533308143f09b99894230bb75194266ac428c473e9",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Duane Carey.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Duane_Carey.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Duane_Carey.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1213874290"
+      }
+    },
+    {
+      "identity_id": "02381c22-06bd-56e6-b1f2-05f2e3d0ed97",
+      "name": "Ed Lu",
+      "position": 82,
+      "filename": "02381c22-06bd-56e6-b1f2-05f2e3d0ed97.jpg",
+      "photo_sha256": "dc19c4343169735ef40930f66120eb44e47cec28ccb3eafb20f4c4e113773cf0",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Edward Tsang Lu (cropped).jpg",
+        "autore": "NASA (Johnson Space Center)",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Edward_Tsang_Lu_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Edward_Tsang_Lu_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1094838300"
+      }
+    },
+    {
+      "identity_id": "c823b6fb-4361-58c3-bb6c-f9782b1c3aeb",
+      "name": "Ed White",
+      "position": 83,
+      "filename": "c823b6fb-4361-58c3-bb6c-f9782b1c3aeb.jpg",
+      "photo_sha256": "e9784634435cbc0ad49af20f5040dca90324a86887c44162962671d8c09afd50",
+      "width": 500,
+      "height": 624,
+      "credits": {
+        "titolo": "Edward H. White II portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Edward_H._White_II_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Edward_H._White_II_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1176761839"
+      }
+    },
+    {
+      "identity_id": "4682c3f5-a99e-5bd5-8391-7584862c3161",
+      "name": "Edgar Mitchell",
+      "position": 84,
+      "filename": "4682c3f5-a99e-5bd5-8391-7584862c3161.jpg",
+      "photo_sha256": "c7453349f2b2da02f3bffd9857e029a55043e1d934db5057e29e73f3d1163846",
+      "width": 500,
+      "height": 632,
+      "credits": {
+        "titolo": "Edgar Mitchell (1971 portrait).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Edgar_Mitchell_(1971_portrait).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Edgar_Mitchell_(1971_portrait).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1223523127"
+      }
+    },
+    {
+      "identity_id": "8c5bac31-16cf-59ab-9592-49c28732f8c3",
+      "name": "Eileen Collins",
+      "position": 85,
+      "filename": "8c5bac31-16cf-59ab-9592-49c28732f8c3.jpg",
+      "photo_sha256": "a37f81dee21508f548212147a172d36d2890c7f26184f2b9833496af69175f3f",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Commander Eileen Collins - GPN-2000-001177.jpg",
+        "autore": "Robert Markowitz",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Commander_Eileen_Collins_-_GPN-2000-001177.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Commander_Eileen_Collins_-_GPN-2000-001177.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=866243527"
+      }
+    },
+    {
+      "identity_id": "7585f711-0693-5aa3-aad7-ffa0fa106fe0",
+      "name": "Elizabeth Ruth",
+      "position": 86,
+      "filename": "7585f711-0693-5aa3-aad7-ffa0fa106fe0.jpg",
+      "photo_sha256": "785a583e0c3f53a0322b961b0bf2ba4cff87a1664bbf28980a8830b562e1b89f",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Elizabeth “Liz” Ruth, Armstrong Flight Research Center official photo.jpg",
+        "autore": "NASA/Ken Ulbrich",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_%E2%80%9CLiz%E2%80%9D_Ruth,_Armstrong_Flight_Research_Center_official_photo.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Elizabeth_%E2%80%9CLiz%E2%80%9D_Ruth,_Armstrong_Flight_Research_Center_official_photo.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1269798391"
+      }
+    },
+    {
+      "identity_id": "3ef7e251-f25b-5a02-a3ca-342a0fb15324",
+      "name": "Ellen Ochoa",
+      "position": 87,
+      "filename": "3ef7e251-f25b-5a02-a3ca-342a0fb15324.jpg",
+      "photo_sha256": "2bfaca8ac8fd0c7b773471d244a371791470178de3d56cf93ea23217ca585a97",
+      "width": 500,
+      "height": 626,
+      "credits": {
+        "titolo": "Ellen Ochoa (cropped).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Ellen_Ochoa_(cropped).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Ellen_Ochoa_(cropped).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1228044172"
+      }
+    },
+    {
+      "identity_id": "e5d82984-0b3a-5b1c-94f5-31ae930c49fe",
+      "name": "Ellen S. Baker",
+      "position": 88,
+      "filename": "e5d82984-0b3a-5b1c-94f5-31ae930c49fe.jpg",
+      "photo_sha256": "227f2f3ff64a1427a4d201c87b345dfec7171ec9cf9adaa3042483bed952105f",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Ellen Louise Shulman Baker.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Ellen_Louise_Shulman_Baker.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Ellen_Louise_Shulman_Baker.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1228042921"
+      }
+    },
+    {
+      "identity_id": "281b3e9c-2aec-5d02-8265-68e26aff8605",
+      "name": "Elliot See",
+      "position": 89,
+      "filename": "281b3e9c-2aec-5d02-8265-68e26aff8605.jpg",
+      "photo_sha256": "462eb282f6c3bdc024d533c48cfbf9005f059e1d11b739cd4cf353506dc7cfb4",
+      "width": 500,
+      "height": 571,
+      "credits": {
+        "titolo": "Elliot See - S64-29933 (cropped 2).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Elliot_See_-_S64-29933_(cropped_2).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Elliot_See_-_S64-29933_(cropped_2).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1242482844"
+      }
+    },
+    {
+      "identity_id": "9aed47db-ddbe-541f-baa3-e4a88afe590d",
+      "name": "Ellison Onizuka",
+      "position": 90,
+      "filename": "9aed47db-ddbe-541f-baa3-e4a88afe590d.jpg",
+      "photo_sha256": "a8db24f235cfbb66bad0ce6030f8855a7bcc4b41a4794c781ebbf5aff5c4260f",
+      "width": 500,
+      "height": 630,
+      "credits": {
+        "titolo": "Ellison Shoji Onizuka (NASA).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Ellison_Shoji_Onizuka_(NASA).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Ellison_Shoji_Onizuka_(NASA).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1228126121"
+      }
+    },
+    {
+      "identity_id": "36b1c79b-3bf0-5fd1-8558-d6e52ac56723",
+      "name": "F. Drew Gaffney",
+      "position": 91,
+      "filename": "36b1c79b-3bf0-5fd1-8558-d6e52ac56723.jpg",
+      "photo_sha256": "1dfde35029c82614300fd9c3578af8a85a6783215993e9beb79c7567113d1bbb",
+      "width": 500,
+      "height": 670,
+      "credits": {
+        "titolo": "Drew Gaffney portrait 1984.jpg",
+        "autore": "NASA/JSC",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Drew_Gaffney_portrait_1984.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Drew_Gaffney_portrait_1984.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1213238927"
+      }
+    },
+    {
+      "identity_id": "a06a0587-029a-5bc7-8815-b3da412c3514",
+      "name": "Forrest S. McCartney",
+      "position": 92,
+      "filename": "a06a0587-029a-5bc7-8815-b3da412c3514.jpg",
+      "photo_sha256": "e4b7d4dab62776b8b3b15783d6de9eff854c5bd1a3e5cfb8b92380fbeea32fbf",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Forrest S. McCartney, KSC Center Director - KSC-86PC-0339.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Forrest_S._McCartney,_KSC_Center_Director_-_KSC-86PC-0339.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Forrest_S._McCartney,_KSC_Center_Director_-_KSC-86PC-0339.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=978127389"
+      }
+    },
+    {
+      "identity_id": "7f1ad6a6-3268-5fb3-91b6-43d4c084be57",
+      "name": "Frank Borman",
+      "position": 93,
+      "filename": "7f1ad6a6-3268-5fb3-91b6-43d4c084be57.jpg",
+      "photo_sha256": "56f520f81cf63673008cee32ef8dd96e989b6d7da357c392869448d779c4800e",
+      "width": 500,
+      "height": 624,
+      "credits": {
+        "titolo": "Frank Borman NASA Portrait (S64-31455).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Frank_Borman_NASA_Portrait_(S64-31455).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Frank_Borman_NASA_Portrait_(S64-31455).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1260018561"
+      }
+    },
+    {
+      "identity_id": "6da01339-17d4-5b67-b36b-ad92aea45d52",
+      "name": "Frank L. Culbertson",
+      "position": 94,
+      "filename": "6da01339-17d4-5b67-b36b-ad92aea45d52.jpg",
+      "photo_sha256": "7e51b73b81ef0b52cc5a47fc11636807a43b5cc18044bcc9d2f8192d6cae6a69",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Frank L. Culbertson - Portrait 1984.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Frank_L._Culbertson_-_Portrait_1984.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Frank_L._Culbertson_-_Portrait_1984.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1180596124"
+      }
+    },
+    {
+      "identity_id": "ad6bf20c-56d3-5973-ad96-c1a4f95157b1",
+      "name": "Fyodor Yurchikhin",
+      "position": 95,
+      "filename": "ad6bf20c-56d3-5973-ad96-c1a4f95157b1.jpg",
+      "photo_sha256": "805284fbba22e0fe2191f2250e93113e59d7255f097c41842f96b447eb8834c0",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Yurchikhin.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Yurchikhin.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Yurchikhin.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1278143559"
+      }
+    },
+    {
+      "identity_id": "eb45015d-2add-5658-a7ed-aace5a38c0a5",
+      "name": "George T. Whitesides",
+      "position": 96,
+      "filename": "eb45015d-2add-5658-a7ed-aace5a38c0a5.jpg",
+      "photo_sha256": "79be3cba95c9e7f33c0b8e201971eba178e73030d9555259d9bf0d8ee55c38f3",
+      "width": 500,
+      "height": 647,
+      "credits": {
+        "titolo": "George T. Whitesides official portrait.jpg",
+        "autore": "Bill Ingalls",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:George_T._Whitesides_official_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:George_T._Whitesides_official_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1271353880"
+      }
+    },
+    {
+      "identity_id": "69ba2ee2-925a-59a9-9c6c-cd72860120a8",
+      "name": "Gerald Carr",
+      "position": 97,
+      "filename": "69ba2ee2-925a-59a9-9c6c-cd72860120a8.jpg",
+      "photo_sha256": "15911931c076cb686c8df709d7a90e0ea2b982ed36a2a978d3f170d792e2d4fc",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Gerald P. Carr 2.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Gerald_P._Carr_2.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Gerald_P._Carr_2.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1271597117"
+      }
+    },
+    {
+      "identity_id": "798882ce-702a-598f-9b54-835e3f34615c",
+      "name": "Glynn Lunney",
+      "position": 98,
+      "filename": "798882ce-702a-598f-9b54-835e3f34615c.jpg",
+      "photo_sha256": "edd541c6a20f7386468be0538135272e76438394fa1dc023b4a3f62397eb75d7",
+      "width": 500,
+      "height": 630,
+      "credits": {
+        "titolo": "Glynn S. Lunney.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Glynn_S._Lunney.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Glynn_S._Lunney.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1274793183"
+      }
+    },
+    {
+      "identity_id": "4a5f60b4-8fff-53e9-81db-bef0c088ad24",
+      "name": "Gordon Cooper",
+      "position": 99,
+      "filename": "4a5f60b4-8fff-53e9-81db-bef0c088ad24.jpg",
+      "photo_sha256": "f62999fd13894a9ed5e158a4400c2fbd52801f13d4e60c2039bbde1d62034281",
+      "width": 500,
+      "height": 880,
+      "credits": {
+        "titolo": "Mercury Suit Gordon Cooper.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Mercury_Suit_Gordon_Cooper.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Mercury_Suit_Gordon_Cooper.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1043017588"
+      }
+    },
+    {
+      "identity_id": "127891fa-1fea-576a-a3e1-b074be586057",
+      "name": "Gregory C. Johnson",
+      "position": 100,
+      "filename": "127891fa-1fea-576a-a3e1-b074be586057.jpg",
+      "photo_sha256": "c5d18dcdf159950a66426ea04bb5bc6568d67f1c379d7903cb848f72a966c325",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Gregory Carl Johnson.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Gregory_Carl_Johnson.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Gregory_Carl_Johnson.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1051831274"
+      }
+    },
+    {
+      "identity_id": "4bbcc32a-df68-5a90-94cb-35c27debaa0b",
+      "name": "Gregory H. Johnson",
+      "position": 101,
+      "filename": "4bbcc32a-df68-5a90-94cb-35c27debaa0b.jpg",
+      "photo_sha256": "5dbb5971be876e63bdcb12df629a7a989c5d09215e2b686e97abd015b4985cbd",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Gregory H. Johnson.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Gregory_H._Johnson.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Gregory_H._Johnson.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1265863860"
+      }
+    },
+    {
+      "identity_id": "769d9b4b-3815-5812-9fea-809b11062ffe",
+      "name": "Gregory Jarvis",
+      "position": 102,
+      "filename": "769d9b4b-3815-5812-9fea-809b11062ffe.jpg",
+      "photo_sha256": "9a2d9882581be7bb53232ad271ba20b2ec394201f0f517142307a680a7eacf74",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Gregory Jarvis (NASA).jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Gregory_Jarvis_(NASA).jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Gregory_Jarvis_(NASA).jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1155111308"
+      }
+    },
+    {
+      "identity_id": "8442e3de-b23d-53f0-8c26-e7534776e7bb",
+      "name": "Gregory L. Robinson",
+      "position": 103,
+      "filename": "8442e3de-b23d-53f0-8c26-e7534776e7bb.jpg",
+      "photo_sha256": "9216bab60b8696c4fc00a59210dab86199e8aab1980de9272a9494b8b29fe549",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Gregory L. Robinson portrait.jpg",
+        "autore": "Joel Kowsky",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Gregory_L._Robinson_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Gregory_L._Robinson_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1211770802"
+      }
+    },
+    {
+      "identity_id": "59d1450a-b57c-593b-b107-dc6748d85034",
+      "name": "Guion Bluford",
+      "position": 104,
+      "filename": "59d1450a-b57c-593b-b107-dc6748d85034.jpg",
+      "photo_sha256": "960429a0bb8b0591c5c7d5d589258c064707d625bf35076a22c0f98469465da1",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Guion Bluford.jpg",
+        "autore": "NASA; retouched by Cofeeandcrumbs",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Guion_Bluford.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Guion_Bluford.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1251864246"
+      }
+    },
+    {
+      "identity_id": "397e5fdf-6841-5941-a5af-ce4e92a0978b",
+      "name": "Gus Grissom",
+      "position": 105,
+      "filename": "397e5fdf-6841-5941-a5af-ce4e92a0978b.jpg",
+      "photo_sha256": "77d4f5c79aa14e873cded8fce38b112cce25414f0fade46eb36307a3136de6e0",
+      "width": 500,
+      "height": 612,
+      "credits": {
+        "titolo": "Virgil I. (Gus) Grissom portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Virgil_I._(Gus)_Grissom_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Virgil_I._(Gus)_Grissom_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1197387098"
+      }
+    },
+    {
+      "identity_id": "dcb449c4-1b78-591e-a664-fd8487e74ab6",
+      "name": "Hans Schlegel",
+      "position": 106,
+      "filename": "dcb449c4-1b78-591e-a664-fd8487e74ab6.jpg",
+      "photo_sha256": "58d3746765e9dba1fb09f933d7f39e5344033055e547c874de8fdcf8d493b25e",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Hans schlegel v2.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Hans_schlegel_v2.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Hans_schlegel_v2.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=563931546"
+      }
+    },
+    {
+      "identity_id": "557fecee-df97-5e54-8981-d6cd81e32686",
+      "name": "Harrison Schmitt",
+      "position": 107,
+      "filename": "557fecee-df97-5e54-8981-d6cd81e32686.jpg",
+      "photo_sha256": "e859935ad1f3ba26c882d01cdc242a55ffd7a9c16b3211d1f290d56812044bef",
+      "width": 500,
+      "height": 714,
+      "credits": {
+        "titolo": "Harrison H. Schmitt.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Harrison_H._Schmitt.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Harrison_H._Schmitt.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=970364261"
+      }
+    },
+    {
+      "identity_id": "cd22b801-bc70-59a7-9ca1-7a0300101ab2",
+      "name": "Henry Hartsfield",
+      "position": 108,
+      "filename": "cd22b801-bc70-59a7-9ca1-7a0300101ab2.jpg",
+      "photo_sha256": "af2fc27f3775dc6d4b7465a1a2325d2e34ea4d3fa96e5bb0aa10f9612e9a771d",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Hartsfield-hw.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Hartsfield-hw.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Hartsfield-hw.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1011730557"
+      }
+    },
+    {
+      "identity_id": "619e5ea3-46b9-5db6-9678-ffc4b896d1af",
+      "name": "Ilan Ramon",
+      "position": 109,
+      "filename": "619e5ea3-46b9-5db6-9678-ffc4b896d1af.jpg",
+      "photo_sha256": "3b7c0b3fb47da6b832b496ae672d18039887d7d2bbf2496cf85314e3c7b44dcc",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Ilan Ramon, NASA photo portrait in orange suit.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Ilan_Ramon,_NASA_photo_portrait_in_orange_suit.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Ilan_Ramon,_NASA_photo_portrait_in_orange_suit.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1010328677"
+      }
+    },
+    {
+      "identity_id": "f452d6c1-d6e1-5569-974c-40f4b0ee5f48",
+      "name": "Irene D. Long",
+      "position": 110,
+      "filename": "f452d6c1-d6e1-5569-974c-40f4b0ee5f48.jpg",
+      "photo_sha256": "6be96d2b26d868a5523ac7383ee09f23aa956425295c58ef9f97cc8fe3d878d7",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "Irene D. Long, Director Biomedical Office - KSC-98PC-0007.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Irene_D._Long,_Director_Biomedical_Office_-_KSC-98PC-0007.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Irene_D._Long,_Director_Biomedical_Office_-_KSC-98PC-0007.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=948858431"
+      }
+    },
+    {
+      "identity_id": "d055c97c-15e9-5352-85b1-4b6ab0640381",
+      "name": "J. Wayne Littles",
+      "position": 111,
+      "filename": "d055c97c-15e9-5352-85b1-4b6ab0640381.jpg",
+      "photo_sha256": "d85686454dc057f73b8cdc88e4aa2c0ff166230f69610294e51659e176af474f",
+      "width": 500,
+      "height": 674,
+      "credits": {
+        "titolo": "JWayneLittles2.jpg",
+        "autore": "NASA\n\nuploaded by User:Dravecky",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:JWayneLittles2.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:JWayneLittles2.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1064482872"
+      }
+    },
+    {
+      "identity_id": "8a6600fb-1143-587a-b281-330f7b272997",
+      "name": "James A. Pawelczyk",
+      "position": 112,
+      "filename": "8a6600fb-1143-587a-b281-330f7b272997.jpg",
+      "photo_sha256": "7dd4dcb05c79f64cbaab7f63e6d0934b76203834525fb696fc961c7dab3f4a19",
+      "width": 400,
+      "height": 500,
+      "credits": {
+        "titolo": "James A Pawelczyk.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_A_Pawelczyk.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_A_Pawelczyk.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=968854142"
+      }
+    },
+    {
+      "identity_id": "8bc87658-75e7-5851-abe3-b8447d6f21b7",
+      "name": "James Buchli",
+      "position": 113,
+      "filename": "8bc87658-75e7-5851-abe3-b8447d6f21b7.jpg",
+      "photo_sha256": "b42dae974f5f0fd86d1bb6e5907fd53f3fe03668cf5f5f79b4643eeb8573c74c",
+      "width": 500,
+      "height": 634,
+      "credits": {
+        "titolo": "Astronaut James Buchli - Portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Astronaut_James_Buchli_-_Portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Astronaut_James_Buchli_-_Portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910805247"
+      }
+    },
+    {
+      "identity_id": "1acb1757-a59d-5e1f-8522-8592e60e3c50",
+      "name": "James C. Adamson",
+      "position": 114,
+      "filename": "1acb1757-a59d-5e1f-8522-8592e60e3c50.jpg",
+      "photo_sha256": "48b625d1cc154d0fc5441a73cf6960e9f4d66040d58fe83b66c19fe427449b18",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "James Adamson.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_Adamson.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_Adamson.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=731089602"
+      }
+    },
+    {
+      "identity_id": "a7e7eb74-2339-587b-89a5-8b4ac0cfed16",
+      "name": "James C. Fletcher",
+      "position": 115,
+      "filename": "a7e7eb74-2339-587b-89a5-8b4ac0cfed16.jpg",
+      "photo_sha256": "39179751a59c7dea1a19876bc290d7f53affc41f7d3253636b606f25ffcddaa1",
+      "width": 500,
+      "height": 635,
+      "credits": {
+        "titolo": "James Fletcher, official NASA portrait.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_Fletcher,_official_NASA_portrait.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_Fletcher,_official_NASA_portrait.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1183337931"
+      }
+    },
+    {
+      "identity_id": "d4832d4e-8c8d-5c56-b615-33b124a5bcb8",
+      "name": "James D. Halsell",
+      "position": 116,
+      "filename": "d4832d4e-8c8d-5c56-b615-33b124a5bcb8.jpg",
+      "photo_sha256": "6703bd78da929b48cdf1ecc8959e5b59af513f4667f455ee439123bacd2e83fe",
+      "width": 500,
+      "height": 623,
+      "credits": {
+        "titolo": "James Halsell.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_Halsell.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_Halsell.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=910368533"
+      }
+    },
+    {
+      "identity_id": "1ef386dd-7866-5aa9-bf71-b5f98884fc22",
+      "name": "James E. Webb",
+      "position": 117,
+      "filename": "1ef386dd-7866-5aa9-bf71-b5f98884fc22.jpg",
+      "photo_sha256": "595065f05a3cad8b13a3884f21ca79581cd1a058217335324e5586fb58002b45",
+      "width": 500,
+      "height": 657,
+      "credits": {
+        "titolo": "James E. Webb, official NASA photo, 1966.jpg",
+        "autore": "NASA Johnson Space Center Media Archive",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_E._Webb,_official_NASA_photo,_1966.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_E._Webb,_official_NASA_photo,_1966.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=992229027"
+      }
+    },
+    {
+      "identity_id": "a200e53e-319e-5f33-af9d-c80ab95b7e51",
+      "name": "James McDivitt",
+      "position": 118,
+      "filename": "a200e53e-319e-5f33-af9d-c80ab95b7e51.jpg",
+      "photo_sha256": "e40c9cd43020c75809cd1acb837a429655e31fe1ef7883d88d418160a9f2744a",
+      "width": 500,
+      "height": 641,
+      "credits": {
+        "titolo": "Jim McDivitt in 1971.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:Jim_McDivitt_in_1971.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:Jim_McDivitt_in_1971.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1168510095"
+      }
+    },
+    {
+      "identity_id": "278dab09-65d7-5424-9c26-76c89b3c208a",
+      "name": "James S. Voss",
+      "position": 119,
+      "filename": "278dab09-65d7-5424-9c26-76c89b3c208a.jpg",
+      "photo_sha256": "7916a9cf838480c01d156d68b7f34a98a7b51645797562fcb4a502b1db6079ba",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "James S. Voss - Official portrait of 1987 astronaut candidate.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_S._Voss_-_Official_portrait_of_1987_astronaut_candidate.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_S._Voss_-_Official_portrait_of_1987_astronaut_candidate.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=911392319"
+      }
+    },
+    {
+      "identity_id": "ce67cc93-16f7-574b-acb3-86b0a879492b",
+      "name": "James W. Kennedy",
+      "position": 120,
+      "filename": "ce67cc93-16f7-574b-acb3-86b0a879492b.jpg",
+      "photo_sha256": "6f977a98bebfb86a46cc769d04554f6058e955cfbbdfe8de21d506ed2e08511f",
+      "width": 500,
+      "height": 625,
+      "credits": {
+        "titolo": "James W. Kennedy, the director of the NASA Kennedy Space Center - KSC-03PP-3059.jpg",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://commons.wikimedia.org/wiki/File:James_W._Kennedy,_the_director_of_the_NASA_Kennedy_Space_Center_-_KSC-03PP-3059.jpg",
+        "licenza_url": "https://commons.wikimedia.org/wiki/File:James_W._Kennedy,_the_director_of_the_NASA_Kennedy_Space_Center_-_KSC-03PP-3059.jpg#Licensing",
+        "revisione_url": "https://commons.wikimedia.org/w/index.php?oldid=1088341946"
+      }
+    },
+    {
+      "identity_id": "c0233e64-5916-5fc1-b896-413657599811",
+      "name": "Buzz Aldrin",
+      "position": 121,
+      "filename": "c0233e64-5916-5fc1-b896-413657599811.jpg",
+      "photo_sha256": "461a02c83886d18e789b74aa90c4d32859bd4174073f57407180794797613c9b",
+      "width": 585,
+      "height": 640,
+      "credits": {
+        "titolo": "Saturn Apollo Program [6749737]",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/6749737",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=6749737&media_type=image",
+        "metadata_sha256": "5eb75e32435e4dd73fea1592ca8630faae56e47f01058037929ba8a738fef8cf",
+        "verifica_utc": "2026-10-20T15:09:47.488152+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/6749737/6749737~thumb.jpg",
+        "nasa_id": "6749737"
+      }
+    },
+    {
+      "identity_id": "5725be13-0fc1-5ade-a14c-1d9ce39f69e2",
+      "name": "Michael Collins",
+      "position": 122,
+      "filename": "5725be13-0fc1-5ade-a14c-1d9ce39f69e2.jpg",
+      "photo_sha256": "e6031511f9473ed5c71f5b6ca9e8d9c2ce69eab66e2ea03a3a4cfd27171b959c",
+      "width": 563,
+      "height": 640,
+      "credits": {
+        "titolo": "Saturn Apollo Program [6749746]",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/6749746",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=6749746&media_type=image",
+        "metadata_sha256": "b62d8ee7366ce9c3a7e1355912935a7507c03a80e908540c31602b67f08a0307",
+        "verifica_utc": "2026-10-20T15:09:47.413873+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/6749746/6749746~thumb.jpg",
+        "nasa_id": "6749746"
+      }
+    },
+    {
+      "identity_id": "48fb7e02-8b87-5cd6-8f25-1ad7126aaa6c",
+      "name": "James Lovell",
+      "position": 123,
+      "filename": "48fb7e02-8b87-5cd6-8f25-1ad7126aaa6c.jpg",
+      "photo_sha256": "5aa8bb5ab29c99b78c02946bb6ad79c67dc81920d3450664e450a8b4a8571b08",
+      "width": 496,
+      "height": 640,
+      "credits": {
+        "titolo": "Saturn Apollo Program [6635141]",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/6635141",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=6635141&media_type=image",
+        "metadata_sha256": "464f483c5def711db5efae2af7254a8c285a424c7268ff42903bac79861d4be1",
+        "verifica_utc": "2026-10-20T15:09:47.380978+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/6635141/6635141~thumb.jpg",
+        "nasa_id": "6635141"
+      }
+    },
+    {
+      "identity_id": "bf8e6166-3586-58bc-bb24-41e726ea984f",
+      "name": "James F. Reilly",
+      "position": 124,
+      "filename": "bf8e6166-3586-58bc-bb24-41e726ea984f.jpg",
+      "photo_sha256": "411c018d2e2dd162c795b183631a26b413af8ee8644305503d3ece1eb49ee33a",
+      "width": 512,
+      "height": 640,
+      "credits": {
+        "titolo": "Official portrait of astronaut James Reilly [S98-00122]",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/S98-00122",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=S98-00122&media_type=image",
+        "metadata_sha256": "d5dca990abc2bd0299bfc5a40eeeadd7d893f7d92ee5c1f7f23b595f32eaaa7e",
+        "verifica_utc": "2026-10-20T15:09:47.385171+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/S98-00122/S98-00122~thumb.jpg",
+        "nasa_id": "S98-00122"
+      }
+    },
+    {
+      "identity_id": "62ef8f34-fdd7-52c3-81be-0a0dffe853b2",
+      "name": "Jan Davis",
+      "position": 125,
+      "filename": "62ef8f34-fdd7-52c3-81be-0a0dffe853b2.jpg",
+      "photo_sha256": "33c979281c76ea75572630450e55f454d576af55fafae3169e4f63b6e0dbe1b0",
+      "width": 503,
+      "height": 640,
+      "credits": {
+        "titolo": "Official portrait of 1987 astronaut candidate N. Jan Davis [S87-45883]",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/S87-45883",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=S87-45883&media_type=image",
+        "metadata_sha256": "c8c2c286375affc61157bcf5cd4483e6ecc56ad26a1d3fa1684caa45bd4d20d1",
+        "verifica_utc": "2026-10-20T15:09:47.529808+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/S87-45883/S87-45883~thumb.jpg",
+        "nasa_id": "S87-45883"
+      }
+    },
+    {
+      "identity_id": "c0386000-389b-5513-b6a2-a50acb8ac04f",
+      "name": "Janice Voss",
+      "position": 126,
+      "filename": "c0386000-389b-5513-b6a2-a50acb8ac04f.jpg",
+      "photo_sha256": "82fa2900d0bf33d0c35f5560f524a1424a63f347e180e2ecf1c3945582a2a9f8",
+      "width": 512,
+      "height": 640,
+      "credits": {
+        "titolo": "Portrait of STS-83 Crew Member Janice Voss [S97-02820]",
+        "autore": "NASA",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/S97-02820",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=S97-02820&media_type=image",
+        "metadata_sha256": "98773d8669a1df83db143134e1b9febe4af3ec8219afcfe8ceb07c7f8d56b62e",
+        "verifica_utc": "2026-10-20T15:09:47.432303+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/S97-02820/S97-02820~thumb.jpg",
+        "nasa_id": "S97-02820"
+      }
+    },
+    {
+      "identity_id": "aa248219-a2f8-56d5-bc07-8bd6762a1ae8",
+      "name": "Jeanette Epps",
+      "position": 127,
+      "filename": "aa248219-a2f8-56d5-bc07-8bd6762a1ae8.jpg",
+      "photo_sha256": "6f6b187996d8aca7511ef7be05888e71562295c968dd9d02ac5224654ae3a22b",
+      "width": 511,
+      "height": 640,
+      "credits": {
+        "titolo": "jsc2023e047050_alt [jsc2023e047050_alt]",
+        "autore": "NASA/Bill Stafford",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/jsc2023e047050_alt",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=jsc2023e047050_alt&media_type=image",
+        "metadata_sha256": "50699e41dc6641861a71f7f3e2bc3f7bfb7f5cd7a5ab70c529c5465d8b099ce8",
+        "verifica_utc": "2026-10-20T15:09:47.408190+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/jsc2023e047050_alt/jsc2023e047050_alt~thumb.jpg",
+        "nasa_id": "jsc2023e047050_alt"
+      }
+    },
+    {
+      "identity_id": "08299b44-c1c4-5f8a-9e7c-e29c4be895ba",
+      "name": "Joe Acaba",
+      "position": 128,
+      "filename": "08299b44-c1c4-5f8a-9e7c-e29c4be895ba.jpg",
+      "photo_sha256": "27900b44d2108880f77a324b505a4a4e29a1ed49a6a5c9302d6b3a03be02701e",
+      "width": 640,
+      "height": 399,
+      "credits": {
+        "titolo": "Portrait - Astronaut Joe Acaba [NHQ202009160007]",
+        "autore": "NASA/Bill Ingalls",
+        "licenza": "Pubblico dominio",
+        "url": "https://images.nasa.gov/details/NHQ202009160007",
+        "licenza_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "revisione_url": "https://images-api.nasa.gov/search?nasa_id=NHQ202009160007&media_type=image",
+        "metadata_sha256": "c67555833e8dfab13b90167be486ec04679d12cc6afd7befae67eac64e54c411",
+        "verifica_utc": "2026-10-20T15:09:47.370626+00:00",
+        "immagine_url": "https://images-assets.nasa.gov/image/NHQ202009160007/NHQ202009160007~thumb.jpg",
+        "nasa_id": "NHQ202009160007"
+      }
+    }
+  ]
+}

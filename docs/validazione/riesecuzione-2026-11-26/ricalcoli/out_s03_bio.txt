@@ -1,0 +1,17 @@
+== 1. rimisura per seed (protocollo rimisura_1n.py, M=10, K=15)
+   N 50 gall 150 foto/iscritto 3.0 iscritti 50 probe noti 150 ignoti 300
+N=50: MobileFaceNet 94.58 ResNet50 96.36 ResNet100 96.67 AdaFace 96.62 | R100 > altri (seed su 15): {'MobileFaceNet': 15, 'ResNet50': 4, 'AdaFace': 2} pari: {'MobileFaceNet': 0, 'ResNet50': 11, 'AdaFace': 11} | R100 primo stretto in 1 /15 [4s]
+   N 250 gall 750 foto/iscritto 3.0 iscritti 250 probe noti 750 ignoti 1500
+N=250: MobileFaceNet 92.95 ResNet50 96.05 ResNet100 96.38 AdaFace 96.33 | R100 > altri (seed su 15): {'MobileFaceNet': 15, 'ResNet50': 12, 'AdaFace': 6} pari: {'MobileFaceNet': 0, 'ResNet50': 1, 'AdaFace': 5} | R100 primo stretto in 4 /15 [14s]
+   N 1000 gall 3000 foto/iscritto 3.0 iscritti 1000 probe noti 3000 ignoti 6000
+N=1000: MobileFaceNet 90.08 ResNet50 95.34 ResNet100 95.94 AdaFace 95.62 | R100 > altri (seed su 15): {'MobileFaceNet': 15, 'ResNet50': 15, 'AdaFace': 15} pari: {'MobileFaceNet': 0, 'ResNet50': 0, 'AdaFace': 0} | R100 primo stretto in 15 /15 [60s]
+   N 2000 gall 6000 foto/iscritto 3.0 iscritti 2000 probe noti 6000 ignoti 12000
+N=2000: MobileFaceNet 88.41 ResNet50 94.95 ResNet100 95.83 AdaFace 95.42 | R100 > altri (seed su 15): {'MobileFaceNet': 15, 'ResNet50': 15, 'AdaFace': 15} pari: {'MobileFaceNet': 0, 'ResNet50': 0, 'AdaFace': 0} | R100 primo stretto in 15 /15 [120s]
+   N 4300 gall 12900 foto/iscritto 3.0 iscritti 4300 probe noti 12900 ignoti 25800
+N=4300: MobileFaceNet 85.87 ResNet50 94.14 ResNet100 95.36 AdaFace 94.81 | R100 > altri (seed su 15): {'MobileFaceNet': 15, 'ResNet50': 15, 'AdaFace': 15} pari: {'MobileFaceNet': 0, 'ResNet50': 0, 'AdaFace': 0} | R100 primo stretto in 15 /15 [226s]
+== 2. adaface_per_seed.csv (20 seed)
+4000 {'mobilefacenet': 86.38, 'resnet50': 94.33, 'resnet100': 95.49, 'adaface': 94.97} R100 strettamente primo in 20 /20
+4300 {'mobilefacenet': 86.11, 'resnet50': 94.14, 'resnet100': 95.33, 'adaface': 94.82} R100 strettamente primo in 20 /20
+real 227.99
+user 1759.12
+sys 568.82

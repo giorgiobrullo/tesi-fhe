@@ -1,0 +1,11 @@
+r01_pareggi 0
+r02_pca_soglia 0
+r03_aritmetica 0
+s01_emb 0
+s02_prec 0
+s03_bio 0
+s04_quant 0
+s05_quant2 0
+s06_misc 0
+s07_calib 0
+s08_ternario 0

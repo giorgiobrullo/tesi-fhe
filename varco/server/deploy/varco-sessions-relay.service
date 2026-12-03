@@ -1,0 +1,13 @@
+[Unit]
+Description=Varco sessions relay to loopback
+Requires=varco-sessions.service
+After=varco-sessions.service
+
+[Service]
+ExecStart=/usr/lib/systemd/systemd-socket-proxyd 127.0.0.1:9040
+DynamicUser=true
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+MemoryMax=64M

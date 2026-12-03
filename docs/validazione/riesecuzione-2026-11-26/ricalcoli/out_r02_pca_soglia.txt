@@ -1,0 +1,6 @@
+PCA olivetti: galleria 320, probe 80, persone 40, 1-NN float 98.75%
+PCA lfw: galleria 2421, probe 602, persone 62, 1-NN float 32.39%
+DigiFace soglia (regola calibra.py, 500 sconosciuti di calibrazione): 4 accettati 5 / 500
+real 9.58
+user 57.18
+sys 8.75

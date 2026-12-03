@@ -1,0 +1,76 @@
+{
+  "binding": "key envelopes, probes and responses carry the SHA-256 of this file",
+  "circuit": {
+    "core_id": "head-pfks-refresh4-12-w127-pack4-b22-mean2-three-id-winner-threshold.v3",
+    "decision": "first template with the minimum score; accepted when score <= its own threshold; 0 = reject, i+1 = identity",
+    "payload_offsets": [
+      0,
+      256,
+      512,
+      768
+    ],
+    "refresh_margin": 63,
+    "selection_window": {
+      "center": 1536,
+      "radius": 127
+    }
+  },
+  "gallery": {
+    "maximum_domain_width": 4096,
+    "maximum_size": 3374,
+    "minimum_size": 1
+  },
+  "http_limits_bytes": {
+    "enrollment": 8192,
+    "key": 335544320,
+    "probe": 65536
+  },
+  "magics": {
+    "client_key": "VARCOCLK",
+    "output": "VARCOOUT",
+    "probe": "VARCOPRB",
+    "server_key": "VARCOSRV"
+  },
+  "name": "varco-exact-id",
+  "output": {
+    "base": 15,
+    "decode": "low + 15*middle + 225*high",
+    "digit_delta_log": 59,
+    "digits": 3,
+    "fixed_header_words": 10,
+    "lwe_words": 2049
+  },
+  "parameters": {
+    "fingerprint_sha256": "c75ae1d55835d669d8e03000c5426577fdcafa01bcd1b47bb0e2af65aa950fda",
+    "glwe_dimension": 1,
+    "head_base_log": 15,
+    "head_level": 2,
+    "id": "tfhe-rs-1.8.1-v0_11-m1c3-classic-ks-pbs-gaussian-2m64",
+    "ks_base_log": 3,
+    "ks_level": 5,
+    "lwe_dimension": 859,
+    "pbs_base_log": 23,
+    "pbs_level": 1,
+    "pfks_base_log": 22,
+    "pfks_level": 1,
+    "polynomial_size": 2048,
+    "preset": "V0_11_PARAM_MESSAGE_1_CARRY_3_KS_PBS_GAUSSIAN_2M64",
+    "tfhe_rs": "1.8.1"
+  },
+  "query": {
+    "coordinates": [
+      -3,
+      3
+    ],
+    "dimension": 512,
+    "fixed_header_words": 7,
+    "glwe_size": 2,
+    "maximum_norm2": 1024,
+    "polynomial_size": 2048,
+    "profile": "full51",
+    "profile_id": 3,
+    "score_delta_log": 51
+  },
+  "schema": "varco-contract",
+  "wire_version": 10
+}

@@ -1,0 +1,53 @@
+{
+  "library": "qrcode-terminal",
+  "version": "0.12.0",
+  "module": "vendor/QRCode",
+  "origin": "https://github.com/gtanner/qrcode-terminal",
+  "upstream_encoder": "https://www.d-project.com/",
+  "acquisition": "Existing local npm-installed package; no network download",
+  "license": "Original encoder MIT; Node refactoring/package Apache-2.0; both included",
+  "source_files": [
+    {
+      "file": "QR8bitByte.js",
+      "sha256": "a67f0b2239db81b1fc1dfd8e169a879d7075dd79d0ae00dc155e9c3bac595891"
+    },
+    {
+      "file": "QRBitBuffer.js",
+      "sha256": "0b5de11b341f5dd92caf3e3a26469f86fa3eb9b3795db6a489e4d53d91ecb67d"
+    },
+    {
+      "file": "QRErrorCorrectLevel.js",
+      "sha256": "d11a145632cea07057084190e86243b3054f30fc77256dc5ea0dc0e0cae54608"
+    },
+    {
+      "file": "QRMaskPattern.js",
+      "sha256": "b1f5a99876a31fccbfba89b973e11a4eb295f47b4b00e923814215309c0a725e"
+    },
+    {
+      "file": "QRMath.js",
+      "sha256": "481fe65cd1a049a3cdd659ff20c45eb4e0cb2db285fa63a42478727e1b051667"
+    },
+    {
+      "file": "QRMode.js",
+      "sha256": "6b8ec04257a2d23b01e8189815292dca3651b38ea0a8f9c975b3c1d18dfb1b01"
+    },
+    {
+      "file": "QRPolynomial.js",
+      "sha256": "76eb786a451ceee003cb4279b7bc559e8a77321dad19ce11825a4d98d470b422"
+    },
+    {
+      "file": "QRRSBlock.js",
+      "sha256": "78281d6a39b575a1078f1f70e7311e4a3c8b67e15e5468c25521b64d6ff6b931"
+    },
+    {
+      "file": "QRUtil.js",
+      "sha256": "4191ce852ba66124c4f1fc3bb1a507f667193c0466731339d8c1e66a19aa6bc5"
+    },
+    {
+      "file": "index.js",
+      "sha256": "7377be90fc61a40268acf7f30d5bd89c2fca99c57ef5391623de8c151b8da7df"
+    }
+  ],
+  "bundle_sha256": "3c7f8076efc73c56e842aa9fb323d0d68450d46017a1c051ba21250cabbef5db",
+  "changes": "Browser CommonJS wrapper and bounded ASCII-only public matrix adapter; upstream module bodies unmodified."
+}

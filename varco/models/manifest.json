@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "pipeline_id": "insightface-buffalo-s160-glintr100-rgb112-f32-l2mean-q3-v1",
+  "embedding_dimension": 512,
+  "scale": 0.04098006,
+  "q_max": 3,
+  "maximum_quantized_norm2": 1024,
+  "frame_count": 3,
+  "capture": {
+    "input": "upright unmirrored RGB8; front-camera preview may be mirrored independently",
+    "frame_fusion": "raw ORT embeddings passed to Rust; native must not pre-normalize",
+    "stable_face_seconds": 8,
+    "selection": "largest bounding-box area after NMS"
+  },
+  "detector": {
+    "filename": "assets/detector.onnx",
+    "original_filename": "det_500m.onnx",
+    "pack": "buffalo_s",
+    "source_relative_path": "buffalo_s/det_500m.onnx",
+    "sha256": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+    "bytes": 2524817,
+    "onnx_opset": 11,
+    "input_name": "input.1",
+    "input_shape": [
+      1,
+      3,
+      160,
+      160
+    ],
+    "graph_input_shape": [
+      1,
+      3,
+      "?",
+      "?"
+    ],
+    "element_type": "float32",
+    "output_names": [
+      "443",
+      "468",
+      "493",
+      "446",
+      "471",
+      "496",
+      "449",
+      "474",
+      "499"
+    ],
+    "graph_output_shapes": [
+      [
+        12800,
+        1
+      ],
+      [
+        3200,
+        1
+      ],
+      [
+        800,
+        1
+      ],
+      [
+        12800,
+        4
+      ],
+      [
+        3200,
+        4
+      ],
+      [
+        800,
+        4
+      ],
+      [
+        12800,
+        10
+      ],
+      [
+        3200,
+        10
+      ],
+      [
+        800,
+        10
+      ]
+    ],
+    "output_shape_note": "Graph output shape metadata was exported at640; runtime output row counts depend on dynamic160 input. Derive rows from stride and validate actual tensor size, never allocate by graph row metadata.",
+    "runtime_output_shapes": [
+      [
+        800,
+        1
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        800,
+        4
+      ],
+      [
+        200,
+        4
+      ],
+      [
+        50,
+        4
+      ],
+      [
+        800,
+        10
+      ],
+      [
+        200,
+        10
+      ],
+      [
+        50,
+        10
+      ]
+    ],
+    "preprocessing": {
+      "color": "RGB",
+      "layout": "NCHW",
+      "mean": 127.5,
+      "std": 128.0,
+      "resize": "preserve aspect ratio to160×160; truncate fitted width/height toward zero; OpenCV INTER_LINEAR uint8",
+      "padding": "top-left fitted image, zero-valuedRGB padding bottom/right",
+      "coordinate_scale": "new_height/original_height for both axes"
+    },
+    "strides": [
+      8,
+      16,
+      32
+    ],
+    "anchors_per_location": 2,
+    "score_threshold": 0.5,
+    "nms_threshold": 0.4,
+    "anchor_center": "(column*stride,row*stride), duplicated consecutively for two anchors",
+    "decode": "score tensors directly, no sigmoid; bbox distances*stride from anchor center; five landmark x/y offsets*stride plus anchor center; divide boxes and landmarks by coordinate_scale",
+    "nms": "IoU uses inclusive width/height +1; suppress IoU>0.4; highest score first; then select largest box area (without +1), not largest score"
+  },
+  "recognition": {
+    "filename": "assets/recognition.onnx",
+    "original_filename": "glintr100.onnx",
+    "pack": "antelopev2",
+    "source_relative_path": "antelopev2/antelopev2/glintr100.onnx",
+    "sha256": "4ab1d6435d639628a6f3e5008dd4f929edf4c4124b1a7169e1048f9fef534cdf",
+    "bytes": 260665334,
+    "onnx_opset": 11,
+    "input_name": "input.1",
+    "input_shape": [
+      1,
+      3,
+      112,
+      112
+    ],
+    "graph_input_shape": [
+      "None",
+      3,
+      112,
+      112
+    ],
+    "element_type": "float32",
+    "output_names": [
+      "1333"
+    ],
+    "output_shape": [
+      1,
+      512
+    ],
+    "preprocessing": {
+      "color": "RGB",
+      "layout": "NCHW",
+      "mean": 127.5,
+      "std": 127.5,
+      "normalization_embedded": false
+    },
+    "output": "raw512 float32 embedding; Rust performs per-frame and fused normalization"
+  },
+  "alignment": {
+    "landmark_order": [
+      "left_eye",
+      "right_eye",
+      "nose",
+      "left_mouth",
+      "right_mouth"
+    ],
+    "target_size": [
+      112,
+      112
+    ],
+    "target_landmarks": [
+      [
+        38.2946,
+        51.6963
+      ],
+      [
+        73.5318,
+        51.5014
+      ],
+      [
+        56.0252,
+        71.7366
+      ],
+      [
+        41.5493,
+        92.3655
+      ],
+      [
+        70.7299,
+        92.2041
+      ]
+    ],
+    "target_numeric_type": "float32 as InsightFace arcface_dst",
+    "transform": "least-squares orientation-preserving similarity from source five landmarks to canonical target; skimage.transform.SimilarityTransform reference",
+    "warp": "cv2.warpAffine with default INTER_LINEAR and constantRGB0 border",
+    "parity_note": "OpenCV INTER_LINEAR uses a quantized interpolation table. Native bitmap or continuous bilinear interpolation may differ. Crop and integer-vector equivalence must be measured before reusing biometric calibration claims."
+  },
+  "quantization": {
+    "implemented_in": "Rust shared core",
+    "input": "row-major raw ORT float32 frame_count×512",
+    "steps": [
+      "normalize each frame by L2norm+1e-9",
+      "float32 component mean over frames",
+      "normalize mean by L2norm+1e-9",
+      "divide by scale in float32",
+      "round ties to even",
+      "clip to[-3,3], convert to signed integers",
+      "validate norm2<=1024"
+    ],
+    "numpy_reference": "experiments/08_cnn/embedding.py:embedding then runtime/client/embedding.py:embedding_fuso"
+  },
+  "licensing": {
+    "code": "InsightFace source code MIT; ONNX Runtime source/packages have separate license",
+    "pretrained_weights": "Existing project THIRD_PARTY.md records InsightFace pretrained weights as for non-commercial research. Do not treat code license as permission to redistribute weights or deploy commercially.",
+    "source": "https://github.com/deepinsight/insightface#license",
+    "distribution": "Model assets are local build inputs, ignored by Git; no model upload or publication performed."
+  },
+  "verification": {
+    "performed": "Local file SHA256 and ONNX protobuf graph metadata inspection; no inference, build, mobile runtime or biometric performance validation.",
+    "mobile_parity": "not yet established",
+    "existing_source_records": "Original files retained unchanged."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "observed_utc": "2026-10-20T13:31:33.782794+00:00",
+  "result": "PASS",
+  "checks": {
+    "javascript_syntax": 2,
+    "browser_controller_no_socket": 11,
+    "qr_matrix_and_boundaries": 6
+  },
+  "scope": "Minimal DOM controller plus real Response streams; browser/HTTPS/native QR scan/FHE integration not executed. QR browser bundle matched installed upstream reference module for all3public ASCII payloads before golden hashes were recorded.",
+  "preservation": "Only mobile/server/static written. No server/evaluator/process control, network fetch, phone action, project upload or existing key access.",
+  "files": [
+    {
+      "path": "mobile/server/static/index.html",
+      "sha256": "01ab51e3b778961759f0bf77848fe2738f25332c53b49e9467f0ff35802cfa16"
+    },
+    {
+      "path": "mobile/server/static/session-demo.css",
+      "sha256": "8ac3516ade6b5baa23b9b39dff9ca81f9e4df27974138eecfa5f752956da0e75"
+    },
+    {
+      "path": "mobile/server/static/session-demo.js",
+      "sha256": "4e1d211fab467d561e8a91ab6777f0087add54a85f0cc1b8bf1c635795008a27"
+    },
+    {
+      "path": "mobile/server/static/qr.js",
+      "sha256": "3c7f8076efc73c56e842aa9fb323d0d68450d46017a1c051ba21250cabbef5db"
+    },
+    {
+      "path": "mobile/server/static/tests/qr-test.cjs",
+      "sha256": "f6f7db5c550a0db9f8d3aac463107715229d99399f1920251fc02154999a96c6"
+    },
+    {
+      "path": "mobile/server/static/tests/session-demo-test.cjs",
+      "sha256": "751bec2b1b1045750809c2abaf664e177cfabc19e41df5dc00c75a99cbded83b"
+    }
+  ]
+}

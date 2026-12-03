@@ -1,0 +1,18 @@
+{
+  "LBP_euclidean": {
+    "correct": 415,
+    "total": 602
+  },
+  "LBP_chi2": {
+    "correct": 453,
+    "total": 602
+  },
+  "HOG_euclidean": {
+    "correct": 390,
+    "total": 602
+  },
+  "PCA_euclidean": {
+    "correct": 195,
+    "total": 602
+  }
+}

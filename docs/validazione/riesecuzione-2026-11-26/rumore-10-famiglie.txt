@@ -1,0 +1,55 @@
+    Finished `release` profile [optimized] target(s) in 0.07s
+     Running unittests src/lib.rs (target/release/deps/varco_core-529d48817d637434)
+
+running 1 test
+test noise_diagnostics::noise_of_every_traced_value_stays_within_its_margin ... family 0 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 4 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 4 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 4 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 4 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 5 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 5 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 5 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 5 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 6 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 6 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 6 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 6 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 7 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 7 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 7 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 7 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 8 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 8 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 8 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 8 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 9 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 9 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 9 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 9 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+RESULT digits n=14400 max=15.07 U rms=2.32 U
+RESULT payloads n=20360 max=12.50 U rms=1.98 U
+RESULT id-digits n=120 max=0.65 U
+RESULT controls n=4800 max-error=21 positions (tolerance 63), min distance to boundary 47
+RESULT refreshed n=4800 max-error=18 positions (window 127), min margin 109
+RESULT switch-rounding n=9600 rms=4.32 U mean=0.04 U (model 4.24 U)
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 121.56s
+
+VARCO_NOISE_FAMILIES=10 VARCO_NOISE_DATA= cargo test --offline --release -p    818.22s user 8.13s system 679% cpu 2:01.66 total

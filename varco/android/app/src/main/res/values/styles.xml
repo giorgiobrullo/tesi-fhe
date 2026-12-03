@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the window before Compose draws; Compose owns colours and edge-to-edge bars. -->
+    <style name="Theme.Varco" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/varco_background</item>
+    </style>
+</resources>

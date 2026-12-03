@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch the Varco public certificate for renewal
+
+[Path]
+PathChanged=/matrix/traefik-certs-dumper/dumped-certificates/varco.giorgiobrullo.dev/certificate.crt
+Unit=varco-sessions-cert-reload.service
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,131 @@
+# Traefik manages certificate renewal; this dedicated edge terminates TLS.
+# Only this hostname's certificate directory is mounted, read-only.
+{
+    admin off
+    auto_https off
+}
+https://varco.giorgiobrullo.dev {
+    tls /certificates/certificate.crt /certificates/privatekey.key
+    # Access log of pages and API calls, kept 30 days. Credentials and TLS details
+    # are dropped; the client address is Traefik's, since TLS passes through it.
+    log {
+        output file /logs/access.log {
+            roll_size 10MiB
+            roll_interval 24h
+            roll_keep 20
+            roll_keep_for 720h
+        }
+        format filter {
+            request>headers>Authorization delete
+            request>headers>Cookie delete
+            request>tls delete
+            resp_headers delete
+        }
+    }
+    request_body {
+        max_size 320MiB
+    }
+    # Static pages: the explainer (built with BASE_PATH=/come-funziona) and the app download page.
+    redir /come-funziona /come-funziona/ 308
+    redir /app /app/ 308
+    handle /come-funziona/* {
+        root * /srv/site
+        encode zstd gzip
+        header X-Content-Type-Options nosniff
+        header Referrer-Policy no-referrer
+        header /come-funziona/_app/immutable/* Cache-Control "public, max-age=31536000, immutable"
+        file_server
+    }
+    handle /app/* {
+        root * /srv/site
+        encode zstd gzip
+        header X-Content-Type-Options nosniff
+        header Referrer-Policy no-referrer
+        @apk path *.apk
+        header @apk Content-Type application/vnd.android.package-archive
+        header @apk Content-Disposition "attachment; filename=\"varco-0.1.0.apk\""
+        file_server
+    }
+    @privacy path /privacy.html
+    handle @privacy {
+        header Content-Type "text/html; charset=utf-8"
+        header X-Content-Type-Options nosniff
+        header Referrer-Policy no-referrer
+        respond <<PRIVACY
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Informativa privacy del prototipo di ricerca Varco.">
+<title>Privacy · Varco</title>
+<style>
+:root {
+  color-scheme: light dark;
+  font: 17px/1.65 system-ui, sans-serif;
+  background: #f7f8fa;
+  color: #20252b;
+}
+body { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+h1 { font-size: 2.5rem; line-height: 1.15; letter-spacing: -.04em; }
+h2 { font-size: 1.25rem; margin-top: 2em; }
+a { color: #1765b5; }
+header p { color: #58616d; }
+strong { font-weight: 650; }
+@media (prefers-color-scheme: dark) {
+  :root { background: #15191e; color: #edf0f5; }
+  header p { color: #a9b4c2; }
+  a { color: #8ebeff; }
+}
+</style>
+</head>
+<body>
+<header><h1>Informativa privacy</h1><p>Aggiornata il 17 novembre 2026</p></header>
+<p>Varco dimostra il riconoscimento facciale con cifratura omomorfica (FHE). Questa informativa riguarda l’app Varco e il servizio dimostrativo <strong>varco.giorgiobrullo.dev</strong>, gestiti da Giorgio Brullo. Per domande sul funzionamento e sui dati: <a href="mailto:giorgiobrullo@purelymail.com">giorgiobrullo@purelymail.com</a>.</p>
+<h2>Fotocamera e dati sul dispositivo</h2>
+<p>L’app richiede la fotocamera per leggere inviti QR e acquisire volti. Le immagini vengono elaborate sul dispositivo per ricavarne una rappresentazione numerica (template). Le immagini della fotocamera non vengono inviate al server Varco. Quando registri un volto, una miniatura può essere conservata sul dispositivo per mostrarlo nella galleria locale. Le miniature sono protette dalle funzioni di protezione file di iOS ed escluse dal backup dell’app.</p>
+<p>Le chiavi private usate per decifrare i risultati restano sul dispositivo. L’app conserva anche configurazione delle sessioni, credenziali di accesso alla sessione e dati necessari al suo funzionamento. L’uso della fotocamera è facoltativo: puoi negare o revocare il permesso nelle impostazioni di iOS.</p>
+<h2>Registrazione dei volti</h2>
+<p>Quando scegli di registrare un volto, il server riceve <strong>il nome inserito e il template numerico del volto in chiaro</strong>, all’interno di una connessione HTTPS. Questi dati sono usati per comporre la galleria della sessione e permettere il riconoscimento. Un template facciale è un dato sensibile: non considerarlo anonimo perché non è una fotografia. Registra soltanto il tuo volto o quello di persone informate e consenzienti.</p>
+<p>L’host può gestire e rimuovere le identità della galleria. I dati della galleria sono utilizzati per sincronizzare il riconoscimento tra i partecipanti approvati. I preset dimostrativi contengono dati derivati da ritratti pubblici;
+   le relative fonti sono nella <a href="/public-gallery-credits.html">pagina dei crediti</a>.</p>
+<h2>Riconoscimento cifrato e sessioni</h2>
+<p>Per una richiesta di riconoscimento, il dispositivo cifra il template della nuova acquisizione. Il server riceve la richiesta cifrata e una chiave di valutazione, esegue il calcolo e restituisce il risultato cifrato. La decifratura avviene sul dispositivo. Questo protegge la richiesta di riconoscimento;
+   non rende cifrati i template della galleria registrati sul server.</p>
+<p>Il servizio tratta inoltre nomi e identificatori delle sessioni e dei partecipanti, inviti, tempi e stato delle operazioni per consentire l’accesso e la sincronizzazione. Chi riceve il collegamento di osservazione della demo può vedere il riepilogo della sessione e l’attività condivisa: condividi il collegamento soltanto con le persone desiderate.</p>
+<h2>Due ore di sessione: cosa viene eliminato</h2>
+<p>Una sessione del servizio pubblico scade due ore dopo la creazione. Da quel momento non è più utilizzabile. Quando il server esegue la chiusura, svuota la galleria, eliminando i nomi e i template facciali registrati nella sessione. La pulizia può attendere la fine di un’operazione in corso: la scadenza dell’accesso è di due ore, la cancellazione tecnica non è necessariamente istantanea. I record residui della sessione chiusa vengono rimossi dai successivi cicli di pulizia, normalmente dopo circa dieci minuti dalla chiusura.</p>
+<p><strong>Prima della scadenza</strong>, l’host può rimuovere un volto dalla galleria o chiudere la sessione senza aspettare le due ore. Non serve inviare un’email per ottenere la normale cancellazione alla scadenza.</p>
+<p><strong>Sul telefono</strong>, la scadenza del server non elimina automaticamente le chiavi, la configurazione e le miniature locali. Rimuovi la sessione dall’app per eliminare i relativi dati locali gestiti dall’app.</p>
+<p><strong>Feedback e dati tecnici sono separati.</strong> Eventuali email che invii allo sviluppatore, feedback e diagnostica di TestFlight, e dati tecnici dell’infrastruttura non fanno parte della galleria e non seguono la scadenza di due ore. Per chiarimenti su questi dati o se riscontri problemi nella rimozione di una sessione, scrivi a <a href="mailto:giorgiobrullo@purelymail.com">giorgiobrullo@purelymail.com</a>. Non inviare fotografie, chiavi private o codici di accesso.</p>
+<h2>Infrastruttura, registri e distribuzione</h2>
+<p>Il servizio dimostrativo è ospitato su infrastruttura Oracle Cloud. Il fornitore di hosting e i servizi di rete possono trattare dati tecnici come indirizzo IP, orario delle connessioni e informazioni diagnostiche per erogare e proteggere il servizio. Varco non include pubblicità o tracciamento pubblicitario e non usa i volti per addestrare modelli.</p>
+<p>Il server Varco tiene due registri tecnici, per verificare il funzionamento del servizio e risolvere i problemi. Il primo registra le richieste alle pagine e al servizio: orario, indirizzo della pagina o dell’operazione, esito, durata, dimensione e il tipo di browser o di app indicato dal dispositivo. Il secondo registra le operazioni delle sessioni con gli stessi dati e, al posto delle credenziali, un’impronta abbreviata che permette di raggruppare le richieste di uno stesso dispositivo. I registri non contengono immagini, template, chiavi, nomi registrati né il contenuto delle richieste, e vengono cancellati automaticamente dopo 30 giorni.</p>
+<p>Se installi tramite TestFlight, Apple gestisce la distribuzione e può raccogliere dati di utilizzo, crash e feedback secondo la propria <a href="https://www.apple.com/legal/privacy/data/it/test-flight/">informativa TestFlight</a>. I feedback che invii possono essere condivisi con lo sviluppatore;
+   evita di includere volti o altri dati personali non necessari negli screenshot.</p>
+<p>Su Android l’app è distribuita con Firebase App Distribution: per ricevere l’invito serve un account Google, e Google tratta l’indirizzo email e i dati di installazione secondo la propria <a href="https://firebase.google.com/support/privacy">informativa Firebase</a>. Lo sviluppatore vede l’elenco dei tester iscritti. Chi scarica direttamente il file APK dalla pagina dell’app non passa da Firebase.</p>
+<h2>Uso del prototipo e altre configurazioni</h2>
+<p>Varco è un prototipo di ricerca e non è destinato a decisioni reali di sicurezza, sorveglianza o controllo accessi. Se configuri un server diverso dal servizio pubblico indicato sopra, il suo gestore determina il trattamento dei dati su quel server: verifica la sua informativa prima di usarlo. Eventuali cambiamenti sostanziali a questa informativa saranno pubblicati su questa pagina.</p>
+</body>
+</html>
+PRIVACY
+    }
+    handle {
+    reverse_proxy 172.21.0.1:19040 {
+        flush_interval -1
+        transport http {
+            response_header_timeout 190s
+            # Caddy arms this before every read from the backend, the first one at the start of
+            # the request: it also bounds a key upload. 1900 s covers the backend's 1800 s for the
+            # body; the answer itself is bounded by response_header_timeout once the body is sent.
+            read_timeout 1900s
+            write_timeout 310s
+        }
+    }
+    }
+}
+
+# Certificate-only Traefik HTTP router; regular traffic uses TLS passthrough.
+:8080 {
+    respond 421
+}

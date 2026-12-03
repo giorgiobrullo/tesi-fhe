@@ -1,0 +1,1 @@
+Dimensioni delle chiavi di Varco, generate il 26 novembre 2026 con target/release/varco-server keygen (codice di valutazione del commit adf7b74): client.key 23.545 byte, server.key 306.562.040 byte.

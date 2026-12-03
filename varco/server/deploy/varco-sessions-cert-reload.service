@@ -1,0 +1,8 @@
+[Unit]
+Description=Reload Varco edge after certificate renewal
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/varco-cert-reload

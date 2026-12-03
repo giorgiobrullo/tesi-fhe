@@ -1,0 +1,53 @@
+/* Tokens taken from the Varco web page (server/static/session-demo.css), plus a few for the diagrams. */
+:root{
+	color-scheme:light dark;
+	--background:#f5f5f7;--panel:#fff;--text:#1d1d1f;--secondary:#6e6e73;--line:#e5e5ea;
+	--accent:#0071e3;--subtle:#f2f2f7;--success:#248a3d;--danger:#c9342c;--warning:#8f5a00;
+	--m0:#cfe2fb;--m1:#d3f0dc;--m2:#fde4c4;--m3:#ecd7f2;--mirror:#ececf0;
+	--radius:18px;
+	--sans:"Geist Variable",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+	--mono:"Geist Mono Variable",ui-monospace,"SF Mono",Menlo,monospace;
+	--serif:"Source Serif 4 Variable",Georgia,"Times New Roman",serif;
+	--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 30px rgba(0,0,0,.08);
+	font-family:var(--sans);font-synthesis:none;font-size:16px;line-height:1.5;font-weight:420;-webkit-font-smoothing:antialiased;
+}
+@media (prefers-color-scheme:dark){:root{
+	--background:#101011;--panel:#1c1c1e;--text:#f5f5f7;--secondary:#aaaab0;--line:#333336;
+	--accent:#64a8ff;--subtle:#2c2c2e;--success:#5ed57b;--danger:#ff7b72;--warning:#f6c76a;
+	--m0:#203654;--m1:#1f3b2a;--m2:#4a3820;--m3:#3d2a45;--mirror:#242427;
+	--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 34px rgba(0,0,0,.45);
+}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--background);color:var(--text)}
+a{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--secondary)}
+.sr-only{position:absolute;clip:rect(0,0,0,0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+svg text{font-family:var(--sans)}
+.anim{transition:transform .7s cubic-bezier(.4,.1,.2,1),opacity .5s ease,fill .4s ease,stroke .4s ease}
+@media (prefers-reduced-motion:reduce){.anim{transition:none!important}}
+
+/* Shared entrance animations. Elements get them when they mount; --d sets the delay. */
+.a-appear{opacity:0;animation:a-appear .6s cubic-bezier(.2,.7,.2,1) var(--d,0ms) forwards}
+@keyframes a-appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.a-fade{opacity:0;animation:a-fade .6s ease var(--d,0ms) forwards}
+@keyframes a-fade{to{opacity:1}}
+.a-pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:a-pop .5s cubic-bezier(.3,1.4,.5,1) var(--d,0ms) forwards}
+@keyframes a-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+.a-drop{opacity:0;animation:a-drop .7s cubic-bezier(.3,1.2,.5,1) var(--d,0ms) forwards}
+@keyframes a-drop{from{opacity:0;transform:translateY(-34px)}to{opacity:1;transform:none}}
+.a-draw{stroke-dasharray:1;stroke-dashoffset:1;animation:a-draw .8s ease var(--d,0ms) forwards}
+@keyframes a-draw{to{stroke-dashoffset:0}}
+.a-grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:a-grow .9s cubic-bezier(.4,.1,.2,1) var(--d,0ms) forwards}
+@keyframes a-grow{to{transform:scaleX(1)}}
+.a-march{stroke-dasharray:6 8;animation:a-march 1.2s linear infinite}
+@keyframes a-march{to{stroke-dashoffset:-28}}
+@media (prefers-reduced-motion:reduce){
+	.a-appear,.a-fade,.a-pop,.a-drop,.a-grow{animation:none;opacity:1;transform:none}
+	.a-draw{animation:none;stroke-dashoffset:0}
+	.a-march{animation:none}
+}

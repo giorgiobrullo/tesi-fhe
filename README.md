@@ -92,6 +92,7 @@ conservati nei rispettivi pacchetti sperimentali.
 
 - [Demo web](demo/web/README.md): pagina unica con 120 ritratti d’esempio e galleria per sessione.
 - [Demo client/server](demo/dual_view/README.md): due pagine, con galleria inizialmente vuota.
+- [Varco](varco/README.md): il prototipo descritto nella tesi, con app iOS e Android che calcolano l'embedding e cifrano la query sul telefono, server delle sessioni e circuito Rust. Le gallerie pubbliche e i crediti dei ritratti sono in `varco/server/presets/`.
 
 Le guide comprendono ambiente, modelli, chiavi e avvio; la
 [guida Rust](BUILD_AND_RUN.md) descrive la compilazione del motore.
@@ -105,6 +106,7 @@ può accedere a foto, template ed esiti. La separazione fra sessioni è applicat
 | Cartella | Cosa contiene |
 |---|---|
 | [runtime/](runtime/README.md) | Motore attuale: [runtime/core/](runtime/core/) contiene il circuito Rust, [runtime/candidate/](runtime/candidate/) il servizio e [runtime/client/](runtime/client/) il client. |
+| [varco/](varco/README.md) | Prototipo finale della tesi: app iOS (`varco/ios/`) e Android (`varco/android/`), libreria client e circuito Rust, servizio delle sessioni (`varco/server/`) e spiegazione interattiva (`varco/explainer/`). |
 | [demo/](demo/README.md) | Interfacce: [pagina unica](demo/web/README.md) in `demo/web/`, [due pagine](demo/dual_view/README.md) in `demo/dual_view/`. |
 | [core/](core/README.md) | Utility Python/Concrete dei primi prototipi e dei benchmark. Il circuito Rust attuale è in `runtime/core/`. |
 | [experiments/](experiments/README.md) | Programmi e risultati delle campagne, comprese le varianti scartate; l’indice permette di cercarle per argomento. |

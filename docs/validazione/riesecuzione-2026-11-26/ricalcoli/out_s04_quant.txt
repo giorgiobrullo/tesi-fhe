@@ -1,0 +1,17 @@
+== quantizzazione, protocollo rimisura (N=1000, M=10, seed 0-4)
+   float media 95.98 [95.97, 96.2, 95.83, 95.5, 96.4]
+   3bit(B=3) media 95.92 [95.87, 96.17, 95.67, 95.5, 96.4]
+   2bit(B=1) media 91.79 [91.9, 91.53, 91.73, 91.8, 92.0]
+   scala 3bit sul pool della scena seed0: 0.04096411815534032 2bit: 0.12289235446602095
+== variante: primi 2000 id (stile adaface_per_seed), seed 0-4
+   float media 96.07 [96.5, 95.67, 95.93, 95.73, 96.53]
+   3bit media 95.93 [96.37, 95.5, 95.73, 95.63, 96.4]
+   2bit media 92.11 [92.5, 91.27, 91.87, 92.13, 92.8]
+== troncamento dello score (protocollo precisione_punteggio.py ma B=3), N=1000, 20 seed, 2000 impostori
+  W (bit occupati): [11] scala media 0.04098455236914255
+  intero: DIR 93.16 FPIR 1.03
+  5 bit: soglia al quantile 1%: DIR 93.49 FPIR 3.73 | soglia piu' alta entro 1%: DIR 92.64 FPIR 0.44 | perdita DIR vs intero 0.52 punti
+  8 bit: soglia al quantile 1%: DIR 93.21 FPIR 1.18 | soglia piu' alta entro 1%: DIR 93.09 FPIR 0.87 | perdita DIR vs intero 0.07 punti
+real 35.54
+user 98.52
+sys 44.02

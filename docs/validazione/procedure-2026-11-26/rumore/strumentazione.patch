@@ -1,0 +1,184 @@
+--- /dev/null
++++ b/core/src/addresses.rs
+@@ -0,0 +1,78 @@
++use crate::primitives::Lwe;
++use std::sync::Mutex;
++use tfhe::core_crypto::algorithms::modulus_switch::ModulusSwitchedLweCiphertext;
++use tfhe::core_crypto::prelude::*;
++
++pub(crate) struct Read {
++    row: usize,
++    stage: usize,
++    body: usize,
++    mask: Vec<usize>,
++}
++static READS: Mutex<Vec<Read>> = Mutex::new(Vec::new());
++static SIGNS: Mutex<Vec<(Lwe,Lwe,Lwe)>> = Mutex::new(Vec::new());
++
++pub(crate) fn record(row: usize, stage: usize, ct: &impl ModulusSwitchedLweCiphertext<usize>) {
++    READS.lock().unwrap().push(Read {row, stage, body: ct.body(), mask: ct.mask().collect()});
++}
++
++pub(crate) fn sign(left: &Lwe, right: &Lwe, small: &Lwe) {
++    SIGNS.lock().unwrap().push((left.clone(),right.clone(),small.clone()));
++}
++
++fn head_value(address: i64, bits: usize) -> i64 {
++    let slot = ((address + 32) / 64) % 64;
++    let v = (slot % 32) >> (5 - bits);
++    if slot < 32 {v} else {(1 << bits) - 1 - v}
++}
++fn delta(index: i64, nominal: i64) -> i64 {
++    (index - nominal + 2048).rem_euclid(4096) - 2048
++}
++pub(crate) fn check(scores: &[i64], small: &LweSecretKeyOwned<u64>, big: &LweSecretKey<&[u64]>) {
++    let mut ads = vec![[None;4];scores.len()];
++    for read in std::mem::take(&mut *READS.lock().unwrap()) {
++        assert_eq!(read.mask.len(),small.as_ref().len());
++        let dot: i64 = read.mask.iter().zip(small.as_ref()).map(|(a,s)| (*a as i64)*(*s as i64)).sum();
++        assert!(ads[read.row][read.stage].replace((read.body as i64-dot).rem_euclid(4096)).is_none());
++    }
++    let mut head_margin = [4096i64;2];
++    let mut normalizer_error = [0i64;2];
++    for (&score, input) in scores.iter().zip(ads) {
++        let a=input.map(Option::unwrap);
++        let mut residual=score;
++        let mut h=[0;2];
++        for (stage,(weight,bits)) in [(256,4),(16,5)].into_iter().enumerate() {
++            let upper=residual/weight;
++            let allowed=|addr| {
++                let value=head_value(addr,bits);
++                value==upper || value==upper-1
++            };
++            assert!(allowed(a[stage]), "head {stage} score {score} residual {residual} index {}",a[stage]);
++            h[stage]=head_value(a[stage],bits);
++            for step in 1..=512 {
++                if !allowed((a[stage]+step).rem_euclid(4096)) || !allowed((a[stage]-step).rem_euclid(4096)) {
++                    head_margin[stage]=head_margin[stage].min(step-1);break;
++                }
++            }
++            residual-=h[stage]*weight;
++        }
++        let mid=h[1]+residual/16;
++        for (i,v) in [residual,mid].into_iter().enumerate() {
++            assert!((0..32).contains(&v));
++            assert_eq!(((a[2+i]+32)/64)%64,v);
++            normalizer_error[i]=normalizer_error[i].max(delta(a[2+i],v*64).abs());
++        }
++    }
++    let signs=std::mem::take(&mut *SIGNS.lock().unwrap());
++    assert_eq!(signs.len(),scores.len()*3);
++    let mut sign_error=0;
++    let digit=|ct:&Lwe| ((decrypt_lwe_ciphertext(big,ct).0.wrapping_add(1<<58))>>59) as i64;
++    for (left,right,ct) in signs {
++        let d=digit(&left)-digit(&right);
++        assert!((-15..=15).contains(&d));
++        let index=crate::noise_diagnostics::rotation_index(&ct,small).0;
++        assert_eq!(crate::compare::sign_model(index as usize),d.signum());
++        sign_error=sign_error.max(delta(index,128*d).abs());
++    }
++    println!("ADDRESS n={} head_extra_steps={:?} norm_abs={:?} sign_abs={}",scores.len(),head_margin,normalizer_error,sign_error);
++}
+--- a/core/src/compare.rs
++++ b/core/src/compare.rs
+@@ -25,8 +25,9 @@
+         .collect()
+ }
+ 
+-fn sign(difference: Lwe, keys: KeyPair<'_>) -> Lwe {
++fn sign(difference: Lwe, left:&Lwe, right:&Lwe, keys: KeyPair<'_>) -> Lwe {
+     let small = keyswitch(keys.ksk, &difference);
++    #[cfg(test)] crate::addresses::sign(left,right,&small);
+     let mut lut = accumulator(&sign_table());
+     blind_rotate(&small, &mut lut, keys.bsk);
+     extract(&lut, 0)
+@@ -40,7 +41,7 @@
+         for (word, r) in difference.as_mut().iter_mut().zip(right[lane].as_ref()) {
+             *word = word.wrapping_sub(*r);
+         }
+-        sign(difference, keys)
++        sign(difference,&left[lane],&right[lane], keys)
+     };
+     let signs: Vec<Lwe> = if parallel {
+         (0..3).into_par_iter().map(stage).collect()
+--- a/core/src/digits.rs
++++ b/core/src/digits.rs
+@@ -145,8 +145,9 @@
+ }
+ 
+ /// [low nibble, carry] of a 5-bit value with one blind rotation.
+-fn normalizer_pair(input: &Lwe, keys: KeyPair<'_>, pair: Pair) -> [Lwe; 2] {
++fn normalizer_pair(row:usize, input: &Lwe, keys: KeyPair<'_>, pair: Pair) -> [Lwe; 2] {
+     let switched = switch_for_rotation(input, keys.ksk);
++    #[cfg(test)] crate::addresses::record(row, if pair==Pair::Residual {2} else {3}, &switched);
+     let mut carry = accumulator(&pair.carry_table());
+     blind_rotate_assign(&switched, &mut carry, keys.bsk);
+     let low = low_from_carry(&carry, pair);
+@@ -154,7 +155,7 @@
+ }
+ 
+ /// Score nibbles [top, middle, low] at scale 2^59.
+-pub(crate) fn extract_digits(score: &Lwe, head: KeyPair<'_>, normalizer: KeyPair<'_>) -> [Lwe; 3] {
++pub(crate) fn extract_digits(row:usize, score: &Lwe, head: KeyPair<'_>, normalizer: KeyPair<'_>) -> [Lwe; 3] {
+     let mut state = score.clone();
+     let mut heads = Vec::with_capacity(2);
+     // Read t = 4 then t = 5 top bits; after each read the state is shifted up by 3 and 4 bits.
+@@ -162,6 +163,7 @@
+         let mut shifted = state.clone();
+         lwe_ciphertext_plaintext_sub_assign(&mut shifted, Plaintext(HEAD_DELTA));
+         let switched = switch_for_rotation(&shifted, head.ksk);
++        #[cfg(test)] crate::addresses::record(row, if t==4 {0} else {1}, &switched);
+         let offset = ((1u64 << t) - 1) * (HEAD_DELTA / 2);
+         let mut lut =
+             accumulator(&table((0u64..32).map(|m| {
+@@ -174,9 +176,9 @@
+         state = scaled(&state, multiplier);
+         heads.push(digit);
+     }
+-    let [low, residual_carry] = normalizer_pair(&state, normalizer, Pair::Residual);
++    let [low, residual_carry] = normalizer_pair(row,&state, normalizer, Pair::Residual);
+     let [middle, top_carry] =
+-        normalizer_pair(&sum(&heads[1], &residual_carry), normalizer, Pair::Carry);
++        normalizer_pair(row,&sum(&heads[1], &residual_carry), normalizer, Pair::Carry);
+     let top = sum(&scaled(&heads[0], 2), &top_carry);
+     [top, middle, low]
+ }
+--- a/core/src/lib.rs
++++ b/core/src/lib.rs
+@@ -44,3 +44,5 @@
+ mod noise_diagnostics;
+ #[cfg(test)]
+ pub(crate) mod probe;
++
++#[cfg(test)] mod addresses;
+--- a/core/src/noise_diagnostics.rs
++++ b/core/src/noise_diagnostics.rs
+@@ -38,7 +38,7 @@
+ /// blind rotation reads it, and the position of its phase before the public mean correction
+ /// that `centered_keyswitch` added to the body (recomputed here from the mask, as it depends
+ /// only on the mask).
+-fn rotation_index(ct: &LweCiphertextOwned<u64>, key: &LweSecretKeyOwned<u64>) -> (i64, f64) {
++pub(crate) fn rotation_index(ct: &LweCiphertextOwned<u64>, key: &LweSecretKeyOwned<u64>) -> (i64, f64) {
+     let switch = |x: u64| ((x >> 51).wrapping_add(1) >> 1) & 4095;
+     let mut index = switch(*ct.get_body().data) as i64;
+     for (a, s) in ct.get_mask().as_ref().iter().zip(key.as_ref()) {
+@@ -147,6 +147,8 @@
+                     .evaluate(&packed, &templates, execution.execution_domain)
+                     .expect("evaluation");
+                 let trace = probe::take();
++                let shifted_scores: Vec<i64> = rows.iter().map(|(_,n,g)| n-2*g.iter().zip(q).map(|(x,y)| x*y).sum::<i64>()-execution.execution_domain.lower).collect();
++                crate::addresses::check(&shifted_scores,&small_secret,&big);
+ 
+                 // Score nibbles: errors, and decoded scores equal to the plaintext ones up to the offset.
+                 let mut decoded = vec![[0u64; 3]; templates.len()];
+--- a/core/src/tournament.rs
++++ b/core/src/tournament.rs
+@@ -44,7 +44,7 @@
+         .into_par_iter()
+         .enumerate()
+         .map(|(index, score)| {
+-            let nibbles = extract_digits(&score, keys.head(), keys.ordinary());
++            let nibbles = extract_digits(index,&score, keys.head(), keys.ordinary());
+             #[cfg(test)]
+             for (lane, nibble) in nibbles.iter().enumerate() {
+                 crate::probe::record(crate::probe::Site::Digit(index, lane), nibble);

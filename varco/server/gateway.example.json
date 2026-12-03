@@ -1,0 +1,17 @@
+{
+  "listen_port": 9040,
+  "max_connections": 8,
+  "client_timeout_seconds": 20,
+  "upload_timeout_seconds": 120,
+  "upstream_timeout_seconds": 180,
+  "devices": [
+    {
+      "token_sha256": "REPLACE_WITH_SHA256_FROM_NEW_TOKEN",
+      "upstream_port": 9020
+    },
+    {
+      "token_sha256": "REPLACE_WITH_A_DIFFERENT_SHA256_FROM_NEW_TOKEN",
+      "upstream_port": 9021
+    }
+  ]
+}

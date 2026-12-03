@@ -1,0 +1,16 @@
+
+running 1 test
+ADDRESS n=128 head_extra_steps=[29, 26] norm_abs=[15, 12] sign_abs=24
+family 0 query code 1: digits 384 payloads 542 controls 128 refreshed 128 (offset 994)
+ADDRESS n=128 head_extra_steps=[30, 21] norm_abs=[13, 11] sign_abs=28
+family 0 query code 0: digits 384 payloads 542 controls 128 refreshed 128 (offset 994)
+RESULT digits n=768 max=9.52 U rms=2.28 U
+RESULT payloads n=1084 max=9.36 U rms=1.89 U
+RESULT id-digits n=6 max=0.20 U
+RESULT controls n=256 max-error=13 positions (tolerance 63), min distance to boundary 53
+RESULT refreshed n=256 max-error=14 positions (window 127), min margin 113
+RESULT switch-rounding n=512 rms=4.25 U mean=-0.01 U (model 4.24 U)
+test noise_diagnostics::noise_of_every_traced_value_stays_within_its_margin ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 4.56s
+

@@ -1,0 +1,7 @@
+3bit scala globale p99.5/3 media 95.93 [95.87, 96.2, 95.67, 95.5, 96.4]
+2bit scala globale p99.5/1 media 91.75 [91.8, 91.47, 91.7, 91.8, 91.97]
+2bit scala p99.5/1.5 (Bdelta=1.5delta) media 95.59 [95.67, 95.7, 95.33, 95.1, 96.13]
+3bit delta=0.04098006 media 95.93 [95.87, 96.2, 95.67, 95.5, 96.4]
+real 5.01
+user 34.17
+sys 16.53

@@ -1,0 +1,4 @@
+crop (51786, 112, 112, 3) cache (51786, 512) etichette uguali True
+Applied providers: ['CPUExecutionProvider'], with options: {'CPUExecutionProvider': {}}
+coseno nuovo/cache: min 1.000000 mediana 1.000000
+norma della cache: min 1.0000 max 1.0000

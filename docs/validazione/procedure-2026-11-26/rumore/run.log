@@ -1,0 +1,31 @@
+   Compiling varco_core v0.1.0 (tmp/indirizzi-varco-20261126/core)
+    Finished `release` profile [optimized] target(s) in 12.69s
+     Running unittests src/lib.rs (../../varco/target/release/deps/varco_core-529d48817d637434)
+
+running 1 test
+test noise_diagnostics::noise_of_every_traced_value_stays_within_its_margin ... ADDRESS n=120 head_extra_steps=[29, 27] norm_abs=[12, 13] sign_abs=25
+family 0 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[21, 28] norm_abs=[12, 12] sign_abs=24
+family 0 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[29, 23] norm_abs=[15, 15] sign_abs=33
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[28, 27] norm_abs=[16, 13] sign_abs=21
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[27, 28] norm_abs=[12, 11] sign_abs=27
+family 1 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[33, 27] norm_abs=[13, 15] sign_abs=22
+family 1 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[26, 25] norm_abs=[13, 12] sign_abs=22
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+ADDRESS n=120 head_extra_steps=[27, 26] norm_abs=[16, 15] sign_abs=29
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+RESULT digits n=2880 max=12.68 U rms=2.34 U
+RESULT payloads n=4072 max=9.54 U rms=1.89 U
+RESULT id-digits n=24 max=0.54 U
+RESULT controls n=960 max-error=17 positions (tolerance 63), min distance to boundary 52
+RESULT refreshed n=960 max-error=17 positions (window 127), min margin 110
+RESULT switch-rounding n=1920 rms=4.28 U mean=-0.05 U (model 4.24 U)
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 35.49s
+

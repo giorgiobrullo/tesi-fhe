@@ -1,0 +1,300 @@
+{
+  "3": {
+    "scale": 0.040948584340512705,
+    "thresholds": [
+      258,
+      249,
+      288,
+      247,
+      273,
+      285,
+      274
+    ],
+    "threshold": 273,
+    "correct_by_gallery": [
+      128,
+      128,
+      127,
+      126,
+      127,
+      128,
+      126
+    ],
+    "fp_by_gallery": [
+      8,
+      4,
+      8,
+      4,
+      5,
+      3,
+      5
+    ],
+    "correct": 890,
+    "fp": 37,
+    "held_fp": 11,
+    "domains": [
+      {
+        "cauchy": {
+          "lower": -994,
+          "upper": 2386,
+          "width": 3381
+        },
+        "execution_lower": -994,
+        "execution_upper": 2386,
+        "execution_width": 3381,
+        "minimum_bits": 12,
+        "aligned": false
+      },
+      {
+        "cauchy": {
+          "lower": -987,
+          "upper": 2321,
+          "width": 3309
+        },
+        "execution_lower": -987,
+        "execution_upper": 2321,
+        "execution_width": 3309,
+        "minimum_bits": 12,
+        "aligned": false
+      },
+      {
+        "cauchy": {
+          "lower": -987,
+          "upper": 2325,
+          "width": 3313
+        },
+        "execution_lower": -987,
+        "execution_upper": 2325,
+        "execution_width": 3313,
+        "minimum_bits": 12,
+        "aligned": false
+      },
+      {
+        "cauchy": {
+          "lower": -986,
+          "upper": 2314,
+          "width": 3301
+        },
+        "execution_lower": -986,
+        "execution_upper": 2314,
+        "execution_width": 3301,
+        "minimum_bits": 12,
+        "aligned": false
+      },
+      {
+        "cauchy": {
+          "lower": -989,
+          "upper": 2339,
+          "width": 3329
+        },
+        "execution_lower": -989,
+        "execution_upper": 2339,
+        "execution_width": 3329,
+        "minimum_bits": 12,
+        "aligned": false
+      },
+      {
+        "cauchy": {
+          "lower": -987,
+          "upper": 2325,
+          "width": 3313
+        },
+        "execution_lower": -987,
+        "execution_upper": 2325,
+        "execution_width": 3313,
+        "minimum_bits": 12,
+        "aligned": false
+      },
+      {
+        "cauchy": {
+          "lower": -987,
+          "upper": 2325,
+          "width": 3313
+        },
+        "execution_lower": -987,
+        "execution_upper": 2325,
+        "execution_width": 3313,
+        "minimum_bits": 12,
+        "aligned": false
+      }
+    ],
+    "default_max_qnorm": 1024,
+    "observed_max_qnorm": 697,
+    "fixture": "1c7c99810712cc2bf588056c35593d873770fc4ad9158d7511e3fb3d3922faa1",
+    "oracle": [
+      {
+        "expected_code": 1,
+        "minimum": -397,
+        "count": 128
+      },
+      {
+        "expected_code": 0,
+        "minimum": 371,
+        "count": 128
+      }
+    ]
+  },
+  "1": {
+    "scale": 0.040948584340512705,
+    "thresholds": [
+      153,
+      157,
+      155,
+      153,
+      162,
+      160,
+      154
+    ],
+    "threshold": 155,
+    "correct_by_gallery": [
+      128,
+      128,
+      127,
+      126,
+      127,
+      128,
+      126
+    ],
+    "fp_by_gallery": [
+      3,
+      2,
+      3,
+      4,
+      4,
+      3,
+      2
+    ],
+    "correct": 890,
+    "fp": 21,
+    "held_fp": 5,
+    "domains": [
+      {
+        "cauchy": {
+          "lower": -851,
+          "upper": 1561,
+          "width": 2413
+        },
+        "execution_lower": -868,
+        "execution_upper": 1561,
+        "execution_width": 2430,
+        "minimum_bits": 12,
+        "aligned": true
+      },
+      {
+        "cauchy": {
+          "lower": -851,
+          "upper": 1561,
+          "width": 2413
+        },
+        "execution_lower": -868,
+        "execution_upper": 1561,
+        "execution_width": 2430,
+        "minimum_bits": 12,
+        "aligned": true
+      },
+      {
+        "cauchy": {
+          "lower": -849,
+          "upper": 1551,
+          "width": 2401
+        },
+        "execution_lower": -868,
+        "execution_upper": 1551,
+        "execution_width": 2420,
+        "minimum_bits": 12,
+        "aligned": true
+      },
+      {
+        "cauchy": {
+          "lower": -847,
+          "upper": 1545,
+          "width": 2393
+        },
+        "execution_lower": -868,
+        "execution_upper": 1545,
+        "execution_width": 2414,
+        "minimum_bits": 12,
+        "aligned": true
+      },
+      {
+        "cauchy": {
+          "lower": -850,
+          "upper": 1554,
+          "width": 2405
+        },
+        "execution_lower": -868,
+        "execution_upper": 1554,
+        "execution_width": 2423,
+        "minimum_bits": 12,
+        "aligned": true
+      },
+      {
+        "cauchy": {
+          "lower": -851,
+          "upper": 1557,
+          "width": 2409
+        },
+        "execution_lower": -868,
+        "execution_upper": 1557,
+        "execution_width": 2426,
+        "minimum_bits": 12,
+        "aligned": true
+      },
+      {
+        "cauchy": {
+          "lower": -854,
+          "upper": 1570,
+          "width": 2425
+        },
+        "execution_lower": -868,
+        "execution_upper": 1570,
+        "execution_width": 2439,
+        "minimum_bits": 12,
+        "aligned": true
+      }
+    ],
+    "default_max_qnorm": 1024,
+    "observed_max_qnorm": 369,
+    "fixture": "8d279deecedf7257ad3ae77e39553b85d9e42d55b0fe301270c46b91687d1c07",
+    "oracle": [
+      {
+        "expected_code": 1,
+        "minimum": -170,
+        "count": 128
+      },
+      {
+        "expected_code": 0,
+        "minimum": 201,
+        "count": 128
+      }
+    ]
+  },
+  "paired": {
+    "known_correct": {
+      "both": 890,
+      "seven_only": 0,
+      "three_only": 0,
+      "neither": 6
+    },
+    "unknown_accept": {
+      "both": 14,
+      "seven_only": 23,
+      "three_only": 7,
+      "neither": 3456
+    },
+    "held_accept": {
+      "both": 5,
+      "seven_only": 6,
+      "three_only": 0,
+      "neither": 1724
+    }
+  },
+  "source_sha256": {
+    "benchmark/results/_emb_reale_extra.npz": "3bc38865660e9e3f8d10a2b4c301454439f5f7ba825e34b59a8ccb003b8882a7",
+    "demo/calibra.py": "7b4e7a2f6d58dd528ee6fa8a6462e8f7a7f5cb2d7835c5234941005cd09b6ed5",
+    "docs/validazione/procedure-2026-11-26/pca/interi.py": "73b5ac54a0c7363623dc7bbc54831b674a376188a2e3e353268a683f58cf5a48",
+    "varco/core/src/plan.rs": "2071deafe815b7773b7c3cef68511e3fc593a17dc1a3cca1d399b6373044a6c1",
+    "varco/core/src/digits.rs": "5ec7ce3d0dd2bb5638fc4dc523b4f42041c703ac202dde5654bdfd1e53173aea",
+    "varco/core/src/counts.rs": "1cfad9513546f2de7b968c2639d68ff4931f83e4ee82e752e30535e7966fa8bb"
+  }
+}

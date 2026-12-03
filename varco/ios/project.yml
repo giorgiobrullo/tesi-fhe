@@ -1,0 +1,137 @@
+name: Varco
+options:
+  bundleIdPrefix: dev.giorgiobrullo
+  developmentLanguage: it
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_STRICT_CONCURRENCY: targeted
+packages:
+  # ONNX Runtime 1.20.0 from the official archives (Packages/onnxruntime/Package.swift says why).
+  onnxruntime:
+    path: Packages/onnxruntime
+targets:
+  Varco:
+    type: application
+    platform: iOS
+    sources:
+      - path: Varco
+        excludes:
+          - Models
+          - Resources/Portraits
+          - Resources/AppIcon.icon
+      - path: Varco/Models
+        type: folder
+        buildPhase: resources
+        optional: true
+      - path: Varco/Resources/Portraits
+        type: folder
+        buildPhase: resources
+      # Layered Liquid Glass icon from Icon Composer; the system renders light, dark and tinted.
+      - path: Varco/Resources/AppIcon.icon
+        type: file
+        buildPhase: resources
+    info:
+      path: Varco/Info.plist
+      properties:
+        CFBundleDisplayName: Varco
+        VarcoServiceURL: https://varco.giorgiobrullo.dev
+        # iOS 26 continued processing for the session preparation (PreparationActivity).
+        BGTaskSchedulerPermittedIdentifiers:
+          - dev.giorgiobrullo.varco.preparation
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "7"
+        NSCameraUsageDescription: "Varco usa la fotocamera per leggere i QR di invito e per riconoscere o registrare volti. Le immagini restano sul dispositivo: quando registri un volto, il server riceve solo i numeri che lo descrivono."
+        NSLocalNetworkUsageDescription: Varco si collega a un server Varco sulla tua rete locale per inviare le richieste cifrate e ricevere gli esiti.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+          NSExceptionDomains:
+            localhost:
+              NSExceptionAllowsInsecureHTTPLoads: true
+            127.0.0.1:
+              NSExceptionAllowsInsecureHTTPLoads: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        # iPad turns freely (its TrueDepth camera can sit on the long edge); iPhone stays portrait.
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.giorgiobrullo.varco
+        # iPhone and iPad, stated here rather than left to the application preset.
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        # The XCFramework exports VarcoCoreFFI; adding Generated would define it twice.
+        SWIFT_INCLUDE_PATHS: "$(inherited)"
+        HEADER_SEARCH_PATHS: "$(inherited)"
+        OTHER_LDFLAGS: "$(inherited) -lc++"
+        # The XCFramework carries arm64 slices only (device and Apple-silicon simulator).
+        "EXCLUDED_ARCHS[sdk=iphonesimulator*]": x86_64
+    # The onnxruntime framework ships without MinimumOSVersion, which App Store Connect rejects;
+    # it gets the app's deployment target and is signed again (the app is signed after this).
+    postBuildScripts:
+      - name: onnxruntime MinimumOSVersion
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/onnxruntime.framework/onnxruntime
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/onnxruntime.framework/Info.plist
+          - $(TARGET_BUILD_DIR)/$(FRAMEWORKS_FOLDER_PATH)/onnxruntime.framework/_CodeSignature/CodeResources
+        script: |
+          set -euo pipefail
+          framework="$TARGET_BUILD_DIR/$FRAMEWORKS_FOLDER_PATH/onnxruntime.framework"
+          # Only App Store Connect checks the key, and the sandboxed simulator build cannot re-sign.
+          [ "$PLATFORM_NAME" = "iphoneos" ] || exit 0
+          [ -d "$framework" ] || exit 0
+          /usr/libexec/PlistBuddy -c "Delete :MinimumOSVersion" "$framework/Info.plist" 2>/dev/null || true
+          /usr/libexec/PlistBuddy -c "Add :MinimumOSVersion string $IPHONEOS_DEPLOYMENT_TARGET" "$framework/Info.plist"
+          if [ "${CODE_SIGNING_ALLOWED:-YES}" = "YES" ] && [ -n "${EXPANDED_CODE_SIGN_IDENTITY:-}" ]; then
+            codesign --force --sign "$EXPANDED_CODE_SIGN_IDENTITY" --preserve-metadata=identifier,flags "$framework"
+          fi
+    dependencies:
+      - framework: ../build/ios/VarcoCore.xcframework
+        embed: false
+      - package: onnxruntime
+        product: onnxruntime
+  # Interface checks and the thesis screenshots, against the real server (simulator).
+  VarcoUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: VarcoUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.giorgiobrullo.varco.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Varco
+    dependencies:
+      - target: Varco
+schemes:
+  Varco:
+    build:
+      targets:
+        Varco: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - VarcoUITests
+    archive:
+      config: Release

@@ -1,0 +1,19 @@
+   Compiling varco_core v0.1.0 (tmp/indirizzi-varco-20261126/core)
+error[E0308]: mismatched types
+   --> core/src/noise_diagnostics.rs:151:71
+    |
+151 |                 crate::addresses::check(&shifted_scores,&small_secret,&big);
+    |                 -----------------------                               ^^^^ expected `&LweSecretKey<Vec<u64>>`, found `&LweSecretKey<&[u64]>`
+    |                 |
+    |                 arguments to this function are incorrect
+    |
+    = note: expected reference `&LweSecretKey<Vec<u64>>`
+               found reference `&LweSecretKey<&[u64]>`
+note: function defined here
+   --> core/src/addresses.rs:31:15
+    |
+ 31 | pub(crate) fn check(scores: &[i64], small: &LweSecretKeyOwned<u64>, big: &LweSecretKeyOwned<u64>) {
+    |               ^^^^^                                                 ----------------------------
+
+For more information about this error, try `rustc --explain E0308`.
+error: could not compile `varco_core` (lib test) due to 1 previous error

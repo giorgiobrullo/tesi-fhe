@@ -1,0 +1,15 @@
+{
+  "python": "3.12.11",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.0",
+  "skimage": "0.26.0",
+  "pixels_sha256": "565faf04a11e83c5eccc9bbe217361056bda7d4e08b13b229d96c95873cff822",
+  "source_sha256": {
+    "experiments/07_descrittori_locali/accuratezza.py": "73052b2f2c51f182b3168bf0b1c6293349a1b87d3833d8e7350d85ed2aec7627",
+    "experiments/07_descrittori_locali/ricerca_parametri.py": "1054d2ba55d01ada8e92f7cca0ff69d91e4411326f25ae8385d046f549b70230",
+    "experiments/07_descrittori_locali/descrittori.py": "484912b74140b405556f7fd8ab6cf0114ce825b29e5696088af82551e72b4138",
+    "experiments/07_descrittori_locali/results/ricerca_lfw.csv": "b06f0ef4cef23b6b3513a454906cb466283fd87ad162cc83e8045914df97c9be",
+    "core/dataset.py": "d96d1baf03da5f63c534d90bbca0d17d8dba5351be2f66e95c29ebccbb2e7128"
+  }
+}

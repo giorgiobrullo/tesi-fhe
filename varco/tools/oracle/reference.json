@@ -1,0 +1,641 @@
+{
+ "source": "reference run of the v9 service before the cleanup (2026-11-03), same fixtures; payloads are key-dependent and not recorded",
+ "cases": [
+  {
+   "case": "u4-last_boundary_accept",
+   "expected": 4,
+   "seconds": 0.201,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-last_boundary_reject",
+   "expected": 0,
+   "seconds": 0.2,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-first_tie",
+   "expected": 2,
+   "seconds": 0.201,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-below_boundary",
+   "expected": 4,
+   "seconds": 0.21,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-high_carry255",
+   "expected": 4,
+   "seconds": 0.202,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-high_carry256",
+   "expected": 4,
+   "seconds": 0.202,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-low_carry271",
+   "expected": 4,
+   "seconds": 0.2,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u4-low_carry272",
+   "expected": 4,
+   "seconds": 0.199,
+   "counts": {
+    "x-pbs": "36",
+    "x-ks": "36",
+    "x-pfks": "14",
+    "x-marginals": "54",
+    "x-initial-samples": "4"
+   }
+  },
+  {
+   "case": "u16-last_boundary_accept",
+   "expected": 16,
+   "seconds": 0.371,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-last_boundary_reject",
+   "expected": 0,
+   "seconds": 0.369,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-first_tie",
+   "expected": 2,
+   "seconds": 0.401,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-below_boundary",
+   "expected": 16,
+   "seconds": 0.377,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-high_carry255",
+   "expected": 16,
+   "seconds": 0.365,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-high_carry256",
+   "expected": 16,
+   "seconds": 0.378,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-low_carry271",
+   "expected": 16,
+   "seconds": 0.373,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-low_carry272",
+   "expected": 16,
+   "seconds": 0.381,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-id14",
+   "expected": 14,
+   "seconds": 0.386,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-id15",
+   "expected": 15,
+   "seconds": 0.391,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u16-id16",
+   "expected": 16,
+   "seconds": 0.384,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "u127-last_boundary_accept",
+   "expected": 127,
+   "seconds": 2.094,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-last_boundary_reject",
+   "expected": 0,
+   "seconds": 2.068,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-first_tie",
+   "expected": 2,
+   "seconds": 2.019,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-below_boundary",
+   "expected": 127,
+   "seconds": 2.041,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-high_carry255",
+   "expected": 127,
+   "seconds": 2.139,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-high_carry256",
+   "expected": 127,
+   "seconds": 2.014,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-low_carry271",
+   "expected": 127,
+   "seconds": 2.078,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-low_carry272",
+   "expected": 127,
+   "seconds": 2.013,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-id14",
+   "expected": 14,
+   "seconds": 1.995,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-id15",
+   "expected": 15,
+   "seconds": 1.909,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u127-id16",
+   "expected": 16,
+   "seconds": 1.915,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "u128-last_boundary_accept",
+   "expected": 128,
+   "seconds": 1.895,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-last_boundary_reject",
+   "expected": 0,
+   "seconds": 1.913,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-first_tie",
+   "expected": 2,
+   "seconds": 1.98,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-below_boundary",
+   "expected": 128,
+   "seconds": 1.977,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-high_carry255",
+   "expected": 128,
+   "seconds": 1.951,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-high_carry256",
+   "expected": 128,
+   "seconds": 1.996,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-low_carry271",
+   "expected": 128,
+   "seconds": 1.991,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-low_carry272",
+   "expected": 128,
+   "seconds": 1.94,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-id14",
+   "expected": 14,
+   "seconds": 1.981,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-id15",
+   "expected": 15,
+   "seconds": 1.998,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "u128-id16",
+   "expected": 16,
+   "seconds": 1.98,
+   "counts": {
+    "x-pbs": "1184",
+    "x-ks": "1152",
+    "x-pfks": "542",
+    "x-marginals": "1822",
+    "x-initial-samples": "128"
+   }
+  },
+  {
+   "case": "m16-last_boundary_accept",
+   "expected": 16,
+   "seconds": 0.419,
+   "counts": {
+    "x-pbs": "159",
+    "x-ks": "144",
+    "x-pfks": "80",
+    "x-marginals": "240",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "m16-last_boundary_reject",
+   "expected": 16,
+   "seconds": 0.42,
+   "counts": {
+    "x-pbs": "159",
+    "x-ks": "144",
+    "x-pfks": "80",
+    "x-marginals": "240",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "m16-first_tie",
+   "expected": 2,
+   "seconds": 0.4,
+   "counts": {
+    "x-pbs": "159",
+    "x-ks": "144",
+    "x-pfks": "80",
+    "x-marginals": "240",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "m16-below_boundary",
+   "expected": 16,
+   "seconds": 0.398,
+   "counts": {
+    "x-pbs": "159",
+    "x-ks": "144",
+    "x-pfks": "80",
+    "x-marginals": "240",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "m16-high_carry255",
+   "expected": 16,
+   "seconds": 0.379,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "m16-high_carry256",
+   "expected": 16,
+   "seconds": 0.43,
+   "counts": {
+    "x-pbs": "147",
+    "x-ks": "144",
+    "x-pfks": "65",
+    "x-marginals": "225",
+    "x-initial-samples": "16"
+   }
+  },
+  {
+   "case": "m127-last_boundary_accept",
+   "expected": 0,
+   "seconds": 2.101,
+   "counts": {
+    "x-pbs": "1269",
+    "x-ks": "1143",
+    "x-pfks": "664",
+    "x-marginals": "1934",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "m127-last_boundary_reject",
+   "expected": 0,
+   "seconds": 2.014,
+   "counts": {
+    "x-pbs": "1269",
+    "x-ks": "1143",
+    "x-pfks": "664",
+    "x-marginals": "1934",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "m127-first_tie",
+   "expected": 2,
+   "seconds": 2.066,
+   "counts": {
+    "x-pbs": "1269",
+    "x-ks": "1143",
+    "x-pfks": "664",
+    "x-marginals": "1934",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "m127-below_boundary",
+   "expected": 0,
+   "seconds": 2.033,
+   "counts": {
+    "x-pbs": "1269",
+    "x-ks": "1143",
+    "x-pfks": "664",
+    "x-marginals": "1934",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "m127-high_carry255",
+   "expected": 127,
+   "seconds": 1.924,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  },
+  {
+   "case": "m127-high_carry256",
+   "expected": 127,
+   "seconds": 2.01,
+   "counts": {
+    "x-pbs": "1175",
+    "x-ks": "1143",
+    "x-pfks": "538",
+    "x-marginals": "1808",
+    "x-initial-samples": "127"
+   }
+  }
+ ]
+}

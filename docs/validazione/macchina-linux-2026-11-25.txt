@@ -1,0 +1,2 @@
+Macchina Linux delle prove con Concrete, interrogata il 25 novembre 2026: free -h riporta 94Gi (101059309568 byte), nproc 12. La tesi scrive 94 GiB.
+Aggiornamento 26 novembre 2026: lscpu riporta Intel Core i5-10400, 1 socket, 6 core per socket, 2 thread per core, 12 CPU logiche. La tesi scrive 6 core, 12 thread e 94 GiB.

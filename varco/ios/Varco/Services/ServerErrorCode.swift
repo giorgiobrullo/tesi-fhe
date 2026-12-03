@@ -1,0 +1,83 @@
+import Foundation
+
+/// Stable error codes sent by the session server (`code` in the JSON error body). The app shows
+/// its own message for each; the server's Italian `errore` text is only a fallback.
+/// `mobile/server/test_error_codes.py` checks that every code the server raises is listed here.
+enum ServerErrorCode: String, CaseIterable {
+    case invalidText = "invalid_text"
+    case uploadIncomplete = "upload_incomplete"
+    case uploadInProgress = "upload_in_progress"
+    case payloadTooLarge = "payload_too_large"
+    case badRequest = "bad_request"
+    case notFound = "not_found"
+    case forbiddenOrigin = "forbidden_origin"
+    case unauthorized
+    case sessionEnded = "session_ended"
+    case hostOnly = "host_only"
+    case awaitingApproval = "awaiting_approval"
+    case creationUnauthorized = "creation_unauthorized"
+    case tooManySessions = "too_many_sessions"
+    case rateLimited = "rate_limited"
+    case presetUnavailable = "preset_unavailable"
+    case inviteInvalid = "invite_invalid"
+    case sessionFull = "session_full"
+    case memberNotFound = "member_not_found"
+    case memberNotRevocable = "member_not_revocable"
+    case invalidIdentity = "invalid_identity"
+    case templateInvalid = "template_invalid"
+    case templateOutOfDomain = "template_out_of_domain"
+    case templateRejected = "template_rejected"
+    case duplicateName = "duplicate_name"
+    case identityNotFound = "identity_not_found"
+    case galleryFull = "gallery_full"
+    case galleryChanged = "gallery_changed"
+    case galleryNotReady = "gallery_not_ready"
+    case keyMissing = "key_missing"
+    case keyMismatch = "key_mismatch"
+    case keysImmutable = "keys_immutable"
+    case evaluatorUnavailable = "evaluator_unavailable"
+    case evaluatorPoolExhausted = "evaluator_pool_exhausted"
+    case evaluatorError = "evaluator_error"
+    case internalError = "internal_error"
+
+    var message: String {
+        switch self {
+        case .invalidText: return "Il nome non è valido. Usa al massimo 80 caratteri e niente a capo."
+        case .uploadIncomplete: return "Il caricamento si è interrotto. Riprova con una connessione stabile."
+        case .uploadInProgress: return "Questo dispositivo sta già caricando la propria chiave. Attendi che finisca."
+        case .payloadTooLarge: return "I dati inviati superano il limite del server. Riprova con un’altra acquisizione."
+        case .badRequest: return "Il server non ha accettato la richiesta. Aggiorna l’app e riprova."
+        case .notFound: return "Il server non riconosce questa richiesta. Potrebbe usare una versione diversa di Varco."
+        case .forbiddenOrigin: return "Il server non accetta richieste da questa app. Controlla l’indirizzo del server."
+        case .unauthorized: return "Questo dispositivo non è più autorizzato in questa sessione. Chiedi all’host un nuovo invito."
+        case .sessionEnded: return "La sessione è terminata o questo dispositivo ne è stato rimosso."
+        case .hostOnly: return "Solo l’host della sessione può farlo."
+        case .awaitingApproval: return "L’host non ha ancora approvato questo dispositivo."
+        case .creationUnauthorized: return "Questo server richiede un codice di creazione valido. Inseriscilo tra le opzioni server della nuova sessione, nel campo del codice."
+        case .tooManySessions: return "Il server ha raggiunto il numero massimo di sessioni attive. Riprova più tardi."
+        case .rateLimited: return "Troppe sessioni create di recente. Riprova tra un minuto."
+        case .presetUnavailable: return "La galleria scelta non è più disponibile sul server. Scegline un’altra."
+        case .inviteInvalid: return "L’invito non è valido o è scaduto. Chiedi all’host un nuovo QR."
+        case .sessionFull: return "La sessione ha già il numero massimo di dispositivi. Chiedi all’host di rimuoverne uno."
+        case .memberNotFound: return "Il dispositivo non fa più parte della sessione. Aggiorna l’elenco e riprova."
+        case .memberNotRevocable: return "Non puoi rimuovere questo dispositivo: è l’host della sessione."
+        case .invalidIdentity, .templateInvalid:
+            return "I dati del volto non sono validi. Riprova l’acquisizione."
+        case .templateOutOfDomain:
+            return "Questa acquisizione non ha prodotto dati del volto validi. Riprova con il volto ben illuminato e centrato."
+        case .templateRejected: return "Il server ha rifiutato i dati del volto. Riprova l’acquisizione."
+        case .duplicateName: return "Nella sessione c’è già un volto con questo nome. Scegli un altro nome."
+        case .identityNotFound: return "Questo volto non è più nella galleria. Aggiorna l’elenco."
+        case .galleryFull: return "La galleria della sessione è completa. Crea una nuova sessione per registrare altri volti."
+        case .galleryChanged: return "La galleria è cambiata nel frattempo. Riprova."
+        case .galleryNotReady: return "La galleria non è ancora pronta per il riconoscimento. Attendi qualche secondo."
+        case .keyMissing: return "Questo dispositivo deve ancora caricare la propria chiave. Completa la preparazione."
+        case .keyMismatch: return "Il server ha una chiave diversa da quella di questo dispositivo. Esci dalla sessione e unisciti di nuovo."
+        case .keysImmutable: return "Le chiavi di questo dispositivo sono già registrate e non possono essere sostituite. Per usare chiavi nuove, unisciti di nuovo con un nuovo invito."
+        case .evaluatorUnavailable: return "Il server non riesce a calcolare in questo momento. Riprova tra poco."
+        case .evaluatorPoolExhausted: return "Il server non ha risorse libere per un altro dispositivo. Riprova più tardi."
+        case .evaluatorError: return "Il server ha risposto in modo non valido. Riprova."
+        case .internalError: return "Il server ha avuto un errore interno. Riprova."
+        }
+    }
+}

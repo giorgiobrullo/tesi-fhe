@@ -1,0 +1,8 @@
+#!/bin/sh
+# Restart the Varco edge only when the certificate it sees differs from the host copy.
+# The dumper recreates the certificate directory, and a running container keeps the
+# old bind mount, so a USR1 reload is not enough (outage 2026-11-14).
+host=$(sha256sum /matrix/traefik-certs-dumper/dumped-certificates/varco.giorgiobrullo.dev/certificate.crt | cut -d" " -f1)
+inside=$(docker exec varco-sessions-https sha256sum /certificates/certificate.crt 2>/dev/null | cut -d" " -f1)
+[ -n "$host" ] && [ "$host" = "$inside" ] && exit 0
+exec docker restart varco-sessions-https

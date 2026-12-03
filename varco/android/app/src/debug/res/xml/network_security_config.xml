@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug only: HTTP to a development server. LAN addresses cannot be listed as ranges here, so
+     `Gateway.validatedBase` still limits HTTP to private hosts. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

@@ -1,0 +1,5 @@
+PARITY: processed 623 items (0 already present) in 132.2 s
+	 Executed 1 test, with 0 failures (0 unexpected) in 132.195 (132.196) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 132.195 (132.197) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 132.195 (132.198) seconds
+** TEST SUCCEEDED **

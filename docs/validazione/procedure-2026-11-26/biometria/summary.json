@@ -1,0 +1,87 @@
+{
+  "simulator": {
+    "onnxruntime_version": "1.20.0",
+    "os": "Version 27.2 (Build 24B114)",
+    "simulator_device_name": "iPhone 18 Pro Max",
+    "simulator_model_identifier": "iPhone19,3",
+    "simulator_runtime_version": "27.2",
+    "simulator_udid": "A3055554-B6D7-4EE6-8748-C51190AD958B",
+    "started_utc": "2026-11-26T00:31:43Z"
+  },
+  "original_enrollment_failures": [
+    "n005425"
+  ],
+  "chosen_retry": "n005425:retry1",
+  "candidate_retry_statuses": {
+    "n005425:retry1": "ok",
+    "n005425:retry2": "ok",
+    "n005425:retry3": "ok"
+  },
+  "counts": {
+    "primary": {
+      "enrolled": {
+        "planned": 120,
+        "admissible": 119,
+        "correct_enrolled": 110,
+        "wrong_identity": 0,
+        "accepted_unknown": 0,
+        "rejections": 9,
+        "jointly_admissible_python": 119,
+        "identical_python_code": 119,
+        "jointly_admissible_relaxed": 119,
+        "identical_relaxed_code": 119,
+        "no_query": 1
+      },
+      "unknown": {
+        "planned": 130,
+        "admissible": 129,
+        "correct_enrolled": 0,
+        "wrong_identity": 0,
+        "accepted_unknown": 2,
+        "rejections": 127,
+        "jointly_admissible_relaxed": 129,
+        "identical_relaxed_code": 129,
+        "jointly_admissible_python": 128,
+        "identical_python_code": 127,
+        "no_query": 1
+      }
+    },
+    "secondary": {
+      "enrolled": {
+        "planned": 120,
+        "admissible": 120,
+        "correct_enrolled": 119,
+        "wrong_identity": 0,
+        "accepted_unknown": 0,
+        "rejections": 1,
+        "jointly_admissible_python": 120,
+        "identical_python_code": 120,
+        "jointly_admissible_relaxed": 120,
+        "identical_relaxed_code": 120
+      },
+      "unknown": {
+        "planned": 130,
+        "admissible": 129,
+        "correct_enrolled": 0,
+        "wrong_identity": 0,
+        "accepted_unknown": 2,
+        "rejections": 127,
+        "jointly_admissible_python": 129,
+        "identical_python_code": 129,
+        "jointly_admissible_relaxed": 129,
+        "identical_relaxed_code": 129,
+        "no_query": 1
+      }
+    }
+  },
+  "hashes": {
+    "tmp/strict-vgg-ios-20261126/job.json": "b52cd59742e1595b4e2710f933c1058d66ce5e181e393e0b457ce191eda87717",
+    "tmp/strict-vgg-ios-20261126/results.jsonl": "756a873a57d30fef8ae961c96e6ca9abc3086f4a7df9a806722d124d0e2376d9",
+    "tmp/biometric-transfer-20261002/followup-3enrollment/SEARCHES.json": "710d54166c7fffc32365c7ac0fef7c9612787f36a14313ad16f20a09128dd08d",
+    "tmp/biometric-transfer-20261002/followup-3enrollment/MANIFEST.json": "f5efe06743519fa6876f1455004bdeccdeb138edafe179508fae7c05016c8357",
+    "docs/validazione/procedure-2026-11-26/biometria/freeze.json": "7e634930eda106e532c747fef28e69ad42aa91ecb5f8263e3c69ba76a825d4e1",
+    "docs/validazione/procedure-2026-11-26/biometria/decisions.csv": "fbf41f8912c31dae95bc5016d0a57f189ce1dabe1ca2f5830d999fed05fb792d",
+    "varco/ios/ParityHarness/Sources/AppChain/Harness.swift": "512a612f23423445b1173c9503923c382ec28962e460cfd65eef9cbc0cd6fa4f",
+    "varco/ios/Varco/Services/LocalEmbeddingEngine.swift": "e9caf0bb86a90a0d7acecc0eaefd727eed7c56bb52b20145bbfb7829b939f18a"
+  }
+}

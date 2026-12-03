@@ -1,0 +1,58 @@
+{
+  "PCA": {
+    "threshold": 137.79813407595972,
+    "attempts": 400,
+    "faces": 400,
+    "no_face": 0,
+    "accepted_detected": 10,
+    "accepted_with_historical_fallback": 10,
+    "conditional_fpir": 0.025,
+    "exact_ci95": [
+      0.012052120113185941,
+      0.045494279298780006
+    ],
+    "minimum_absolute_distance_to_threshold": 3.9781133801889723
+  },
+  "LBP": {
+    "threshold": 0.21992864133894494,
+    "attempts": 400,
+    "faces": 400,
+    "no_face": 0,
+    "accepted_detected": 9,
+    "accepted_with_historical_fallback": 9,
+    "conditional_fpir": 0.0225,
+    "exact_ci95": [
+      0.010338850958683777,
+      0.04228103003667281
+    ],
+    "minimum_absolute_distance_to_threshold": 6.96804277299512e-05
+  },
+  "HOG": {
+    "threshold": 59.27031796353154,
+    "attempts": 400,
+    "faces": 400,
+    "no_face": 0,
+    "accepted_detected": 4,
+    "accepted_with_historical_fallback": 4,
+    "conditional_fpir": 0.01,
+    "exact_ci95": [
+      0.0027311959712429537,
+      0.02540480090733625
+    ],
+    "minimum_absolute_distance_to_threshold": 0.12671517462868565
+  },
+  "MobileFaceNet": {
+    "threshold": 1.3833371274953294,
+    "attempts": 400,
+    "faces": 400,
+    "no_face": 0,
+    "accepted_detected": 7,
+    "accepted_with_historical_fallback": 7,
+    "conditional_fpir": 0.0175,
+    "exact_ci95": [
+      0.007064128220753909,
+      0.035722873593619225
+    ],
+    "minimum_absolute_distance_to_threshold": 0.0026707322746404305
+  }
+}

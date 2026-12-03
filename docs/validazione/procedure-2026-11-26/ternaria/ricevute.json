@@ -1,0 +1,15 @@
+{
+  "3": {
+    "queries": 2,
+    "scores_checked": 256,
+    "decoded_digits": 768,
+    "sha256": "05fd991493a83384b08354b91abfd6b4d92ca96d1269b80700b6ee8b8cf616fe"
+  },
+  "1": {
+    "queries": 2,
+    "scores_checked": 256,
+    "decoded_digits": 768,
+    "sha256": "81d9e48bfa8dc8135c2b712d69cef4a3137fb095f7bb2548e2cb2be76e5956d5"
+  },
+  "binary_sha256": "fc116bb6b5be76a64bbdcc129aea5a99c810ac4018b453b81aca49f0e9d322c6"
+}

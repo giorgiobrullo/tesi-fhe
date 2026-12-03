@@ -1,0 +1,18 @@
+# New hostname only; merge into the existing proxy config after validation.
+# DNS and firewall must already route this hostname to this host.
+varco.giorgiobrullo.dev {
+    request_body {
+        max_size 320MiB
+    }
+    reverse_proxy 127.0.0.1:9040 {
+        flush_interval -1
+        transport http {
+            response_header_timeout 190s
+            # Caddy arms this before every read from the backend, the first one at the start of
+            # the request: it also bounds a key upload. 1900 s covers the backend's 1800 s for the
+            # body; the answer itself is bounded by response_header_timeout once the body is sent.
+            read_timeout 1900s
+            write_timeout 310s
+        }
+    }
+}

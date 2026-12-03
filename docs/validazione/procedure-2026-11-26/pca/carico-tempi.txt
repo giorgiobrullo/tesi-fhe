@@ -1,0 +1,42 @@
+2026-11-26T00:42:35Z
+17587 1204.6 tmp/pca-tempi-20261126/tempo
+  617  42.5 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+ 9751  17.3 /Applications/Helium.app/Contents/Frameworks/Helium Framework.framework/Versions/158.0.8127.88/Helpers/Helium Helper (Aperitif Renderer).app/Contents/MacOS/Helium Helper (Aperitif Renderer)
+  944  12.6 /System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+  935  10.1 /Applications/cmux.app/Contents/MacOS/cmux
+2026-11-26T00:42:45Z
+17587 976.1 tmp/pca-tempi-20261126/tempo
+  617  77.0 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  987  12.3 /Applications/qbittorrent.app/Contents/MacOS/qbittorrent
+  944  11.5 /System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+97196  11.1 /Applications/Helium.app/Contents/MacOS/Helium
+2026-11-26T00:42:55Z
+17587 1190.4 tmp/pca-tempi-20261126/tempo
+  617  57.4 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+18816  42.7 /opt/homebrew/Cellar/python@3.12/3.12.15/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python
+97295  21.7 /Applications/Helium.app/Contents/Frameworks/Helium Framework.framework/Versions/158.0.8127.88/Helpers/Helium Helper (Aperitif).app/Contents/MacOS/Helium Helper (Aperitif)
+  944   9.2 /System/Applications/TextEdit.app/Contents/MacOS/TextEdit
+2026-11-26T00:43:05Z
+17587 1209.2 tmp/pca-tempi-20261126/tempo
+  935  87.3 /Applications/cmux.app/Contents/MacOS/cmux
+  617  60.7 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+97295  20.8 /Applications/Helium.app/Contents/Frameworks/Helium Framework.framework/Versions/158.0.8127.88/Helpers/Helium Helper (Aperitif).app/Contents/MacOS/Helium Helper (Aperitif)
+15250   8.6 /Applications/Zulip.app/Contents/Frameworks/Zulip Helper.app/Contents/MacOS/Zulip Helper
+2026-11-26T00:43:15Z
+17587 971.6 tmp/pca-tempi-20261126/tempo
+  617  55.9 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+97295  22.1 /Applications/Helium.app/Contents/Frameworks/Helium Framework.framework/Versions/158.0.8127.88/Helpers/Helium Helper (Aperitif).app/Contents/MacOS/Helium Helper (Aperitif)
+15250   9.5 /Applications/Zulip.app/Contents/Frameworks/Zulip Helper.app/Contents/MacOS/Zulip Helper
+  760   8.5 /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+2026-11-26T00:43:25Z
+17587 1162.2 tmp/pca-tempi-20261126/tempo
+  617  57.8 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  935  32.9 /Applications/cmux.app/Contents/MacOS/cmux
+97295  21.6 /Applications/Helium.app/Contents/Frameworks/Helium Framework.framework/Versions/158.0.8127.88/Helpers/Helium Helper (Aperitif).app/Contents/MacOS/Helium Helper (Aperitif)
+19929  11.6 /Applications/cmux.app/Contents/Resources/bin/cmux
+2026-11-26T00:43:35Z
+17587 1015.2 tmp/pca-tempi-20261126/tempo
+  617  57.1 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+97295  22.8 /Applications/Helium.app/Contents/Frameworks/Helium Framework.framework/Versions/158.0.8127.88/Helpers/Helium Helper (Aperitif).app/Contents/MacOS/Helium Helper (Aperitif)
+77059  12.5 ~/.local/bin/claude
+15250  10.2 /Applications/Zulip.app/Contents/Frameworks/Zulip Helper.app/Contents/MacOS/Zulip Helper

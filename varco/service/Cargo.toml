@@ -1,0 +1,18 @@
+[package]
+name = "varco-service"
+version = "0.1.0"
+edition = "2021"
+publish = false
+autobins = false
+
+[dependencies]
+varco_core = { path = "../core" }
+varco-wire = { path = "../wire" }
+tfhe = { version = "=1.8.1", features = ["integer"] }
+rayon = "1"
+bincode = "1"
+serde_json = "1"
+
+[[bin]]
+name = "varco-server"
+path = "src/main.rs"

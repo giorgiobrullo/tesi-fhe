@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-10-20T10:28:55.908999+00:00",
+  "source_sha256": {
+    "maintained-checkout/experiments/08_cnn/embedding.py": "80c0bf3b1b274c9efbd7d3ae33253c8d032bbf36aa8c4f0607ce787f94aea428",
+    "maintained-checkout/runtime/client/embedding.py": "83d149ea683cb16961a08df9440f27b138d8a375b22f691d19be0bd5a504a27a",
+    "maintained-checkout/runtime/config.json": "5a6ae46bc188c88b6585ee258532008912bbf0aa41fe2b76caff0e3747ed2a58",
+    "installed-site-packages/insightface/model_zoo/scrfd.py": "8898d1f90690d46bee371e1de31d1af60837988272a5eef904c5ba89e0fb8d83",
+    "installed-site-packages/insightface/model_zoo/arcface_onnx.py": "89041694a9c2ec9f84c506797a810b5dc95ab57f89407de541de62a6fea981a9",
+    "installed-site-packages/insightface/utils/face_align.py": "a8b34ddd06716f5ca7e7501415cbd3789ccbce18db9e557b35e537695290d922"
+  },
+  "note": "Source files and original model weights only read. Bundle weights copied byte-for-byte into ignored assets. Graph protobuf inspected; no ONNX Runtime inference or native test run. NumPy/OpenCV synthetic fixtures generated without a photograph or biometric input.",
+  "source_roots": {
+    "maintained-checkout": "Workspace README orientation pointer identifies the local maintained source tree.",
+    "installed-site-packages": "Workspace .venv Python3.12 site-packages; installed source inspected without running the models."
+  }
+}

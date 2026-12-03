@@ -1,0 +1,11 @@
+[package]
+name = "varco-wire"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+varco_core = { path = "../core" }
+tfhe = { version = "=1.8.1", features = ["integer"] }
+sha2 = "=0.10.9"
+serde_json = "=1.0.150"

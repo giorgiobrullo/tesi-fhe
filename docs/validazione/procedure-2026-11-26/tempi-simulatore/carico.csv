@@ -1,0 +1,32 @@
+utc,load_1,top_processes_cpu
+2026-11-26T00:35:29Z,83.8212890625,53.5% WindowServer / 27.6% cmux / 26.5% Helium Helper (Aperitif Renderer) / 14.8% TextEdit / 14.6% Helium / 11.2% codex / 10.9% Zulip Helper
+2026-11-26T00:35:31Z,83.8212890625,57.8% WindowServer / 48.7% spotlightknowledged.updater / 29.8% Varco / 15.9% codex / 15.2% TextEdit / 14.7% Music / 11.3% Zulip Helper
+2026-11-26T00:35:33Z,83.8212890625,1229.4% varco-server / 46.2% WindowServer / 12.4% Zulip Helper / 12.0% Varco / 10.1% backboardd / 8.2% UVCAssistant / 7.8% SimMetalHost
+2026-11-26T00:35:35Z,79.75146484375,45.1% WindowServer / 16.5% TextEdit / 15.8% Zulip Helper / 13.3% Music / 12.9% UVCAssistant / 12.3% cmux / 11.2% claude
+2026-11-26T00:35:37Z,79.75146484375,72.3% cmux / 49.9% WindowServer / 22.4% Varco / 14.5% TextEdit / 11.7% Music / 11.5% Zulip Helper / 11.2% Discord Helper (Renderer)
+2026-11-26T00:35:39Z,73.68505859375,1294.3% varco-server / 43.3% WindowServer / 9.4% backboardd / 9.3% Zulip Helper / 8.3% UVCAssistant / 7.5% Music / 7.4% Varco
+2026-11-26T00:35:41Z,73.68505859375,44.8% WindowServer / 25.6% Varco / 19.2% codex / 16.4% TextEdit / 14.8% Zulip Helper / 11.5% UVCAssistant / 10.8% avconferenced
+2026-11-26T00:35:43Z,68.3447265625,45.2% WindowServer / 33.4% Varco / 14.8% TextEdit / 13.1% Zulip Helper / 10.7% Music / 10.4% UVCAssistant / 9.9% cmux
+2026-11-26T00:35:46Z,68.3447265625,1220.8% varco-server / 61.4% WindowServer / 23.7% cmux / 20.7% spotlightknowledged.updater / 12.1% Helium Helper (Aperitif Renderer) / 9.5% Zulip Helper / 9.4% backboardd
+2026-11-26T00:35:48Z,68.3447265625,78.9% Varco / 41.8% WindowServer / 14.6% TextEdit / 12.2% Zulip Helper / 10.5% UVCAssistant / 10.5% Music / 9.2% cmux
+2026-11-26T00:35:50Z,63.19189453125,76.0% Varco / 45.9% WindowServer / 15.0% TextEdit / 12.4% Zulip Helper / 12.3% cmux / 11.1% UVCAssistant / 10.0% Music
+2026-11-26T00:35:52Z,63.19189453125,1203.7% varco-server / 45.8% WindowServer / 20.5% spotlightknowledged.updater / 10.1% backboardd / 9.4% Zulip Helper / 8.2% Music / 8.1% UVCAssistant
+2026-11-26T00:35:54Z,58.29150390625,72.9% Varco / 39.3% WindowServer / 14.7% SimMetalHost / 14.6% TextEdit / 12.1% Zulip Helper / 10.8% UVCAssistant / 10.6% Music
+2026-11-26T00:35:56Z,58.29150390625,92.5% Varco / 72.9% WindowServer / 41.1% spotlightknowledged.updater / 17.3% SimMetalHost / 15.2% Helium / 12.7% TextEdit / 10.6% WindowManager
+2026-11-26T00:35:58Z,58.29150390625,1113.3% varco-server / 69.1% WindowServer / 31.6% Helium Helper (Aperitif Renderer) / 18.1% spotlightknowledged.updater / 13.3% Helium / 8.8% Zulip Helper / 8.5% UVCAssistant
+2026-11-26T00:36:00Z,54.10400390625,63.1% WindowServer / 46.4% Varco / 21.6% SimMetalHost / 18.6% spotlightknowledged.updater / 14.1% TextEdit / 12.6% Helium / 11.8% Helium Helper (Aperitif)
+2026-11-26T00:36:02Z,54.10400390625,85.2% Varco / 38.0% WindowServer / 18.5% SimMetalHost / 13.0% TextEdit / 10.5% Zulip Helper / 10.1% Music / 8.8% cmux
+2026-11-26T00:36:04Z,51.29248046875,1051.3% varco-server / 48.7% WindowServer / 31.0% spotlightknowledged.updater / 10.1% Zulip Helper / 9.5% backboardd / 8.9% UVCAssistant / 8.3% Music
+2026-11-26T00:36:06Z,51.29248046875,51.9% Varco / 44.5% WindowServer / 21.7% SimMetalHost / 15.0% TextEdit / 11.4% Music / 11.1% UVCAssistant / 10.9% backboardd
+2026-11-26T00:36:08Z,47.42529296875,98.3% Varco / 55.2% WindowServer / 51.2% Helium Helper (Aperitif Renderer) / 19.5% SimMetalHost / 12.3% TextEdit / 11.0% cmux / 9.8% Zulip Helper
+2026-11-26T00:36:10Z,47.42529296875,1017.9% varco-server / 48.6% WindowServer / 20.6% cmux / 15.9% WeatherWidget / 10.8% Zulip Helper / 9.8% TextEdit / 9.1% backboardd
+2026-11-26T00:36:12Z,47.42529296875,46.2% Varco / 38.2% WindowServer / 21.8% SimMetalHost / 14.1% TextEdit / 13.4% cmux / 11.2% Zulip Helper / 10.5% UVCAssistant
+2026-11-26T00:36:15Z,44.18798828125,98.4% Varco / 43.5% Helium Helper (Aperitif Renderer) / 37.6% WindowServer / 21.7% SimMetalHost / 15.9% spotlightknowledged.updater / 14.7% TextEdit / 11.3% Zulip Helper
+2026-11-26T00:36:17Z,44.18798828125,794.9% varco-server / 41.4% WindowServer / 13.6% TextEdit / 10.8% Zulip Helper / 10.5% Music / 10.1% backboardd / 9.8% UVCAssistant
+2026-11-26T00:36:19Z,41.0498046875,59.4% WindowServer / 26.2% Varco / 14.4% SimMetalHost / 13.2% cmux / 12.0% TextEdit / 9.9% backboardd / 9.5% Helium
+2026-11-26T00:36:21Z,41.0498046875,98.6% Varco / 35.1% WindowServer / 22.5% SimMetalHost / 14.1% TextEdit / 12.7% cmux / 10.4% Zulip Helper / 9.8% Music
+2026-11-26T00:36:23Z,41.0498046875,381.3% varco-server / 42.9% Varco / 39.0% WindowServer / 12.4% TextEdit / 11.5% Zulip Helper / 10.6% Music / 9.7% UVCAssistant
+2026-11-26T00:36:25Z,37.84228515625,46.2% WindowServer / 38.6% Varco / 16.5% SimMetalHost / 15.6% TextEdit / 12.6% Zulip Helper / 12.1% UVCAssistant / 11.1% backboardd
+2026-11-26T00:36:27Z,37.84228515625,100.0% Varco / 54.9% WindowServer / 18.6% SimMetalHost / 12.9% TextEdit / 9.9% Music / 9.9% qbittorrent / 9.0% codex
+2026-11-26T00:36:29Z,37.3740234375,194.8% varco-server / 57.8% WindowServer / 44.1% Varco / 12.6% SimMetalHost / 11.0% TextEdit / 10.1% cmux / 9.6% codex
+2026-11-26T00:36:31Z,37.3740234375,58.1% WindowServer / 12.8% codex / 11.0% TextEdit / 9.4% qbittorrent / 9.1% Music / 8.5% Zulip Helper / 8.0% UVCAssistant

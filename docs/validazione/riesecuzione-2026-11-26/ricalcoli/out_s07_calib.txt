@@ -1,0 +1,7 @@
+scala 0.04098006197561813
+soglie [258, 245, 288, 244, 273, 296, 273] mediana 273 larghezze dominio [3381, 3309, 3305, 3301, 3321, 3313, 3313] max 3381 norma2 max galleria 696
+T=273: accettati test 37/3500 = 1.057%  DIR media 99.330%  iscritti attribuiti ad altri: 0
+persone di test che in un'altra suddivisione sono di calibrazione: 898 su 2952
+real 0.96
+user 1.20
+sys 2.90

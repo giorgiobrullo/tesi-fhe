@@ -1,0 +1,32 @@
+scala 0.04098006197561813
+0 gen 0 128
+0 dev 5 500
+0 test 5 500
+1 gen 0 128
+1 dev 5 500
+1 test 13 500
+2 gen 0 128
+2 dev 8 500
+2 test 4 500
+3 gen 0 128
+3 dev 10 500
+3 test 7 500
+4 gen 0 128
+4 dev 4 500
+4 test 5 500
+5 gen 0 128
+5 dev 11 500
+5 test 2 500
+6 gen 0 128
+6 dev 6 500
+6 test 9 500
+VGGFace2 {'dev': 49, 'test': 45, 'gen': 0} {'dev': 3500, 'test': 3500, 'gen': 896} sconosciuti 0.013428571428571429 dev 0.014 test 0.012857142857142857
+digiface (127, 512) (2000, 512)
+DigiFace gen 0 127 0.0
+DigiFace dev 4 500 0.8
+DigiFace test 9 500 1.8
+DigiFace holdout 23 1373 1.68
+DigiFace sconosciuti tutti 27 1873 1.44
+real 1.17
+user 1.26
+sys 2.29

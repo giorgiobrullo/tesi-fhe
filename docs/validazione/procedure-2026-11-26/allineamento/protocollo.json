@@ -1,0 +1,22 @@
+{
+  "benchmark": "d5dd3d5f22a350b832bbf503cb6b98a3096e295f3831f61081727ec1e6374a54",
+  "loader": "d96d1baf03da5f63c534d90bbca0d17d8dba5351be2f66e95c29ebccbb2e7128",
+  "descriptor_source": "484912b74140b405556f7fd8ab6cf0114ce825b29e5696088af82551e72b4138",
+  "embeddings": "80c0bf3b1b274c9efbd7d3ae33253c8d032bbf36aa8c4f0607ce787f94aea428",
+  "models": {
+    "det_500m.onnx": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+    "w600k_mbf.onnx": "9cc6e4a75f0e2bf0b1aed94578f144d15175f357bdc05e815e5c4a02b319eb4f"
+  },
+  "conditions": [
+    "full original including resize fallback on no-face",
+    "detected only, identical masks for gallery and all probes, reduced gallery for every method"
+  ],
+  "descriptors": [
+    "original PCA 150 train only on current gallery",
+    "original HOG defaults",
+    "original LBP defaults",
+    "original MobileFaceNet weights"
+  ],
+  "threshold": "quantile 0.01 of minimum distances of the same unknown probes for every method; exploratory, no retuning of descriptor parameters",
+  "split_seed": 0
+}

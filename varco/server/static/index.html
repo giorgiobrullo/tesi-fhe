@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Varco · Sessione</title>
+  <link rel="stylesheet" href="/static/session-demo.css">
+  <script defer src="/static/qr.js"></script>
+  <script defer src="/static/session-demo.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-start">
+      <a class="brand" href="/demo" aria-label="Varco, demo delle sessioni">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21h16M6 21V4l9-2v19M15 5h3v16M11 12v1"/></svg>
+        <span>Varco</span>
+      </a>
+      <nav class="site-nav" aria-label="Sezioni del sito">
+        <a href="/come-funziona/">Come funziona</a>
+        <a href="/demo" aria-current="page">Demo</a>
+        <a href="/app/">App</a>
+      </nav>
+    </div>
+    <div class="connection" id="connection" role="status"><span class="dot" aria-hidden="true"></span><span id="connection-text">Connessione…</span></div>
+  </header>
+
+  <main>
+    <div id="entry-state" class="entry-state" hidden>
+      <svg class="entry-symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4m8 0h4v4M4 16v4h4m8 0h4v-4M8 8h3v3H8zm5 5h3v3h-3zm0-5h3v3h-3zm-5 5h3v3H8z"/></svg>
+      <h1 id="entry-title">Apri la demo dall’app</h1>
+      <p id="entry-description">Nella sessione di Varco, scegli «Apri demo» per visualizzare qui i dispositivi e l’attività del server.</p>
+      <p class="entry-install">Non hai ancora l’app? <a href="/app/">Installala su iOS o Android</a></p>
+    </div>
+
+    <div id="session-content" hidden>
+      <section class="page-heading" aria-labelledby="room-name">
+        <div>
+          <p class="eyebrow">Sessione</p>
+          <h1 id="room-name">Varco</h1>
+          <p id="room-description" class="muted">In attesa dei dati della sessione.</p>
+        </div>
+        <span class="version" id="gallery-version"></span>
+      </section>
+      <div id="notice" class="notice" role="status" hidden></div>
+
+      <div class="layout">
+        <div class="main-column">
+          <section class="panel overview" aria-labelledby="activity-title">
+            <div class="section-heading"><h2 id="activity-title">Stato della sessione</h2><span id="session-status" class="pill">Preparazione</span></div>
+            <div class="counts">
+              <div><strong id="ready-count">0</strong><span>Dispositivi pronti</span></div>
+              <div><strong id="gallery-count">0</strong><span>Persone registrate</span></div>
+            </div>
+            <p id="next-step" class="next-step">Completa la configurazione dall’app.</p>
+          </section>
+
+          <section class="panel" aria-labelledby="devices-title">
+            <div class="section-heading"><h2 id="devices-title">Dispositivi</h2><span id="member-count" class="muted count-label"></span></div>
+            <ul id="members" class="rows" aria-label="Dispositivi della sessione"></ul>
+            <p id="members-empty" class="empty" hidden>Nessun dispositivo collegato.</p>
+            <p id="pending-message" class="section-note" hidden></p>
+          </section>
+
+          <section class="panel" aria-labelledby="gallery-title">
+            <div class="section-heading"><h2 id="gallery-title">Galleria condivisa</h2></div>
+            <ol id="gallery" class="rows gallery" aria-label="Persone registrate, nell’ordine della galleria"></ol>
+            <p id="gallery-empty" class="empty">Registra la prima persona dall’app dell’host.</p>
+          </section>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel invitation" aria-labelledby="invite-title">
+            <h2 id="invite-title">Unisciti alla sessione</h2>
+            <div id="invite-active" hidden>
+              <div id="invite-qr" class="qr" role="img" aria-label="QR per chiedere di entrare nella sessione"></div>
+              <p id="invite-instructions">Scansiona il QR dall’app Varco. L’host approverà la richiesta.</p>
+              <div class="invite-actions"><button type="button" id="copy-invite" class="secondary-button">Copia invito</button><span id="invite-expiry" class="muted"></span></div>
+              <span id="copy-status" class="sr-only" role="status"></span>
+            </div>
+            <p id="invite-empty" class="empty">Crea un invito dall’app dell’host per mostrare il QR qui.</p>
+          </section>
+
+          <section class="panel events-panel" aria-labelledby="events-title">
+            <div class="section-heading"><h2 id="events-title">Attività del server</h2></div>
+            <ol id="events" class="events" aria-label="Attività recente del server"></ol>
+            <p id="events-empty" class="empty">Le operazioni compariranno qui quando iniziano.</p>
+            <p class="section-note">L’esito del riconoscimento viene verificato e mostrato nell’app.</p>
+          </section>
+        </aside>
+      </div>
+      <footer class="page-footer"><span id="updated-at">In aggiornamento</span><span>Vista della sessione · sola lettura</span></footer>
+    </div>
+  </main>
+  <noscript><p class="noscript">Attiva JavaScript per visualizzare l’attività della sessione.</p></noscript>
+</body>
+</html>

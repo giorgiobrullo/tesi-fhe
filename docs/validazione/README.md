@@ -1,5 +1,32 @@
 # Rapporti sperimentali
 
+## Prove della tesi (novembre 2026)
+
+Le misure riportate nel capitolo 5 della tesi e i ricalcoli dei numeri dei
+capitoli 2 e 3 sono raccolti qui.
+
+- [procedure-2026-11-26/](procedure-2026-11-26/README.md): qualità biometrica
+  sulle sette suddivisioni di VGGFace2, confronti LFW, PCA e quantizzazione
+  ternaria, allineamento, rumore e tempi con il simulatore iOS.
+- [riesecuzione-2026-11-26/](riesecuzione-2026-11-26/): tempi del calcolo
+  cifrato sul Mac (`tempi-mac/`) e sul server di Varco (`tempi-vm/`), rumore
+  su dieci famiglie di chiavi e ricalcoli dei numeri citati (`ricalcoli/`).
+- [oracolo-varco-2026-11-24/](oracolo-varco-2026-11-24/) e
+  [oracolo-vm-2026-11-03/](oracolo-vm-2026-11-03/): concordanza fra circuito
+  cifrato e oracolo in chiaro; [determinismo-varco-2026-11-25/](determinismo-varco-2026-11-25/)
+  ripete la stessa prova.
+- [dimensioni-chiavi-2026-11-26.txt](dimensioni-chiavi-2026-11-26.txt),
+  [rumore-cifre-identita-2026-11-25.txt](rumore-cifre-identita-2026-11-25.txt) e
+  [macchina-linux-2026-11-25.txt](macchina-linux-2026-11-25.txt): dimensioni
+  delle chiavi, rumore sulle cifre dell'identità e configurazione del server.
+- [../../benchmark/verifica-numeri-2026-11-25/](../../benchmark/verifica-numeri-2026-11-25/):
+  verifica incrociata dei numeri della tesi con i programmi che li producono.
+
+I nomi delle macchine nei registri sono stati resi anonimi; i percorsi sono
+relativi alla radice del repository.
+
+## Rapporti precedenti
+
 Il [percorso sperimentale](../percorso-sperimentale.md) racconta le
 scelte in ordine; la [mappa degli esperimenti](../../experiments/README.md)
 collega ogni fase a esito e materiali disponibili. Questa pagina raccoglie

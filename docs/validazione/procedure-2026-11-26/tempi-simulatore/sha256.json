@@ -1,0 +1,20 @@
+{
+  "varco/ios/Varco/AccessModel.swift": "d55212b8c8a103b78ba15ebf1c77bdc0ffdc56e5f0bf1f2e31e86477522e2f44",
+  "varco/ios/Varco/Services/CameraController.swift": "8ba7ada870b3d4337e1dc447cf0c67f217f22a7abb7ea8a0c19cc8bc7f70f46b",
+  "varco/ios/Varco/Services/LocalEmbeddingEngine.swift": "e9caf0bb86a90a0d7acecc0eaefd727eed7c56bb52b20145bbfb7829b939f18a",
+  "varco/ios/Varco/Views/AccessView.swift": "5474c67bf17668a69fc1e0527a31f03c16e691f5215520e1904bf79a3f1e5e6e",
+  "varco/ios/Varco/VarcoApp.swift": "c90f7f80d4207223af16b846b6de3aa5a2517a1abe248e375736ac0c7ef0c168",
+  "varco/ios/Varco/Info.plist": "d4c416b49672bc322ab03c72236e952410dad4e46d117b65250015af9e3266a9",
+  "varco/ios/Varco/Models/assets/recognition.onnx": "4ab1d6435d639628a6f3e5008dd4f929edf4c4124b1a7169e1048f9fef534cdf",
+  "varco/ios/Varco/Models/assets/detector.onnx": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+  "varco/server/presets/public-120.json": "aa7dc7947dab172bdea8610b4978471f4d3fa6311382fbb33a420632bfb7105d",
+  "varco/target/release/varco-server": "7ee4de9e6344e4bd518be038d0cac1af6283a13ae415d27ba0c9b789478bb3a9",
+  "varco/build/ios/VarcoCore.xcframework/ios-arm64-simulator/libvarco_client.a": "aea4cc1c03813f3dfa79b018e388909a884ed123cea9ffc94f62b61bd83615c1",
+  "varco/server/worker_pool.py": "eb7dc0207aeb37eac8177eb9756707386859c6c618a596c3706f7c64ae2f031c",
+  "varco/server/session_server.py": "a27808e5130b8e0692deaf7b2f749ab1840e7e413dccfc853cf3cb64c4a7ea15",
+  "varco/ios/Varco/Resources/Portraits/ae63c8fe-3bd8-53f6-b628-cb9b9d08d1c6.jpg": "bb688551ba543a965e3aa2d85c617f25667e19a5ede7b57ec3955089a7bccae3",
+  "varco/ios/Varco/Resources/Portraits/c0233e64-5916-5fc1-b896-413657599811.jpg": "461a02c83886d18e789b74aa90c4d32859bd4174073f57407180794797613c9b",
+  "built-app/Varco": "07bc228200f7b8065410f5a6f992b0bae8fc56a164a3a454363fa54e3b6ef9f0",
+  "built-app/Varco.debug.dylib": "e7241f64d1a8dc7de6232d8e115683b1316ffd9794f915014e176f4c3d6fc758",
+  "built-app/Frameworks/onnxruntime.framework/onnxruntime": "a1db329c330703b993f03d44132999ecd9b59065f3363f6a3ae516bc561845c7"
+}

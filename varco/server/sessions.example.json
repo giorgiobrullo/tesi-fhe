@@ -1,0 +1,24 @@
+{
+  "bootstrap_token_sha256": "REPLACE_WITH_SHA256_OF_OPERATOR_CREATION_TOKEN",
+  "public_origin": "https://varco.giorgiobrullo.dev",
+  "listen_port": 9040,
+  "evaluator_ports": [
+    9050,
+    9051,
+    9052,
+    9053
+  ],
+  "evaluator_binary": "/ABSOLUTE/PATH/TO/varco-native",
+  "worker_run_dir": "/ABSOLUTE/PRIVATE/PATH/workers",
+  "state_path": "/ABSOLUTE/PRIVATE/PATH/sessions.json",
+  "threshold": 273,
+  "ttl_seconds": 7200,
+  "idle_seconds": 900,
+  "invite_ttl_seconds": 120,
+  "max_rooms": 4,
+  "max_members": 4,
+  "max_gallery": 256,
+  "allow_public_creation": false,
+  "public_create_limit_per_minute": 5,
+  "gallery_presets": []
+}

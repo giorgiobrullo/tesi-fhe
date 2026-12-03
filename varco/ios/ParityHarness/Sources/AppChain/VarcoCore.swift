@@ -1,0 +1,1 @@
+../../../Varco/Generated/VarcoCore.swift

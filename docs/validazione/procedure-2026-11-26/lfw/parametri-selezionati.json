@@ -1,0 +1,29 @@
+{
+  "LBP_euclidean": {
+    "method": "LBP",
+    "metric": "euclidean",
+    "index": 6,
+    "parameters": "[8, 2, \"nri_uniform\", [10, 10]]",
+    "dim": 5900,
+    "correct": 308,
+    "total": 484
+  },
+  "LBP_chi2": {
+    "method": "LBP",
+    "metric": "chi2",
+    "index": 6,
+    "parameters": "[8, 2, \"nri_uniform\", [10, 10]]",
+    "dim": 5900,
+    "correct": 337,
+    "total": 484
+  },
+  "HOG_euclidean": {
+    "method": "HOG",
+    "metric": "euclidean",
+    "index": 1,
+    "parameters": "[9, [4, 4], [2, 2]]",
+    "dim": 3168,
+    "correct": 305,
+    "total": 484
+  }
+}

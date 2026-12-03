@@ -1,0 +1,11 @@
+{
+  "varco/target/release/deps/varco_core-529d48817d637434": "fc116bb6b5be76a64bbdcc129aea5a99c810ac4018b453b81aca49f0e9d322c6",
+  "tmp/pca-fhe-20261126-T8gAjX/projected-128.txt": "d5e8e0cf4a3e7c64d14c9e08bcf6af4e18de692df8c7362d25c4e3b5a2d2a184",
+  "tmp/pca-fhe-20261126-T8gAjX/projected-64.txt": "8a7b2f214076d88dcd88984333c35374b208ec787d51a14045f593ebecb65103",
+  "tmp/pca-fhe-20261126-T8gAjX/published-512.txt": "561985287b1d950d5b4d23995a348ad8a9a1c9b21a1a097ffbc92b26b1a11a6e",
+  "tmp/pca-fhe-20261126-T8gAjX/unprojected-512.txt": "1c7c99810712cc2bf588056c35593d873770fc4ad9158d7511e3fb3d3922faa1",
+  "docs/validazione/procedure-2026-11-26/pca/fhe-projected-128.log": "52c11ba9ef04b0f2bb22dc3375165a91864153a6ffb8878cbaac5aec4a813b23",
+  "docs/validazione/procedure-2026-11-26/pca/fhe-projected-64.log": "95d0996aa30f4901d018a5d78ff408f860c25864988c310065dfd94ea7430d0d",
+  "docs/validazione/procedure-2026-11-26/pca/fhe-unprojected-512.log": "9f22d2168695507b40b2c69fd8b3cb484fce699a35d4b407946ef70b684f47c8",
+  "docs/validazione/procedure-2026-11-26/rumore/strumentazione.patch": "0818610af9a2df2f3ef3179172f24b7898712e74fedaaeb56a0874c025a7910d"
+}

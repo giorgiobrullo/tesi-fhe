@@ -1,0 +1,3 @@
+-keep class com.sun.jna.** { *; }
+-keep class uniffi.varco_client.** { *; }
+-keep class ai.onnxruntime.** { *; }

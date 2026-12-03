@@ -1,0 +1,9 @@
+p99.5 0.1229401859268544
+B=1 scala 0.1229: DIR media 91.75  coordinate a zero 83.5%
+B=1 scala 0.0820: DIR media 95.59  coordinate a zero 64.4%
+B=1 scala 0.0615: DIR media 95.65  coordinate a zero 51.1%
+B=1 scala 0.0410: DIR media 95.82  coordinate a zero 35.5%
+B=1 scala 0.0307: DIR media 95.72  coordinate a zero 27.1%
+real 5.83
+user 38.12
+sys 22.52

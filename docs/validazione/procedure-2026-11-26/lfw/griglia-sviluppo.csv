@@ -1,0 +1,20 @@
+method,metric,index,parameters,dim,correct,total
+LBP,euclidean,0,"[8, 1, ""uniform"", [8, 8]]",640,220,484
+LBP,chi2,0,"[8, 1, ""uniform"", [8, 8]]",640,240,484
+LBP,euclidean,1,"[8, 2, ""uniform"", [8, 8]]",640,282,484
+LBP,chi2,1,"[8, 2, ""uniform"", [8, 8]]",640,288,484
+LBP,euclidean,2,"[8, 2, ""uniform"", [10, 10]]",1000,275,484
+LBP,chi2,2,"[8, 2, ""uniform"", [10, 10]]",1000,297,484
+LBP,euclidean,3,"[16, 2, ""uniform"", [8, 8]]",1152,266,484
+LBP,chi2,3,"[16, 2, ""uniform"", [8, 8]]",1152,288,484
+LBP,euclidean,4,"[8, 1, ""nri_uniform"", [7, 7]]",2891,295,484
+LBP,chi2,4,"[8, 1, ""nri_uniform"", [7, 7]]",2891,331,484
+LBP,euclidean,5,"[8, 2, ""nri_uniform"", [8, 8]]",3776,295,484
+LBP,chi2,5,"[8, 2, ""nri_uniform"", [8, 8]]",3776,333,484
+LBP,euclidean,6,"[8, 2, ""nri_uniform"", [10, 10]]",5900,308,484
+LBP,chi2,6,"[8, 2, ""nri_uniform"", [10, 10]]",5900,337,484
+HOG,euclidean,0,"[9, [8, 8], [2, 2]]",540,243,484
+HOG,euclidean,1,"[9, [4, 4], [2, 2]]",3168,305,484
+HOG,euclidean,2,"[12, [8, 8], [2, 2]]",720,248,484
+HOG,euclidean,3,"[9, [8, 8], [3, 3]]",648,248,484
+HOG,euclidean,4,"[9, [16, 16], [2, 2]]",72,153,484
