@@ -9,4 +9,4 @@ work=$(mktemp -d)
 git -C "${VARCO_REPO:?indicare in VARCO_REPO il repository di Varco}" archive 8b1e6f4 core wire service client Cargo.toml Cargo.lock | tar -x -C "$work"
 cd "$work"
 patch -s -p1 < "$here/strumentazione.patch"
-VARCO_NOISE_FAMILIES=2 VARCO_NOISE_DATA="$repo/tesi/revisioni/2026-11-09/rumore/data.txt" cargo test --locked --offline --release -p varco_core noise_of_every_traced_value -- --ignored --nocapture --test-threads=1
+VARCO_NOISE_FAMILIES=2 VARCO_NOISE_DATA="$repo/docs/validazione/rumore-2026-11-09/data.txt" cargo test --locked --offline --release -p varco_core noise_of_every_traced_value -- --ignored --nocapture --test-threads=1

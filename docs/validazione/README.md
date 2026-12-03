@@ -30,6 +30,8 @@ capitoli 2 e 3 sono raccolti qui.
 
 I nomi delle macchine nei registri sono stati resi anonimi; i percorsi sono
 relativi alla radice del repository.
+Alcuni registri citano cartelle di lavoro sotto `tesi/` che non sono
+pubblicate, perché contengono fotografie o dati non distribuibili.
 
 ## Rapporti precedenti
 

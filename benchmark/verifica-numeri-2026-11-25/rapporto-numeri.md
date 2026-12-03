@@ -329,7 +329,7 @@ Stati: **RIC** = RICALCOLATO OK (rifatto da me dai dati grezzi o dall'aritmetica
 | 05:142-144 | 53 casi = 41 + 12; gallerie di 4, 16, 127, 128 | s06 da `oracolo-varco-2026-11-24/results.json`: 8 + 11 + 11 + 11 = 41; 6 + 6 = 12; 53/53 | RIC |
 | 05:148-149 | 1.175 rotazioni, 1.143 cambi di chiave, 538 PFKS con 127 iscritti | `results.json` (u127); s06 (simulazione): 1175, 1143, 538 | RIC |
 | 05:152-153 | ventisei prove, 11 ottobre 2026 | 20 + 6; data del documento di validazione | RIC |
-| 05:155 | 40 richieste | `tesi/revisioni/2026-11-09/rumore/`: 2 + 2 + 4 + 2 famiglie × 4 query | RIC |
+| 05:155 | 40 richieste | `docs/validazione/rumore-2026-11-09/`: 2 + 2 + 4 + 2 famiglie × 4 query | RIC |
 | 05:158-159 | 26 prove; 3/26 ≈ 12% | 11,54%. Nota 2 | RIC |
 | 05:177-179 | U = 2⁵²; Δ = 2⁵⁹; 2⁵⁸ = 64 U | aritmetica | RIC |
 | 05:180-182 | quattro query (due iscritti, due assenti), dieci famiglie, 40 richieste | `rumore/README.md` (Einstein, Curie; Aldrin, Collins) | REC |
