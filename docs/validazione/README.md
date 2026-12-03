@@ -15,6 +15,12 @@ capitoli 2 e 3 sono raccolti qui.
   [oracolo-vm-2026-11-03/](oracolo-vm-2026-11-03/): concordanza fra circuito
   cifrato e oracolo in chiaro; [determinismo-varco-2026-11-25/](determinismo-varco-2026-11-25/)
   ripete la stessa prova.
+- [rumore-2026-11-09/](rumore-2026-11-09/): dati del rumore tracciato su ogni
+  valore intermedio del circuito, usati dalla procedura in
+  `procedure-2026-11-26/rumore/`.
+- [ridimensionamento-2026-12-01/](ridimensionamento-2026-12-01/): galleria
+  pubblica con le foto originali su iOS (anche con orientamento EXIF),
+  sull'emulatore Android e su un telefono Android fisico.
 - [dimensioni-chiavi-2026-11-26.txt](dimensioni-chiavi-2026-11-26.txt),
   [rumore-cifre-identita-2026-11-25.txt](rumore-cifre-identita-2026-11-25.txt) e
   [macchina-linux-2026-11-25.txt](macchina-linux-2026-11-25.txt): dimensioni

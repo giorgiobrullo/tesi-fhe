@@ -1,0 +1,30 @@
+    Finished `release` profile [optimized] target(s) in 0.10s
+     Running unittests src/lib.rs (target/release/deps/varco_core-529d48817d637434)
+
+running 1 test
+test noise_diagnostics::noise_of_every_traced_value_stays_within_its_margin ... family 0 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 2 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 3 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+RESULT digits n=5760 max=11.95 U rms=2.33 U
+RESULT payloads n=8144 max=12.05 U rms=1.97 U
+RESULT id-digits n=48 max=0.68 U
+RESULT controls n=1920 max-error=17 positions (tolerance 63), min distance to boundary 49
+RESULT refreshed n=1920 max-error=17 positions (window 127), min margin 110
+RESULT switch-rounding n=3840 rms=4.24 U mean=-0.03 U (model 4.24 U)
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 36.39s
+

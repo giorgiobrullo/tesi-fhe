@@ -1,0 +1,22 @@
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running unittests src/lib.rs (target/release/deps/varco_core-529d48817d637434)
+
+running 1 test
+test noise_diagnostics::noise_of_every_traced_value_stays_within_its_margin ... family 0 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 0 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 1: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 2: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+family 1 query code 0: digits 360 payloads 509 controls 120 refreshed 120 (offset 987)
+RESULT digits n=2880 max=13.29 U rms=2.38 U
+RESULT payloads n=4072 max=13.23 U rms=1.98 U
+RESULT id-digits n=24 max=0.55 U
+RESULT controls n=960 max-error=15 positions (tolerance 63), min distance to boundary 52
+RESULT refreshed n=960 max-error=15 positions (window 127), min margin 112
+RESULT switch-rounding n=1920 rms=6.09 U (model 4.24 U)
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 16.85s
+

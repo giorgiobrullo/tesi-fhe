@@ -1,0 +1,45 @@
+{
+  "environment": {
+    "onnxruntime_version": "1.20.0",
+    "os": "Version 27.2 (Build 24B114)",
+    "simulator_device_name": "iPhone 18 Pro Max",
+    "simulator_model_identifier": "iPhone19,3",
+    "simulator_runtime_version": "27.2",
+    "simulator_udid": "A3055554-B6D7-4EE6-8748-C51190AD958B",
+    "started_utc": "2026-12-01T17:14:12Z"
+  },
+  "counts": {
+    "NASA": {
+      "planned": 23,
+      "ios_admissible": 23,
+      "ios_accepts": 23,
+      "ios_correct": 23,
+      "jointly_admissible": 23,
+      "same_python_code": 23,
+      "same_ios_web_code": 23
+    },
+    "unknown": {
+      "planned": 378,
+      "ios_admissible": 378,
+      "ios_accepts": 2,
+      "jointly_admissible": 378,
+      "same_python_code": 378,
+      "same_ios_web_code": 378
+    }
+  },
+  "sha256": {
+    "tmp/native-originals-ios-exif-20261201/results.jsonl": "acaa9054846bfa45e2f999c1a6a2c0569e3d7156a1d9429e25e4ff08c38b2af3",
+    "tmp/native-originals-ios-exif-20261201/job.json": "f762cf26c815084e4e796114b4264808f7d8ecde9db6092cb965786df548404a",
+    "varco/server/presets/public-120.json": "aa7dc7947dab172bdea8610b4978471f4d3fa6311382fbb33a420632bfb7105d",
+    "tesi/revisioni/2026-11-26-immagini/iscritti/esiti.csv": "8d513fc2d2d6a5cbbc7d4762c22edac7bb3e7545937311e5f5c3d96ed88a54ff",
+    "tmp/concordanza-20261126/private/unknown-original-decisions.json": "a7b98c4d6e8daffd78e2574bb73077bd9f07432804e7e5505018682625225757",
+    "tesi/revisioni/2026-11-05/parita-catena-app/private/swift-unknowns.jsonl": "1c6f588d41afaf7df6f52967efb73e1e0ea351a0e425b05098425d6f2b486a71",
+    "tesi/revisioni/2026-11-05/parita-catena-app/private/swift-nasa.jsonl": "cb7ab96ad7d99b20580b2a92a33ab66735259eb94957d0bb3493a672431a6728",
+    "varco/ios/ParityHarness/Sources/AppChain/Harness.swift": "512a612f23423445b1173c9503923c382ec28962e460cfd65eef9cbc0cd6fa4f",
+    "varco/ios/Varco/Models/assets/detector.onnx": "5e4447f50245bbd7966bd6c0fa52938c61474a04ec7def48753668a9d8b4ea3a",
+    "varco/ios/Varco/Models/assets/recognition.onnx": "4ab1d6435d639628a6f3e5008dd4f929edf4c4124b1a7169e1048f9fef534cdf",
+    "varco/ios/Varco/Services/LocalEmbeddingEngine.swift": "e9caf0bb86a90a0d7acecc0eaefd727eed7c56bb52b20145bbfb7829b939f18a",
+    "varco/ios/Varco/Services/ImagePreprocessing.swift": "a846c4bf58a8cbc89bd13969e9564b9e4774f26d24cb4c59221ce1f81c82f01f",
+    "varco/ios/Varco/Services/CoreBridge.swift": "7459e67b3083ce526033f048cf969cf6d6778d18eb89bbf0dc1bb93172784de2"
+  }
+}

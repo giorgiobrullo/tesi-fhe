@@ -6,7 +6,7 @@ type: software
 title: "Tesi-FHE: identificazione facciale con query cifrata"
 authors:
   - family-names: Brullo
-    given-names: Giorgio
+    given-names: Giorgio Maria
 repository-code: "https://github.com/giorgiobrullo/tesi-fhe"
 abstract: >-
   Software e materiali sperimentali per lo studio dell'identificazione

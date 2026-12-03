@@ -1,0 +1,45 @@
+{
+  "environment": {
+    "device": "emulatore Android (AVD varco-pixel9)",
+    "model": "sdk_gphone64_arm64",
+    "abi": "arm64-v8a",
+    "android": "16",
+    "sdk": "36",
+    "onnxruntime": "1.22.0 (com.microsoft.onnxruntime:onnxruntime-android)",
+    "app_build": "debug, sorgenti varco/android al 2026-12-01"
+  },
+  "counts": {
+    "NASA": {
+      "planned": 23,
+      "android_admissible": 23,
+      "android_accepts": 23,
+      "android_correct": 23,
+      "same_python_code": 23,
+      "same_ios_code": 23,
+      "identical_vector_to_ios": 0,
+      "resized": 6
+    },
+    "unknown": {
+      "planned": 378,
+      "android_admissible": 378,
+      "android_accepts": 2,
+      "same_python_code": 378,
+      "same_ios_code": 378,
+      "identical_vector_to_ios": 0,
+      "resized": 0
+    }
+  },
+  "max_coordinate_difference_vs_ios": {
+    "1": 401
+  },
+  "sha256": {
+    "tmp/native-originals-android-20261201/results.jsonl": "9ab15e07a7e0b51c369fb6fa4764475a6139bce5b5cb8704657402b897c9dba5",
+    "tmp/native-originals-ios-20261201/results.jsonl": "f711efa173212c1e4eceb37870925df71c0bdec34a10768fa64df1d0f7dde5f0",
+    "varco/server/presets/public-120.json": "aa7dc7947dab172bdea8610b4978471f4d3fa6311382fbb33a420632bfb7105d",
+    "tesi/revisioni/2026-11-26-immagini/iscritti/esiti.csv": "8d513fc2d2d6a5cbbc7d4762c22edac7bb3e7545937311e5f5c3d96ed88a54ff",
+    "tmp/concordanza-20261126/private/unknown-original-decisions.json": "a7b98c4d6e8daffd78e2574bb73077bd9f07432804e7e5505018682625225757",
+    "varco/android/app/src/main/java/it/tesifhe/varco/model/StillImage.kt": "4779cd8e527bf3ec224e772b38bbb0cf0fb926e113dd658726cecdfa2f4017d3",
+    "varco/android/app/src/main/java/it/tesifhe/varco/model/OnDeviceFacePipeline.kt": "bfa7f588ff275c31d2cfceb0f4ff20ed0724c8d6eac99502594a91d4dba543c7",
+    "varco/android/app/src/androidTest/java/it/tesifhe/varco/model/StillImageParityTest.kt": "c60619783d20fb92d1f2517ddb48920db5eabc2687f7679569cf841ce6b3db66"
+  }
+}
